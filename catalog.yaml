@@ -71,7 +71,7 @@
   tier: A
   priority: 5
   stage: planned
-  notes: "Very short; both the 1905 and 1908 versions, the 1908 as base. Source still to locate on a reachable mirror. blocked: no sources listed here, so scripts/fetch_sources.py has nothing to fetch; add the 1905 and 1908 texts from a reachable mirror first."
+  notes: "Very short; both the 1905 and 1908 versions, the 1908 as base. Source still to locate on a reachable mirror. blocked: no sources listed here, so scripts/fetch_sources.py has nothing to fetch; add the 1905 and 1908 texts from a reachable mirror first. Lead (2026-11-14): the IWW's own static archive is on GitHub as iww/archive.iww.org, reachable through raw.githubusercontent.com; about/official/StJohn/4/index.html (Vincent St. John's 1917 pamphlet) prints the amended 1908 Preamble, and about/founding/part3/index.html holds the 1905 convention minutes. culture/official/preamble/index.html is the current text (\"live in harmony with the Earth\"), not the 1908 one. fetch_sources.py has no iww: mirror form yet."
 
 - id: socialism-utopian-and-scientific
   prefix: SUS
@@ -293,7 +293,7 @@
   tier: B
   priority: 22
   stage: planned
-  notes: German original still to locate; English (1937) needs checking.
+  notes: "German original still to locate; English (1937) needs checking. blocked: no sources listed, and no German text (Sozialreform oder Revolution?, 1899, revised 1908) is on a reachable mirror: the MIA mirror has no Luxemburg, GITenberg has only her Massenstreik, Briefe aus dem Gefaengnis and the 1951 English Accumulation, and a GitHub code search found no copy. Add a German source (the 1908 second edition is the usual base) to sources first."
 
 - id: imperialism
   prefix: IMP
@@ -306,6 +306,7 @@
   stage: planned
   sources:
     original: ["mia:ru/VIL-UAIO/27 (Lenin, PSS 5th ed., vol. 27)"]
+  notes: "blocked: the original is Russian and the library has no Russian sentence splitter yet (not to be written in a scheduled run). No public-domain English is on a reachable mirror either: the MIA mirror has no English Lenin and GITenberg has no edition of Imperialism. Add Russian rules to scripts/lib/segment.py, or add a pre-1931 English printing for an English-only build."
 
 - id: abc-of-communist-anarchism
   prefix: ABC
@@ -316,4 +317,4 @@
   tier: A
   priority: 24
   stage: planned
-  notes: Public domain in the US since 1 January 2025. Source still to locate on a reachable mirror.
+  notes: "Public domain in the US since 1 January 2025. Source still to locate on a reachable mirror. blocked: no sources listed, and GITenberg has no copy (its Berkman books are Prison Memoirs and two pamphlets). The only copy a GitHub search found (cwcorella-git/rstu-connect, docs/theory/Alexander_Berkman_ABC_Anarchism.md) is the 1977 Freedom Press reprint: it drops Part One (\"Now\") and adds a 1977 introduction that is still in copyright, so it cannot be the base. Add the 1929 Vanguard text (What Is Communist Anarchism?) or the 1936 reissue from a reachable mirror first."
