@@ -24,7 +24,7 @@ Every work planned for the library, in queue order, and how far along it is. **R
 | 2 | [Wage Labour and Capital (1849)](works/wage-labour-and-capital) | Karl Marx | `WLC` | German | A | ✅ ready for rewrite | 565 verses · 0 seeded · 0 drafted · 42 alignment checks |
 | 3 | [Value, Price and Profit (1865)](works/value-price-and-profit) | Karl Marx | `VPP` | English | A | ✅ ready for rewrite | 765 verses · 0 seeded · 0 drafted · 0 alignment checks |
 | 4 | [Principles of Communism (1847)](works/principles-of-communism) | Friedrich Engels | `PC` | German | B | ✅ ready for rewrite | 233 verses · 0 seeded · 0 drafted · 0 alignment checks |
-| 5 | Preamble of the Industrial Workers of the World (1908) | Industrial Workers of the World | `IWW` | English | A | ⏳ planned |  |
+| 5 | [Preamble of the Industrial Workers of the World (1908)](works/iww-preamble) | Industrial Workers of the World | `IWW` | English | A | ✅ ready for rewrite | 19 verses · 0 seeded · 0 drafted · 0 alignment checks |
 | 6 | [Socialism: Utopian and Scientific (1880)](works/socialism-utopian-and-scientific) | Friedrich Engels | `SUS` | German | A | ✅ ready for rewrite | 867 verses · 0 seeded · 0 drafted · 83 alignment checks |
 | 7 | [The Conquest of Bread (1892)](works/conquest-of-bread) | Peter Kropotkin | `CB` | French | A | ✅ ready for rewrite | 2770 verses · 0 seeded · 0 drafted · 0 alignment checks |
 | 8 | [Anarchy (1891)](works/anarchy-malatesta) | Errico Malatesta | `AN` | Italian | A | ✅ ready for rewrite | 533 verses · 0 seeded · 0 drafted · 0 alignment checks |

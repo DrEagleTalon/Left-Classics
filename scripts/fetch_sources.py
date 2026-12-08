@@ -9,6 +9,8 @@ Source forms understood in catalog.yaml (`sources.original`, `sources.english`, 
   mlwerke:me21/me21_025.htm..me21_173.htm  every MEW page in that range (inclusive)
   mia:en/archive/marx/works/1880/soc-utop/ every .html page in that Marxists Internet Archive folder
   gutenberg:Socialism--Utopian-and-Scientific_39257   the plain-text book from github.com/GITenberg
+  iww:about/official/StJohn/4/index.html   one page of the IWW's static archive (github.com/iww/archive.iww.org);
+                                           stored as StJohn_4_index.html, since every page there is index.html
 
 Anything after a space ("... and following", "(note)") is ignored, so catalog entries can carry a remark.
 Folder and range listings come from a blob-less clone of the mirror kept in .cache/ (not committed).
@@ -29,6 +31,7 @@ CACHE = ROOT / ".cache"
 MIRRORS = {
     "mlwerke": ("https://github.com/wertform/mlwerke.de.git", "https://raw.githubusercontent.com/wertform/mlwerke.de/HEAD/me/", "me/"),
     "mia": ("https://github.com/MARX-EBOOKS/marx-ebooks.github.io.git", "https://raw.githubusercontent.com/MARX-EBOOKS/marx-ebooks.github.io/HEAD/", ""),
+    "iww": ("https://github.com/iww/archive.iww.org.git", "https://raw.githubusercontent.com/iww/archive.iww.org/HEAD/", ""),
 }
 
 
@@ -63,6 +66,8 @@ def expand(spec):
         files = sorted(f for f in tree(kind) if f.startswith(rest) and f.endswith((".html", ".htm")) and "/" not in f[len(rest):])
     else:
         files = [rest]
+    if kind == "iww":     # archive pages are all index.html: keep the last two folders in the name
+        return [(raw + f, "_".join(f.split("/")[-3:])) for f in files]
     return [(raw + f, f.split("/")[-1]) for f in files]
 
 

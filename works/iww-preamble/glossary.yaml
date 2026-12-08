@@ -1,0 +1,55 @@
+# Glossary of recurring terms in the IWW Preamble (IWW).
+# The original is English, so these entries are about modernising, not translating.
+# status: open | interim | decided
+
+- term: employing class
+  original: the employing class, the employers
+  literal: the people who own the workplaces and hire others to work in them
+  options: [employing class, bosses, owners, the capitalist class]
+  interim: employing class, kept on first use; "the bosses" is fine where the register allows
+  status: open
+  verses: [I.1.1, I.1.2, I.2.1, I.3.1, V1905.1.1]
+  note: The Preamble avoids "capitalist" until the 1908 closing paragraph (I.4.2). Keep that shift visible.
+
+- term: working class
+  original: the working class, working people, the toilers, the workers of the world
+  literal: everyone who lives by selling their labor
+  options: [working class, working people]
+  interim: working class
+  status: open
+  verses: [I.1.1, I.1.3, I.3.1, V1905.1.3]
+  note: '"the toilers" (V1905.1.3) became "the workers of the world" in 1908 (I.1.3).'
+
+- term: wage system
+  original: the wage system, wage wars
+  literal: the arrangement in which people must work for wages paid by an owner
+  options: [wage system, working for wages]
+  interim: wage system
+  status: open
+  verses: [I.1.3, I.4.1, I.2.2]
+  note: Compare Marx's "abolition of the wages system" (VPP XIV.17.5), which the 1908 motto echoes.
+
+- term: trade unions
+  original: the trade unions
+  literal: craft unions organized by trade, as in the American Federation of Labor of the time
+  options: [trade unions, craft unions]
+  interim: craft unions, with a note that the Preamble means unions divided by trade
+  status: open
+  verses: [I.2.1, I.2.2, I.3.1, V1905.2.1, V1905.3.1]
+  note: The point is the contrast with industrial organization (one union for every worker in an industry). "Trade unions" alone reads today as any union.
+
+- term: organizing industrially
+  original: organize as a class, organizing industrially, an economic organization of the working class
+  literal: one union for every worker in an industry, whatever their trade
+  options: [organizing by industry, industrial unionism]
+  interim: organizing by industry
+  status: open
+  verses: [I.1.3, I.4.4, V1905.1.3]
+
+- term: an injury to one an injury to all
+  original: an injury to one an injury to all
+  literal: solidarity across every section of the workforce
+  options: [keep as written]
+  interim: keep as written; it is the union's motto
+  status: decided
+  verses: [I.3.2, V1905.3.2]

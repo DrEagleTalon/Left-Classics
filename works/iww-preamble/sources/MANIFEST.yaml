@@ -1,0 +1,11 @@
+# Fetched 2026-12-08 by scripts/fetch_sources.py from catalog.yaml. Raw files are never edited.
+- file: raw/en/StJohn_4_index.html
+  role: original
+  url: https://raw.githubusercontent.com/iww/archive.iww.org/HEAD/about/official/StJohn/4/index.html
+  bytes: 18333
+  sha256: 27eb09ce497527025cb71d1f3abfaf85fc25593c04825454fbad27c602db66f3
+- file: raw/en/StJohn_2_index.html
+  role: original
+  url: https://raw.githubusercontent.com/iww/archive.iww.org/HEAD/about/official/StJohn/2/index.html
+  bytes: 17836
+  sha256: e77bb9a4513307ccd3ec645f455b7940be9caf4f43f9bffb90589b82d0c1668a

@@ -1,0 +1,16 @@
+# Work metadata. Read by scripts/validate.py and scripts/build.py.
+id: iww-preamble
+prefix: IWW                       # citation prefix: IWW I.4.4
+title: Preamble of the Industrial Workers of the World
+title_original: Preamble of the Industrial Workers of the World
+authors: [Industrial Workers of the World]
+year: 1908
+original_language: en
+base_text: "The Preamble as amended in 1908, with the original 1905 Preamble beside it, both as printed in Vincent St. John's pamphlet The I.W.W.: Its History, Structure and Methods (1917)"
+order: 50
+columns:
+  original: English original (1908, with the 1905 text)
+  en: ""                          # no historical translation: the original is English
+  modern: Modern draft
+status: ready
+rights: Public domain. See SOURCES.md.

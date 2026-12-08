@@ -1,0 +1,96 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: I
+title_original: I.W.W. Preamble
+title_en: The Preamble as amended in 1908
+author: Industrial Workers of the World
+date: '1908'
+original_language: en
+anchor_language: en
+source_original: 'Vincent St. John, The I.W.W.: Its History, Structure and Methods (Chicago 1917), public domain; page 4 of the reprint in the IWW''s static archive (archive.iww.org, about/official/StJohn/4/)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: I.0.1
+  kind: heading
+  original: I.W.W. Preamble
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.1.1
+  kind: p
+  original: The working class and the employing class have nothing in common.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.1.2
+  kind: p
+  original: There can be no peace so long as hunger and want are found among millions of working people and the few, who make up the employing class, have all the good things of life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.1.3
+  kind: p
+  original: Between these two classes a struggle must go on until the workers of the world organize as a class, take possession of the earth and the machinery of production, and abolish the wage system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.2.1
+  kind: p
+  original: We find that the centering of the management of industries into fewer and fewer hands makes the trade unions unable to cope with the ever-growing power of the employing class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.2.2
+  kind: p
+  original: The trade unions foster a state of affairs which allows one set of workers to be pitted against another set of workers in the same Industry, thereby helping to defeat one another in wage wars.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.3.1
+  kind: p
+  original: Moreover, the trade unions aid the employing class to mislead the workers into belief that the working class have interests in common with their employers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.3.2
+  kind: p
+  original: These conditions can be changed and the interest of the working class upheld only by an organization formed in such a way that all its members in any one industry, or in all industries, if necessary, cease work whenever a strike or lockout is on in any department thereof, thus making an injury to one an injury to all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.4.1
+  kind: p
+  original: Instead of the conservative motto, "A fair day's wages for a fair day's work," we must inscribe on our banner the revolutionary watchword, "Abolition of the wage system."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.4.2
+  kind: p
+  original: It is the historic mission of the working class to do away with capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.4.3
+  kind: p
+  original: The army of production must be organized, not only for the every-day struggle with the capitalists, but also to carry on production when capitalism shall have been overthrown.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: I.4.4
+  kind: p
+  original: By organizing industrially we are forming the structure of the new society within the shell of the old.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
