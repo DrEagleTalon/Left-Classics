@@ -179,7 +179,7 @@
   stage: planned
   sources:
     original: ["mia:ru/VIL-UAIO/33 (Lenin, PSS 5th ed., vol. 33)"]
-  notes: "Needs Russian sentence rules and a check of the 1919 English translations. blocked: the original is Russian and the library has no Russian sentence splitter yet (not to be written in a scheduled run); the MIA mirror has no English Lenin (only the Russian and a Chinese edition), and no pre-1931 English printing is on a reachable mirror. Add Russian rules to scripts/lib/segment.py, or add a public-domain English source for an English-only build."
+  notes: "Needs Russian sentence rules and a check of the 1919 English translations. blocked: the original is Russian and the library has no Russian sentence splitter yet (not to be written in a scheduled run); the MIA mirror has no English Lenin (only the Russian and a Chinese edition), and no pre-1931 English printing is on a reachable mirror. Add Russian rules to scripts/lib/segment.py, or add a public-domain English source for an English-only build. Lead (21 December 2026; archive.org now answers from the scheduled run): an English printing from 1926 is at archive.org/details/imperialismstate0000niko (Vanguard Press, New York, second printing 1927; translator not named), bound after Imperialism, as OCR text. It would allow an English-only build."
 
 - id: eighteenth-brumaire
   prefix: EB
@@ -233,7 +233,7 @@
   stage: planned
   sources:
     english: ["gutenberg:Woman-and-Socialism_47244"]
-  notes: "English fetched to works/woman-and-socialism/sources/; English by Meta Stern, 1910 (from the 50th German edition). German original still to locate. blocked: no German source (Die Frau und der Sozialismus) is listed or found on a reachable mirror; the scheduled run reaches only raw.githubusercontent.com, and a GitHub search found no copy. Add a German text (for example the 50th edition of 1909, to match Stern) to sources, or decide on an English-only build, before versifying."
+  notes: "English fetched to works/woman-and-socialism/sources/; English by Meta Stern, 1910 (from the 50th German edition). German original still to locate. blocked: no German source (Die Frau und der Sozialismus) is listed or found on a reachable mirror; the scheduled run reaches only raw.githubusercontent.com, and a GitHub search found no copy. Add a German text (for example the 50th edition of 1909, to match Stern) to sources, or decide on an English-only build, before versifying. Lead (21 December 2026): archive.org has the German of 1879 (diefrauunddersoz00bebe) and 1891 (diefrauundderso00bebegoog, bub_gb_q90pAAAAYAAJ), but no 50th edition was found. The 1879 is set in Roman type and its OCR reads well in the sample checked; the 1891 (diefrauundderso00bebegoog) is Fraktur and its OCR is unusable. Neither edition matches Stern's base text, so the choice of edition is open."
 
 - id: poverty-of-philosophy
   prefix: POP
@@ -244,7 +244,7 @@
   tier: A
   priority: 18
   stage: planned
-  notes: "French original and Quelch's 1900 English still to locate on a reachable mirror. blocked: no sources listed. The MIA mirror has only the 1955 Progress Publishers English (en/archive/marx/works/1847/poverty-philosophy/), which is not public domain, and no French; GITenberg has neither. The original is French, so an English-only build would need Quelch's translation first."
+  notes: "French original and Quelch's 1900 English still to locate on a reachable mirror. blocked: no sources listed. The MIA mirror has only the 1955 Progress Publishers English (en/archive/marx/works/1847/poverty-philosophy/), which is not public domain, and no French; GITenberg has neither. The original is French, so an English-only build would need Quelch's translation first. Lead (21 December 2026): Quelch's English is at archive.org/details/povertyofphiloso0000marx_u4i7 (Kerr, Chicago 1913) as OCR text, and a French text is at marxists.org/francais/marx/works/1847/06/km18470615.htm. An English-only build is possible once Quelch is added to sources."
 
 - id: condition-of-the-working-class
   prefix: CWC
@@ -295,7 +295,7 @@
   tier: B
   priority: 22
   stage: planned
-  notes: "German original still to locate; English (1937) needs checking. blocked: no sources listed, and no German text (Sozialreform oder Revolution?, 1899, revised 1908) is on a reachable mirror: the MIA mirror has no Luxemburg, GITenberg has only her Massenstreik, Briefe aus dem Gefaengnis and the 1951 English Accumulation, and a GitHub code search found no copy. Add a German source (the 1908 second edition is the usual base) to sources first."
+  notes: "German original still to locate; English (1937) needs checking. blocked: no sources listed, and no German text (Sozialreform oder Revolution?, 1899, revised 1908) is on a reachable mirror: the MIA mirror has no Luxemburg, GITenberg has only her Massenstreik, Briefe aus dem Gefaengnis and the 1951 English Accumulation, and a GitHub code search found no copy. Add a German source (the 1908 second edition is the usual base) to sources first. Lead (21 December 2026): marxists.org now answers from the scheduled run and has the German at marxists.org/deutsch/archiv/luxemburg/1899/sozrefrev/ (vorwort, hrsg, kap1-1 to kap1-5, kap2-1 to kap2-5), based on the second edition, Leipzig 1908, by way of Gesammelte Werke 1 (Dietz 1982). A scan of the 1908 printing to check it against is archive.org/details/bub_gb_VeJMAAAAMAAJ. Leave out the modern editor's notes. fetch_sources.py needs a form for marxists.org."
 
 - id: imperialism
   prefix: IMP
@@ -308,7 +308,7 @@
   stage: planned
   sources:
     original: ["mia:ru/VIL-UAIO/27 (Lenin, PSS 5th ed., vol. 27)"]
-  notes: "blocked: the original is Russian and the library has no Russian sentence splitter yet (not to be written in a scheduled run). No public-domain English is on a reachable mirror either: the MIA mirror has no English Lenin and GITenberg has no edition of Imperialism. Add Russian rules to scripts/lib/segment.py, or add a pre-1931 English printing for an English-only build."
+  notes: "blocked: the original is Russian and the library has no Russian sentence splitter yet (not to be written in a scheduled run). No public-domain English is on a reachable mirror either: the MIA mirror has no English Lenin and GITenberg has no edition of Imperialism. Add Russian rules to scripts/lib/segment.py, or add a pre-1931 English printing for an English-only build. Lead (21 December 2026): an English printing from 1926 is at archive.org/details/imperialismstate0000niko (Vanguard Press, New York, second printing 1927; translator not named), bound with The State and Revolution, as OCR text. It would allow an English-only build."
 
 - id: abc-of-communist-anarchism
   prefix: ABC
@@ -319,4 +319,4 @@
   tier: A
   priority: 24
   stage: planned
-  notes: "Public domain in the US since 1 January 2025. Source still to locate on a reachable mirror. blocked: no sources listed, and GITenberg has no copy (its Berkman books are Prison Memoirs and two pamphlets). The only copy a GitHub search found (cwcorella-git/rstu-connect, docs/theory/Alexander_Berkman_ABC_Anarchism.md) is the 1977 Freedom Press reprint: it drops Part One (\"Now\") and adds a 1977 introduction that is still in copyright, so it cannot be the base. Add the 1929 Vanguard text (What Is Communist Anarchism?) or the 1936 reissue from a reachable mirror first."
+  notes: "Public domain in the US since 1 January 2025. Source still to locate on a reachable mirror. blocked: no sources listed, and GITenberg has no copy (its Berkman books are Prison Memoirs and two pamphlets). The only copy a GitHub search found (cwcorella-git/rstu-connect, docs/theory/Alexander_Berkman_ABC_Anarchism.md) is the 1977 Freedom Press reprint: it drops Part One (\"Now\") and adds a 1977 introduction that is still in copyright, so it cannot be the base. Add the 1929 Vanguard text (What Is Communist Anarchism?) or the 1936 reissue from a reachable mirror first. Lead (21 December 2026): the 1929 Vanguard text, with the foreword, introduction and all 31 chapters, is at marxists.org/reference/archive/berkman/1929/what-is-communist-anarchism/ and at theanarchistlibrary.org/library/alexander-berkman-what-is-communist-anarchism. Both answer from the scheduled run. fetch_sources.py needs a form for one of them."
