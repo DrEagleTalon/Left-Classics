@@ -1,0 +1,1468 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C11
+title_original: 'Chapter 11: The Trade Union'
+title_en: 'Chapter 11: The Trade Union'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C11.0.1
+  kind: heading
+  original: 'Chapter 11: The Trade Union'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.1.1
+  kind: p
+  original: '''Yes, the union is our only hope,'' you agree; ''it makes us strong.'''
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.2.1
+  kind: p
+  original: 'Indeed, there never was a truer word spoken: in union there is strength.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.2.2
+  kind: p
+  original: It has taken labor a long time to realize this, and even to-day many proletarians don't understand it thoroughly.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.3.1
+  kind: p
+  original: There was a time when the workers did not know anything about organization.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.3.2
+  kind: p
+  original: Later, when they did begin to get together to improve their condition, laws were passed against it and labor associations were forbidden.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.4.1
+  kind: p
+  original: The masters always opposed the organization of their employees, and the governments helped them to prevent and suppress unions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.4.2
+  kind: p
+  original: It is not so long ago that England and other countries had very severe laws against workers' getting organized.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.4.3
+  kind: p
+  original: The attempt to better their situation by joint effort was condemned as 'conspiracy' and was prohibited.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.4.4
+  kind: p
+  original: It took the wage earners a long time to fight out their right of association; and, mind you, they had to fight for it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.4.5
+  kind: p
+  original: Which shows you that the bosses have never granted anything to the workers except when the latter fought for it and compelled them to yield.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.4.6
+  kind: p
+  original: 'Even to-day many employers oppose the organization of their employees; they prevent it wherever they can: they get labor organizers arrested and driven out of the city, and the law is always on their side and helps them do it.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.4.7
+  kind: p
+  original: Or they resort to the trick of forming fake labor bodies, yellow company unions, which can be relied on to do the bosses' bidding.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.5.1
+  kind: p
+  original: It is easy to understand why the masters don't want you to be organized, why they are afraid of a real labor union.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.5.2
+  kind: p
+  original: They know very well that a strong, fighting union can compel higher wages and better conditions, which means less profit for the plutocrats.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.5.3
+  kind: p
+  original: That is why they do everything in their power to stop labor from organizing.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.5.4
+  kind: p
+  original: When they can't stop it, they try their best to weaken the union or to corrupt its leaders, so that the union should not be dangerous to the bosses' interests.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.1
+  kind: p
+  original: The masters have found a very effective way to paralyze the strength of organized labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.2
+  kind: p
+  original: They have persuaded the workers that they have the same interests as the employers; they have made them believe that capital and labor have 'identical interests', and that what is good for the employer is also good for his employees.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.3
+  kind: p
+  original: They have given it the fine sounding name of 'Harmony between capital and labor'.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.4
+  kind: p
+  original: If your interests are the same as those of your boss, then why should you fight him?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.5
+  kind: p
+  original: That is what they tell you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.6
+  kind: p
+  original: 'The capitalist press, the government, the school, and the church all preach the same thing: that you live in peace and amity with your employer.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.7
+  kind: p
+  original: 'It is good for the industrial magnates to have their workers believe that they are ''partners'' in a common business: they will then work hard and faithfully because it is ''to their own interests''; the workers will not think of fighting their masters for better conditions, but they will be patient and wait until the employer can ''share his prosperity'' with them.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.8
+  kind: p
+  original: They will also consider the interests and well-being of 'their' country and they will not 'disturb industry' and the 'orderly life of the community' by strikes and stoppage of work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.9
+  kind: p
+  original: If you listen to your exploiters and their mouthpieces you will be 'good' and consider only the interests of your masters, of your city and country -- but no one cares about your interests and those of your family, the interests of your union and of your fellow workers of the laboring class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.10
+  kind: p
+  original: '''Don''t be selfish'', they admonish you, while the boss is getting rich by your being good and unselfish.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.6.11
+  kind: p
+  original: And they laugh in their sleeves and thank the Lord that you are such an idiot.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.7.1
+  kind: p
+  original: But if you have followed me till now, then you know that the interests of capital and labor are not the same.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.7.2
+  kind: p
+  original: No greater lie was ever invented than the so-called 'identity of interests'.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.7.3
+  kind: p
+  original: You know that labor produces all the wealth of the world, and capital itself is only the accumulated products of labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.7.4
+  kind: p
+  original: You know that there can be no capital, no wealth of any kind, except as the result of labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.7.5
+  kind: p
+  original: So that by right all the wealth belongs to labor, to the men and women who have created it and keep on creating it by their brain and brawn; that is, to the industrial, agrarian, and mental workers of the world; to the whole working class, in short.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.8.1
+  kind: p
+  original: You know also that the capital owned by the masters is stolen property, stolen products of labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.8.2
+  kind: p
+  original: Capitalist industry is the process of continuing to appropriate the products of labor for the benefit of the master class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.8.3
+  kind: p
+  original: The masters, in other words, exist and grow rich by keeping for themselves the products of your toil.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.8.4
+  kind: p
+  original: Yet you are asked to believe that you, the workers, have the same interests as your exploiters and robbers!
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.8.5
+  kind: p
+  original: Can any one but a downright fool be taken in by such a plain fraud?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.9.1
+  kind: p
+  original: It is clear that your interests as a worker are different from the interests of your capitalistic masters.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.9.2
+  kind: p
+  original: 'More than different: they are entirely opposite; in fact, contrary, antagonistic to each other.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.9.3
+  kind: p
+  original: The better wages the boss pays you, the less profit he makes out of you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.9.4
+  kind: p
+  original: It does not require great philosophy to understand that.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.9.5
+  kind: p
+  original: You can't get away from it, and no twisting and quibbling can change this solid truth.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.1
+  kind: p
+  original: The very existence of labor unions is itself proof of this, though most of the unions and their members don't understand it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.2
+  kind: p
+  original: If the interests of labor and capital are the same, why the union?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.3
+  kind: p
+  original: If the boss really believes that what is good for him, as a boss, is also good for you, his employee, then he will certainly treat you right; he will pay you the highest wages possible, so what's the use of having your union?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.4
+  kind: p
+  original: 'But you know that you do need the union: you need it to help you fight for better wages and better conditions of work.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.5
+  kind: p
+  original: To fight whom?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.6
+  kind: p
+  original: Your boss, of course, your employer, the manufacturer, the capitalist.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.7
+  kind: p
+  original: But if you have to fight him, then it does not look as if your interests and his are the same, does it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.8
+  kind: p
+  original: What becomes of the precious 'identity of interests' then?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.9
+  kind: p
+  original: Or maybe you are fighting your boss for better wages because he is so foolish that he does not understand his own interests?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.10.10
+  kind: p
+  original: Maybe he does not understand that it is good for him to pay you more?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.11.1
+  kind: p
+  original: Well, you can see to what nonsense the idea of the 'identity of interests' leads.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.11.2
+  kind: p
+  original: And still, the average labor union is built on this 'identity of interests'.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.11.3
+  kind: p
+  original: There are some exceptions, of course, such as the Industrial Workers of the World (I.W.W.), the revolutionary syndicalist unions, and other class-conscious labor organizations.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.11.4
+  kind: p
+  original: They know better.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.11.5
+  kind: p
+  original: But the ordinary unions, such as those belonging to the American Federation of Labor in the United States, or the conservative unions of England, France, Germany, and other countries, all proclaim the identity of interests between labor and capital.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.11.6
+  kind: p
+  original: Yet as we have just seen, their very existence, their strikes and struggles all prove that the 'identity' is a fake and a lie.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.11.7
+  kind: p
+  original: How does it happen then that the unions pretend to believe in the identity of interests, while their very existence and activity deny it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.12.1
+  kind: p
+  original: It is because the average worker does not stop to think for himself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.12.2
+  kind: p
+  original: He relies upon his union leaders and the newspapers to do it for him, and they see to it that he should not do any straight thinking.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.12.3
+  kind: p
+  original: For if the workers should begin to think for themselves, they would soon see through the whole scheme of graft, deceit, and robbery which is called government and capitalism, and they would not stand for it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.12.4
+  kind: p
+  original: They would do as the people had done before at various times.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.12.5
+  kind: p
+  original: As soon as they understood that they were slaves, they destroyed slavery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.12.6
+  kind: p
+  original: Later on, when they realized that they were serfs, they did away with serfdom.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.12.7
+  kind: p
+  original: And as soon as they will realize that they are wage slaves, they will also abolish wage slavery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.13.1
+  kind: p
+  original: You see, then, that it is to the interests of capital to keep the workers from understanding that they are wage slaves.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.13.2
+  kind: p
+  original: The 'identity of interests' swindle is one of the means of doing it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.14.1
+  kind: p
+  original: But it is not only the capitalist who is interested in thus duping the workers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.14.2
+  kind: p
+  original: All those who profit by wage slavery are interested in keeping up the system, and all of them naturally try to prevent the workers from understanding the situation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.15.1
+  kind: p
+  original: 'We have seen before to whose advantage it is to keep things as they are: to rulers and governments, to the churches, to the middle-classes in short, to all who live on the toil of the masses.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.15.2
+  kind: p
+  original: But even the labor leaders themselves are interested in keeping up wage slavery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.15.3
+  kind: p
+  original: Most of them are too ignorant to see through the fraud, and so they really believe that capitalism is all right and that we can't do without it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.15.4
+  kind: p
+  original: Yet others, the more intelligent ones, know the truth very well, but as highly paid and influential union officials they benefit by the continuation of the capitalist system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.15.5
+  kind: p
+  original: They know that if the workers should see through the whole thing, they would call their leaders to account for having misled and deceived them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.15.6
+  kind: p
+  original: They would revolt against their slavery and their misleaders -- it might come to a revolution, as has happened often before in history.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.15.7
+  kind: p
+  original: But labor leaders don't care for revolution; they prefer to let well enough alone, for things are well enough for them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.16.1
+  kind: p
+  original: Indeed, the labor misleaders don't favor revolution; they are even opposed to strikes and try to prevent them whenever they can.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.17.1
+  kind: p
+  original: When a strike does break out they will see to it that the men 'don't go too far,' and they will do their best to settle the differences with the employer by 'arbitration,' in which the workers usually get the worst of it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.17.2
+  kind: p
+  original: They will hold conferences with the bosses and beg for some minor concessions, and only too often they will compromise the strike to the disadvantage of the union -- but in any and all cases they will exhort the workers to 'preserve law and order,' to keep quiet, and be patient.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.17.3
+  kind: p
+  original: They will sit at the same table with the exploiters, be wined and dined by them, and appeal to the government to 'intercede' and settle the 'trouble,' but they will be mighty careful never to mention the source of all the labor troubles, never to touch upon wage slavery itself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.18.1
+  kind: p
+  original: Have you ever seen a single labor leader, of the American Federation of Labor, for instance, stand up and declare that the whole wage system is pure robbery and swindle, and demand for the workers the full product of his toil?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.18.2
+  kind: p
+  original: Have you ever heard of any 'regular' labor leader in any country do that?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.18.3
+  kind: p
+  original: I never did, nor has any one else.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.18.4
+  kind: p
+  original: On the contrary, when some decent man dares do so, it is the labor leaders who are the first to declare him a disturber, an 'enemy of the workers', a socialist or an anarchist.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.18.5
+  kind: p
+  original: They are the first to cry 'Crucify him!' and the unthinking workers unfortunately echo them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.19.1
+  kind: p
+  original: Such men are crucified, because capital and government feel safe in doing it as long as the people approve of it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.20.1
+  kind: p
+  original: Do you see the point, my friend?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.20.2
+  kind: p
+  original: Does it look as if your labor leaders want you to get next to things, to understand that you are a wage slave?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.20.3
+  kind: p
+  original: Do they not really serve the interests of the masters?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.21.1
+  kind: p
+  original: The union leaders and politicians -- the more intelligent ones -- know full well what great power labor could wield as the sole producer of the wealth of the world.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.21.2
+  kind: p
+  original: But they don't want you to know it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.21.3
+  kind: p
+  original: They don't want you to know that the workers, properly organized and enlightened, could do away with their slavery and subjection.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.21.4
+  kind: p
+  original: They tell you instead that your union is there only to help you get better wages, though they are aware that you won't improve your condition very much within capitalism; and that you must always remain a wage slave whatever pay the boss may give you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.21.5
+  kind: p
+  original: They know very well that even when you do succeed, by means of a strike, in getting a raise, you lose it again in the increased cost of living, not to speak of the wages you lose while you are out on strike.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.22.1
+  kind: p
+  original: Statistics show that most of the important strikes are lost.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.22.2
+  kind: p
+  original: But let us suppose that you won your strike and that you were out only a few weeks.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.22.3
+  kind: p
+  original: In that time you have lost more in wages than you can gain back working months at the higher pay.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.1
+  kind: p
+  original: Take a simple example.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.2
+  kind: p
+  original: Suppose you were earning 40 dollars a week when you went on strike.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.3
+  kind: p
+  original: 'Let us assume the best possible result: we''ll say that the strike lasted only 3 weeks and that you gained a five dollar increase.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.4
+  kind: p
+  original: During your 3 weeks' strike you lost 120 dollars in wages.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.5
+  kind: p
+  original: Now you get five dollars a week more, and it will take you 24 weeks to get that lost 120 dollars back again.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.6
+  kind: p
+  original: So, after six months work at the higher pay you will just stand even.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.7
+  kind: p
+  original: But how about the increased cost of living in the meantime?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.8
+  kind: p
+  original: Because you are not only a producer, you are also a consumer.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.9
+  kind: p
+  original: And when you go to buy things you will find that they are more expensive than before.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.10
+  kind: p
+  original: Higher wages mean increased cost of living.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.23.11
+  kind: p
+  original: Because what the employer loses by paying you a greater wage he gets back again by raising the price of his product.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.24.1
+  kind: p
+  original: You can see, then, that the whole idea of higher wages is in reality very misleading.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.24.2
+  kind: p
+  original: It makes the worker think that he is actually better off when he gets more pay, but the fact is -- so far as the whole working class is concerned -- that whatever the worker gains by higher wages he loses as a consumer, and in the long run the situation remains the same.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.24.3
+  kind: p
+  original: At the end of a year of 'higher wages' the worker has no more than after a year of 'lower wages.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.24.4
+  kind: p
+  original: Sometimes he is even worse off, because the cost of living increases much faster than wages.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.25.1
+  kind: p
+  original: That is the general rule.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.25.2
+  kind: p
+  original: Of course there are particular factors that affect wages as well as the cost of living, such as scarcity of materials or of labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.25.3
+  kind: p
+  original: But we need not go into special situations, into cases of industrial or financial crisis, or times of unusual prosperity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.25.4
+  kind: p
+  original: What concerns us is the regular situation, the normal condition of the workingman.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.25.5
+  kind: p
+  original: And the normal condition is that he always remains a workingman, a wage slave, earning just enough to enable him to live and to continue to work for his boss.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.25.6
+  kind: p
+  original: You will find exceptions now and then, as of a worker inheriting or otherwise getting hold of some money, which enables him to go into business, or inventing something that may bring him wealth.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.25.7
+  kind: p
+  original: But such cases are exceptions and they do not alter your condition; that is, the condition of the average toiler, of the millions of workingman all over the world.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.26.1
+  kind: p
+  original: So far as those millions are concerned, and so far as you, as one of them, are concerned, you remain a wage slave, whatever your work or your pay, and there is no chance for you to be anything else under the system of capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.27.1
+  kind: p
+  original: Now, then, you might justly ask, 'What is the use of the union?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.27.2
+  kind: p
+  original: What are the union leaders doing about it?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.28.1
+  kind: p
+  original: The truth is that your union leaders do nothing about it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.28.2
+  kind: p
+  original: On the contrary, they do everything they can to keep you a wage slave.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.28.3
+  kind: p
+  original: They do it by making you believe that capitalism is all right and by having you support the existing system with its government and 'law and order.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.28.4
+  kind: p
+  original: They fool you by telling you that it can't be otherwise, just as the boss the school, the church, and the government do.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.28.5
+  kind: p
+  original: 'In fact, your labor leader is doing the same work for capitalism that your political leader is doing for the government: both support and get you to support the present system of injustice and exploitation.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.29.1
+  kind: p
+  original: '''But the union,'' you say, ''why doesn''t the union change things?'''
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.30.1
+  kind: p
+  original: The union could change things.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.30.2
+  kind: p
+  original: But what is the union?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.30.3
+  kind: p
+  original: The union is just you and the other fellow and more of them -- the membership and the officials.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.30.4
+  kind: p
+  original: You realize now that the officials, the labor leaders, are not interested in changing things.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.30.5
+  kind: p
+  original: Then it is up to the membership to do it, isn't it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.31.1
+  kind: p
+  original: That's it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.31.2
+  kind: p
+  original: But if the membership -- the workers in general -- don't see what it is all about, then the union can't do anything.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.31.3
+  kind: p
+  original: It means, therefore, that it is necessary to get the membership to understand the real situation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.32.1
+  kind: p
+  original: This should be the true purpose of the labor union.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.32.2
+  kind: p
+  original: It should be the union's business to enlighten its members about their condition, to show them why and how they are robbed and exploited, and find ways and means of doing away with it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.33.1
+  kind: p
+  original: That would be fulfilling the union's true purpose of protecting the interests of the worker.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.33.2
+  kind: p
+  original: The abolition of the capitalistic order of things with its government and law would be the only real defense of labor's interests.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.33.3
+  kind: p
+  original: And while the union would be preparing for that, it would also be looking after the immediate needs of labor, the improvement of present conditions, so far as that is possible within capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.34.1
+  kind: p
+  original: But the ordinary, conservative union stands, as we have seen, for capitalism and for everything connected with it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.34.2
+  kind: p
+  original: It takes it for granted that you are a worker and that you are going to stay one, and that things must remain as they are.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.34.3
+  kind: p
+  original: It asserts that all the union can do is to help you get a little better wages, cut down your hours of work, and improve the conditions under which you toil.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.34.4
+  kind: p
+  original: It considers the employer a business partner, as it were, and it makes contracts with him.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.34.5
+  kind: p
+  original: But it never questions why one of the partners -- the boss -- gets rich from that kind of contract, while the other partner, the worker, always remains poor, labors hard, and dies a wage slave.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.34.6
+  kind: p
+  original: It doesn't seem to be an equal partnership, somehow.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.34.7
+  kind: p
+  original: It looks more like a confidence game, doesn't it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.35.1
+  kind: p
+  original: Well, it is.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.35.2
+  kind: p
+  original: It is a game in which one side does all the pulling of the chestnuts out of the fire, while the other side takes possession of them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.35.3
+  kind: p
+  original: A very unequal partnership, and all the striking of the workers is merely to beg or compel the capitalistic partner to give up a few chestnuts out of his big heap.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.35.4
+  kind: p
+  original: A skin game, for all that, even when the worker succeeds in getting a few extra nuts.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.36.1
+  kind: p
+  original: Yet they speak to you of your dignity, of the 'dignity of labor.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.36.2
+  kind: p
+  original: Can you think of any greater insult?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.36.3
+  kind: p
+  original: You slave for the masters all your life, you serve them and keep them in comfort and luxury, you let them lord it over you, and in their hearts they laugh at you and despise you for your stupidity -- and then they talk to you of your 'dignity!'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.37.1
+  kind: p
+  original: From pulpit and platform, in the school and lecture room, every labor leader and politician, every exploiter and grafter extols the 'dignity of labor', while himself all the time sitting comfortably on your back.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.37.2
+  kind: p
+  original: Don't you see how they are playing you for a sucker?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.38.1
+  kind: p
+  original: What is the union doing about it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.38.2
+  kind: p
+  original: What are your labor leaders doing for the fat salary they make you pay them?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.38.3
+  kind: p
+  original: They are busy 'organizing' you, they are busy telling you what a fine fellow you are; how big and strong your union is, and how much your officials are doing for you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.38.4
+  kind: p
+  original: But what are they doing?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.38.5
+  kind: p
+  original: Their time is taken up with petty matters of procedure, with factional fights, with questions of jurisdiction, with elections of officers, with conferences and conventions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.38.6
+  kind: p
+  original: You pay for it all, of course, and that is why your officials are always in favor of a big union treasury, but what have you got from it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.38.7
+  kind: p
+  original: You keep on working in the factory or mill and paying your dues, and your labor leader cares blessed little how hard you toil or how you live, and you have to make a big racket at your union meeting to compel attention to your needs and your complaints.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.39.1
+  kind: p
+  original: When the question of a strike is taken up you will notice, as I have mentioned before, that the leaders generally oppose it -- for they also like the boss and the ruler, want 'peace and quiet' instead of the discomforts involved in a fight.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.39.2
+  kind: p
+  original: Whenever they can, the union leaders will dissuade you from striking, and sometimes even directly prevent and forbid it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.39.3
+  kind: p
+  original: They will outlaw your organization if you go on strike without their consent.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.39.4
+  kind: p
+  original: But if the pressure is too strong for them to resist they will graciously 'authorize' the strike.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.39.5
+  kind: p
+  original: Just imagine -- you work hard and from your scanty earnings you support the union officials, who should serve you, yet you have to get their permission to improve your condition!
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.39.6
+  kind: p
+  original: It's because you have made them the bosses of your organization, just as you have made the government your master instead of your servant -- or as you permit the policeman, whom you pay with your taxes, to order you about instead of you giving him orders.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.40.1
+  kind: p
+  original: Did you ever ask yourself how it happens that when you are out on strike (and at all other times as well) the law and the whole machinery of government is always on the side of the boss?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.40.2
+  kind: p
+  original: Why, the strikers number thousands while the boss is only one, and they and he are supposed to be citizens of equal rights -- yet, strange to say, it's the boss who always has the government at his service.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.40.3
+  kind: p
+  original: He can get the courts to issue an injunction against your 'interfering' with 'his' business, he can have the police club you off the picket line, he can have you arrested and jailed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.40.4
+  kind: p
+  original: Did you ever hear of a mayor, chief of police, or governor order out the police or militia to protect your interests in a strike?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.40.5
+  kind: p
+  original: Queer, isn't it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.40.6
+  kind: p
+  original: Again, the boss can get plenty of scabs and blacklegs, under police protection, to help break your strike, because you have been working so many hours that there is always an army of unemployed on hand ready to take your place.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.40.7
+  kind: p
+  original: Generally you lose your strike because your labor leaders did not permit you to organize in the right way.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.41.1
+  kind: p
+  original: I have seen, for instance, bricklayers on a New York skyscraper lay down their tools, while the carpenters and iron workers on the same job remained at work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.41.2
+  kind: p
+  original: The strike did not concern them, their unions said, because they belonged to another trade; or they could not join the strikers because that would be breaking the contract their organizations had made with the boss.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.41.3
+  kind: p
+  original: 50 they kept at work on the building where their brother union men had struck.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.41.4
+  kind: p
+  original: That is, they were actually scabbing and helping to break the strike of the bricklayers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.41.5
+  kind: p
+  original: Because, forsooth, they belonged to another craft, to a different trade!
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.41.6
+  kind: p
+  original: As if the struggle of labor against capital were a matter of craft and not the common cause of the whole working class!
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.42.1
+  kind: p
+  original: 'Another example: the coal miners of Pennsylvania are on strike, and the coal miners of Virginia are taxed to help the strikers with money.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.42.2
+  kind: p
+  original: The Virginia miners remain at work because they are 'bound by contract'.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.42.3
+  kind: p
+  original: They keep on mining coal, so that the coal magnates can supply the market and lose nothing by the strike of the Pennsylvania miners.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.42.4
+  kind: p
+  original: Sometimes they even gain by making the strike an excuse for raising the price of coal.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.42.5
+  kind: p
+  original: Can you wonder that the Pennsylvania miners lose the strike, since their own fellow miners scab on them?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.42.6
+  kind: p
+  original: But if the workers understood their true interests if they would be organized not by craft or trade but by industries, so that the whole industry -- and if necessary the whole working class -- could strike as one man, would any strike be lost?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.43.1
+  kind: p
+  original: We shall return to this subject.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.43.2
+  kind: p
+  original: Just now I want to point out to you that your union, as at present organized, and your union officials are not built for effectively fighting capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.43.3
+  kind: p
+  original: Not built even for successfully conducting strikes.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.43.4
+  kind: p
+  original: They cannot materially improve your condition.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.44.1
+  kind: p
+  original: They serve only to keep the workers divided into different and often opposing organizations; they train them to believe that capitalism is all right; they paralyze their initiative and ability to think and act in a class conscious manner.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.44.2
+  kind: p
+  original: That is why the labor leaders and the conservative unions are the strongest bulwark of existing institutions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.44.3
+  kind: p
+  original: They are the backbone of capitalism and of government, the best support of 'law and order,' and the reason why you remain in wage slavery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.45.1
+  kind: p
+  original: '''But we ourselves choose our union officials,'' you object; ''if the present ones are no good, we can elect others.'''
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.46.1
+  kind: p
+  original: Of course, you can elect new leaders, but does it make any difference whether this or that man is your leader, whether it is Gompers or Green, Jouhaux in France, or Thomas in England, as long as your union sticks to the same foolish ideas and false methods, believes in capitalism and supports the 'harmony of interests', divides the workers and reduces their strength by craft organization, makes contracts with the boss which bind the membership and keep them scabbing on their fellows, and in many other ways upholds the régime of your bondage?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.47.1
+  kind: p
+  original: '''Then the union is no good?'' you demand.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.48.1
+  kind: p
+  original: In union there is strength, but it has to be a real union, a true organization of labor, because the workers everywhere have the same interests no matter what work they do or to what particular craft they belong.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.48.2
+  kind: p
+  original: Such a union would be based on the mutual interests and solidarity of labor throughout the world.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.48.3
+  kind: p
+  original: It would be conscious of its tremendous power as the creator of all wealth.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.49.1
+  kind: p
+  original: '''Power!'' you object.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.49.2
+  kind: p
+  original: '''You said we''re slaves!'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.49.3
+  kind: p
+  original: What power can slaves have?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C11.50.1
+  kind: p
+  original: Let us see about it, then.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

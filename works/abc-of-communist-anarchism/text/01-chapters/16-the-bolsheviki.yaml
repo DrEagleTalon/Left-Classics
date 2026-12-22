@@ -1,0 +1,1256 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C16
+title_original: 'Chapter 16: The Bolsheviki'
+title_en: 'Chapter 16: The Bolsheviki'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C16.0.1
+  kind: heading
+  original: 'Chapter 16: The Bolsheviki'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.1.1
+  kind: p
+  original: Who were the Bolsheviki, and what did they want?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.2.1
+  kind: p
+  original: Up to the year 1903, the Bolsheviki were members of the Russian Socialist Party; that is, Social Democrats, followers of Karl Marx and his teachings.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.2.2
+  kind: p
+  original: In that year the Social Democratic Labor Party of Russia split on the question of organization and other minor matters.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.2.3
+  kind: p
+  original: Under the leadership of Lenin the opposition formed a new party, which called itself Bolshevik.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.2.4
+  kind: p
+  original: The old party became known as Menshevik.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C16.N1
+- id: C16.3.1
+  kind: p
+  original: The Bolsheviki were more revolutionary than the mother party from which they seceded.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.3.2
+  kind: p
+  original: When the world war broke out they did not betray the cause of the workers and join the patriotic jingoes, as did the majority of the other Socialist parties.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.3.3
+  kind: p
+  original: To their credit be it said that, like most of the Anarchists and Left Socialists Revolutionists, the Bolsheviki opposed the war on the ground that the proletariat had no interest in the quarrels of conflicting capitalist groups.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.3.4
+  kind: p
+  original: When the February Revolution began the Bolsheviki realized that political changes alone would do no good, would not solve the labor and social problems.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.3.5
+  kind: p
+  original: They knew that putting one government in place of another would not help matters.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.3.6
+  kind: p
+  original: What was needed was a radical, fundamental change.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.4.1
+  kind: p
+  original: Though Marxists like their Menshevik step-brothers (believers in the theories of Karl Marx), the Bolsheviki did not agree with the Mensheviki in their attitude to the great upheaval.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.4.2
+  kind: p
+  original: They scorned the idea that Russia could not have a proletarian revolution because capitalist industry had not developed there to its fullest possibilities.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.4.3
+  kind: p
+  original: They realized that it was not merely a bourgeois political change that was taking place.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.4.4
+  kind: p
+  original: They knew that the people were not satisfied with the abolition of the Tsar and not content with a constitution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.4.5
+  kind: p
+  original: They saw that things were developing further.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.4.6
+  kind: p
+  original: They understood that the taking of the land by the peasantry and the growing expropriation of the possessing classes did not signify "reform."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.4.7
+  kind: p
+  original: Closer to the masses than the Mensheviki, the Bolsheviki felt the popular pulse and more correctly judged the spirit and purpose of the tremendous events.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.4.8
+  kind: p
+  original: It was foremost of all Lenin, the Bolshevik leader, who believed that the time was approaching when he and his Party might grasp the reins of government and establish Socialism on the Bolshevik plan.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.5.1
+  kind: p
+  original: Bolshevik Socialism meant the seizing of political power by the Bolsheviki in the name of the proletariat.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.5.2
+  kind: p
+  original: They agreed with the Anarchists that Communism would be the best economic system; that is, the land, the machinery of production and distribution, and all public utilities should be owned in common, excluding private possession in those things.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.5.3
+  kind: p
+  original: But while the Anarchists wanted the people as a whole to be the owners, the Bolsheviki held that everything must be in the hands of the State, which meant that the government would not only be the political ruler of the country but also its industrial and economic master.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.5.4
+  kind: p
+  original: The Bolsheviki as Marxists believed in a strong government to run the country, with absolute power over the lives and fortunes of the people.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.5.5
+  kind: p
+  original: In other words, the Bolshevik idea was a dictatorship, that dictatorship to be in the hands of themselves, of their political Party.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.6.1
+  kind: p
+  original: They called such an arrangement the "dictatorship of the proletariat," because their Party, they said, represented the best and foremost element, the advance guard of the working class, and their Party should therefore be dictator in the name of the proletariat.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.7.1
+  kind: p
+  original: The great difference between the Anarchists and the Bolsheviki was that the Anarchists wanted the masses to decide and manage their affairs for themselves, through their own organizations, without orders from any political party.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.7.2
+  kind: p
+  original: They wanted real liberty and voluntary coöperation in joint ownership.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.7.3
+  kind: p
+  original: The Anarchists therefore called themselves free Communists, or Communist Anarchists, while the Bolsheviki were compulsory, governmental or State Communists.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.7.4
+  kind: p
+  original: The Anarchists didn't want any State to dictate to the people, because such dictation, they argued, always means tyranny and oppression.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.7.5
+  kind: p
+  original: The Bolsheviki, on the other hand, while repudiating the capitalist State and bourgeois dictatorship, wanted the State and the dictatorship to be theirs, of their Party.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.8.1
+  kind: p
+  original: You can therefore see that there is all the difference in the world between the Anarchists and the Bolsheviki.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.8.2
+  kind: p
+  original: The Anarchists are opposed to all government; the Bolsheviki are strong for government on condition that it is in their hands.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.8.3
+  kind: p
+  original: '"They are not against the big stick," as a clever friend of mine is wont to say; "they only want to be at the right end of it."'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.9.1
+  kind: p
+  original: But the Bolsheviki realized that the views and methods advocated by the Anarchists were sound and practical, and that only such methods could assure the success of the Revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.9.2
+  kind: p
+  original: They decided to make use of Anarchist ideas for their own purposes.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.9.3
+  kind: p
+  original: So it happened that although the Anarchists were themselves too weak in numbers to reach the masses, they succeeded in influencing the Bolsheviki, who presently began to advocate Anarchist methods and tactics, pretending of course that they were their own.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.10.1
+  kind: p
+  original: But they were not their own.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.10.2
+  kind: p
+  original: You might say that it does not matter who advocates or helps to carry out an idea that will benefit the people.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.10.3
+  kind: p
+  original: But if you think it over a bit you will realize that it matters very much, as all history and particularly the Russian Revolution proves.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.11.1
+  kind: p
+  original: It matters because everything depends on the motives, on the purpose and spirit in which a thing is carried out.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.11.2
+  kind: p
+  original: Even the best idea can be applied in such a manner as to bring much harm.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.11.3
+  kind: p
+  original: Because the masses, fired by the great idea, may fail to notice how, in what manner, and by what means it is being carried out.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.11.4
+  kind: p
+  original: But if carried out in the wrong spirit or by false means, even the noblest and finest idea can be turned to the ruin of the country and its people.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.12.1
+  kind: p
+  original: That is just what happened in Russia.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.12.2
+  kind: p
+  original: The Bolsheviki advocated and partly carried out Anarchist ideas, but the Bolsheviki were not Anarchists and they did not at heart believe in those ideas.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.12.3
+  kind: p
+  original: They used them for their own purposes -- purposes that were not Anarchistic, that were really anti-Anarchistic, against the Anarchist idea.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.12.4
+  kind: p
+  original: What were those Bolshevik purposes?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.13.1
+  kind: p
+  original: The Anarchist idea was to do away with oppression of every kind, to abolish the rule of one class over another, to substitute the management of things for the mastery of man over man, to secure liberty and well-being for all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.13.2
+  kind: p
+  original: Anarchist methods were calculated to bring about such a result.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.14.1
+  kind: p
+  original: The Bolsheviki used the Anarchist methods for an entirely different purpose.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.14.2
+  kind: p
+  original: 'They did not want to abolish political domination and government: they only meant to get it into their own hands.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.14.3
+  kind: p
+  original: Their object was, as already explained, to gain control of political power by their Party and establish a Bolshevik dictatorship.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.14.4
+  kind: p
+  original: It is necessary to get this very clearly in order to understand what happened in the Russian Revolution and why "proletarian dictatorship" quickly became a Bolshevik dictatorship over the proletariat.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.1
+  kind: p
+  original: It was soon after the February Revolution that the Bolsheviki began to proclaim Anarchist principles and tactics.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.2
+  kind: p
+  original: Among these were "direct action," "the general strike," "expropriation," and similar modes of action by the masses.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.3
+  kind: p
+  original: As I have said, the Bolsheviki as Marxists did not believe in such methods.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.4
+  kind: p
+  original: At least they had not believed in them until the Revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.5
+  kind: p
+  original: For years previously Socialists everywhere, including the Bolsheviki, had ridiculed the Anarchist advocacy of the general strike as the strongest weapon of the workers in their struggle against capitalist exploitation and government oppression.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.6
+  kind: p
+  original: '"The general strike is general nonsense," was the war cry of Socialists against the Anarchists.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.7
+  kind: p
+  original: Socialists did not want the workers to resort to direct mass action and the general strike, because it might lead to revolution and the taking of things into their own hands.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.8
+  kind: p
+  original: The Socialists wanted no independent revolutionary action by the masses.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.9
+  kind: p
+  original: They advocated political activity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.15.10
+  kind: p
+  original: They wanted the workers to put them, the Socialists, in power, so they could do the revolutionizing.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.16.1
+  kind: p
+  original: If you glance over the Socialist writings for the past forty years, you will be convinced that Socialists were always against the general strike and direct action, as they were also opposed to expropriation and revolutionary syndicalism, which is another name for workers' soviets.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.16.2
+  kind: p
+  original: Socialist congresses passed drastic resolutions against, and Socialist agitators fiercely denounced, all such revolutionary tactics.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.17.1
+  kind: p
+  original: But the Bolsheviki accepted these Anarchist methods and began advocating them with new-born conviction.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.17.2
+  kind: p
+  original: Not, of course, at the outbreak of the Revolution, in February, 1917.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.17.3
+  kind: p
+  original: They did it much later, when they saw that the masses were not content with mere political changes and were demanding bread instead of a constitution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.17.4
+  kind: p
+  original: The swiftly moving events of the Revolution compelled the Bolsheviki to fall in line with the most radical popular aspirations in order not to be left behind by the Revolution, as happened to the Mensheviki, to the Right Socialists Revolutionists, the Constitutional Democrats, and to other reformers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.1
+  kind: p
+  original: Very sudden was this Bolshevik acceptance of Anarchist methods, because only a short time before they had been insistently calling for the Constituent Assembly.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.2
+  kind: p
+  original: For months following the February Revolution they were demanding the convocation of a representative body to determine the form of government that Russia was to have.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.3
+  kind: p
+  original: It was right for the Bolsheviki to favor the Constituent Assembly, since they were Marxists and pretended to believe in majority rule.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.4
+  kind: p
+  original: The Constituent Assembly was to be elected by the entire people, and the majority in the Assembly was to decide matters.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.5
+  kind: p
+  original: But the real reason why the Bolsheviki agitated for the Assembly was that they believed the masses were with them and that they, the Bolshevik Party, would he sure of a majority in the Assembly.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.6
+  kind: p
+  original: Presently, however, it became clear that they would prove an insignificant minority in that body.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.7
+  kind: p
+  original: Their hope to dominate it vanished.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.8
+  kind: p
+  original: As good governmentalists and believers in majority rule they should have bowed to the will of the people.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.9
+  kind: p
+  original: But that did not suit the plans of Lenin and his friends.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.18.10
+  kind: p
+  original: They looked about for other ways of getting control of the government, and their first step was to begin a vehement agitation against the Constituent Assembly.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.19.1
+  kind: p
+  original: To be sure, the Assembly could give nothing of value to the country.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.19.2
+  kind: p
+  original: It was a mere talking machine, lacking all vitality, and unable to accomplish any constructive work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.19.3
+  kind: p
+  original: The Revolution was a fact outside and independent of the Constituent Assembly, independent of any legislative or governmental body.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.19.4
+  kind: p
+  original: It began and was developing in spite of government and constitution, in spite of all opposition, in defiance of law.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.19.5
+  kind: p
+  original: In its entire character it was unlawful, non-governmental, even anti- governmental.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.19.6
+  kind: p
+  original: The Revolution followed the healthy natural impulses of the people, their needs and aspirations.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.19.7
+  kind: p
+  original: In the truest sense it was Anarchistic in spirit and deed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.19.8
+  kind: p
+  original: Only the Anarchists, those governmental heretics who believe in liberty and popular initiative as the cure for social ills, welcomed the Revolution as it was and worked for its further growth and deepening, so as to bring the entire life of the country within the sphere of its influence.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.20.1
+  kind: p
+  original: All the other parties, including the Bolsheviki, had the sole object of lassoing the revolutionary movement and tying it to their particular band-wagon.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.20.2
+  kind: p
+  original: The Bolsheviki needed the support of the masses to wrest political power for their Party and to proclaim the Communist dictatorship.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.20.3
+  kind: p
+  original: Seeing that there was no hope of accomplishing this through the Constituent Assembly, they turned against it, joined the Anarchists in condemning it, and later forcibly dispersed it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.20.4
+  kind: p
+  original: But you can see that while the Anarchists could do this honestly, in keeping with their no-government ideas, similar action on the part of the Bolsheviki was rank hypocrisy and political trickery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.21.1
+  kind: p
+  original: Together with their opposition to the Constituent Assembly the Bolsheviki borrowed from the Anarchist arsenal a number of other militant tactics.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.21.2
+  kind: p
+  original: Thus they proclaimed the great war cry, "All power to the Soviets," advised the workers to ignore and even defy the Provisional Government, and to resort to direct mass action to carry out their demands.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.21.3
+  kind: p
+  original: At the same time they also adopted the Anarchist methods of the general strike and energetically agitated for the "expropriation of the expropriators."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.22.1
+  kind: p
+  original: It is important to keep in mind that these tactics of the Bolsheviki were not, as I have already pointed out, the logical outcome of their ideas, but only a means of gaining the confidence of the masses with the object of achieving political domination.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.22.2
+  kind: p
+  original: Indeed, those methods were really opposed to Marxist theories and were not believed in by the Bolsheviki.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.22.3
+  kind: p
+  original: It was therefore not surprising that, once in power, they repudiated all those anti-Marxist ideas and tactics.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.23.1
+  kind: p
+  original: The Anarchist mottoes proclaimed by the Bolsheviki did not fail to bring results.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.23.2
+  kind: p
+  original: The masses rallied to their flag.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.23.3
+  kind: p
+  original: From a Party with almost no influence, with its main leaders, Lenin and Zinoviev, discredited and hiding, with Trotsky and others in prison, they quickly became the most important factor in the movement of the revolutionary proletariat.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C16.N2
+- id: C16.24.1
+  kind: p
+  original: Attentive to the demands of the masses, particularly of the soldiers and workers, voicing their needs with energy and persistence, the Bolsheviki constantly gained greater influence among the people and in the Soviets, especially in those of Petrograd and Moscow.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.24.2
+  kind: p
+  original: The inactivity of the Provisional Government and its failure to undertake any important changes aggravated the general dissatisfaction and resentment, which were soon to break into fury.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.24.3
+  kind: p
+  original: The pusillanimous character of the Kerensky régime served to strengthen the hands of the Bolsheviki in the Soviets.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.24.4
+  kind: p
+  original: Daily the rupture between the latter and the Government grew, presently developing into open antagonism and struggle.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.25.1
+  kind: p
+  original: The evident helplessness of the government, the decision of Kerensky to renew an aggressive movement at the front, together with the reintroduction of the death penalty for military desertion, the persecution of the revolutionary elements and the arrest of their leaders, all hastened the crisis.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.25.2
+  kind: p
+  original: On July 3, 1917, thousands of armed workers, soldiers, and sailors demonstrated in the streets of Petrograd in spite of government prohibition, demanding "All power to the Soviets."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C16.N3
+- id: C16.25.3
+  kind: p
+  original: Kerensky sought to suppress the popular movement.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.25.4
+  kind: p
+  original: He even recalled "trusted" regiments from the front to teach the proletariat of Petrograd a "salutary lesson."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.25.5
+  kind: p
+  original: But in vain were all the efforts of the bourgeoisie, represented by Kerensky, by the Social Democratic leaders and Right Socialists Revolutionists, to stem the rising tide.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.25.6
+  kind: p
+  original: The July demonstrations were suppressed, but within a short time the revolutionary movement swept the Provisional Government away.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.25.7
+  kind: p
+  original: The Petrograd Soviet of soldiers and workers declared the government abolished, and Kerensky saved his life only by fleeing in disguise.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.26.1
+  kind: p
+  original: The masses backed the Petrograd Soviet.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.26.2
+  kind: p
+  original: The example of the capital was soon followed by Moscow, thence spreading throughout the country.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.27.1
+  kind: p
+  original: It was on October 25th that the Provisional Government was declared abolished, its members arrested, and the Winter Palace taken by the military-revolutionary committee of the Petrograd Soviet.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C16.N4
+- id: C16.27.2
+  kind: p
+  original: On the same day the Second All-Russian Congress of Soviets opened its sessions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.27.3
+  kind: p
+  original: Political government was practically abolished in Russia.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.27.4
+  kind: p
+  original: All power was now in the hands of the workers, soldiers, and peasants represented in the Congress.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.27.5
+  kind: p
+  original: 'The latter immediately began to consider steps to carry out the will of the masses: to terminate the war, secure land for the peasants, the industries for the workers, and establish liberty and welfare for all.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.28.1
+  kind: p
+  original: This was the status of the Russian Revolution in October, 1917.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.28.2
+  kind: p
+  original: Beginning with the abolition of the Tsar, it gradually widened and developed into a thorough industrial and economic reorganization of the country.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.28.3
+  kind: p
+  original: The spirit of the people and their needs marked out the further progress of the Revolution toward the rebuilding of life on the foundation of political freedom, economic equality, and social justice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.29.1
+  kind: p
+  original: This could be accomplished only as the previous great changes, from February to October, had been; by the joint effort and free coöperation of the workers and peasants, the latter now joined by the bulk of the army.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.1
+  kind: p
+  original: But such a development did not come within the scheme of the Bolsheviki.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.2
+  kind: p
+  original: As already explained, their aim was to establish a dictatorship wielded by their Party.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.3
+  kind: p
+  original: But a dictatorship means dictation, the imposing of the ruler's will upon the country.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.4
+  kind: p
+  original: The Bolsheviki now felt themselves strong enough to carry out their real object.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.5
+  kind: p
+  original: They dropped the revolutionary and Anarchist mottoes.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.6
+  kind: p
+  original: There must be a vigorous political power, they declared, to carry on the work of the Revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.7
+  kind: p
+  original: Under the guise of protecting the people against the monarchists and the bourgeoisie they began to use repressive measures.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.8
+  kind: p
+  original: As a matter of fact, there were no Tsarist supporters or monarchists in Russia worth mentioning.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.9
+  kind: p
+  original: The people had grown out of Tsarism, and there was no more chance whatever, for a monarchy in Russia.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.10
+  kind: p
+  original: As to the bourgeoisie, there had never been any organized capitalist class in Russia, such as we have in highly developed industrial countries -- in the United States, England, France, and Germany.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.11
+  kind: p
+  original: The Russian bourgeoisie was small in numbers and weak.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.12
+  kind: p
+  original: It continued to exist after the February Revolution only by the protection of the Kerensky Government.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.13
+  kind: p
+  original: The moment the latter was abolished, the bourgeoisie went to pieces.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.14
+  kind: p
+  original: It had neither strength nor means to stop the confiscation of its lands and factories by the peasants and workers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.30.15
+  kind: p
+  original: Strange as it may seem, it is a fact that throughout this whole period of the Revolution the Russian bourgeoisie did not make any organized and effectual attempt to regain its possessions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C16.N5
+- id: C16.31.1
+  kind: p
+  original: Consider how different it would have been in America.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.31.2
+  kind: p
+  original: There the capitalists, who are strong and well organized, would have offered the greatest resistance.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.31.3
+  kind: p
+  original: They would have formed defense bodies to protect themselves and their interests by force of arms.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.31.4
+  kind: p
+  original: I have no doubt they will do so when things begin to happen there as they did in Russia in 1917.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.31.5
+  kind: p
+  original: Not that they will succeed, however.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.31.6
+  kind: p
+  original: But as I say, the Revolution in Russia did not produce any organized and effective bourgeois resistance for the simple reason that there was no real bourgeoisie or capitalist class in that country.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.31.7
+  kind: p
+  original: Military attempts there were indeed, such as that of the Tsarist General Kornilov to attack Petrograd with Cossacks brought from the front, but so harmless was that adventure that Kornilov's army melted away even before he could reach the capital.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.31.8
+  kind: p
+  original: His men went over to the revolutionary garrison of Petrograd almost without firing a gun.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C16.N6
+- id: C16.32.1
+  kind: p
+  original: The point is that when the masses are with the Revolution, there can be no thought of successful resistance by any enemy, no chance of suppressing the Revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.32.2
+  kind: p
+  original: That was the situation in Russia in October, 1917, when the Soviets took the power into their hands.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.33.1
+  kind: p
+  original: The Bolshevik plan was to gain entire and exclusive control of the government for their Party.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.33.2
+  kind: p
+  original: It did not fit into their scheme to permit the people themselves to manage things, through their Soviet organizations.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.33.3
+  kind: p
+  original: As long as the Soviets had the whole say the Bolsheviki could not achieve their purpose.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.33.4
+  kind: p
+  original: It was therefore necessary either to abolish the Soviets or to gain control of them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.34.1
+  kind: p
+  original: To abolish the Soviets was impossible.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.34.2
+  kind: p
+  original: They represented the toiling masses; the Soviet idea had been a cherished dream of the Russian people for centuries.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.34.3
+  kind: p
+  original: Even in the far past Russia had soviets of various kinds, and the entire village life was built on the soviet principle; that is, on the equal right and representation of all members alike.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.34.4
+  kind: p
+  original: The ancient Russian mir, the public assembly to transact the business of the village or town, was one of the forms of the soviet idea.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.35.1
+  kind: p
+  original: The Bolsheviki knew that the revolutionary workers and peasants, as well as the soldiers (who were workers and peasants in uniform), would not stand for the abolition of their soviets.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.35.2
+  kind: p
+  original: There remained the only alternative of getting control of them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.35.3
+  kind: p
+  original: Holding to the Lenin principle that the "end justifies the means," the Bolsheviki did not shrink from any methods whatever to discredit and eliminate the other revolutionary elements from the Soviets.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.35.4
+  kind: p
+  original: They carried on a persistent campaign of venom and detraction for the purpose of deluding the masses and turning them against the other parties, particularly against the Left Socialists Revolutionists and the Anarchists.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.35.5
+  kind: p
+  original: Systematically and by the most Jesuitic means they sought to become the sole power, so as to be able to carry out Lenin's scheme of "proletarian dictatorship."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.36.1
+  kind: p
+  original: By such tactics the Bolsheviki finally succeeded in organizing a Soviet of People's Commissars, which in reality became the new government.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.36.2
+  kind: p
+  original: 'All its members were Bolsheviki, with two minor exceptions: the Commissariats of justice and of Agriculture were headed by Left Socialists Revolutionists.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.36.3
+  kind: p
+  original: Before long these were also eliminated and replaced by Bolsheviki.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.36.4
+  kind: p
+  original: The Soviet of People's Commissars was the political machine of the Bolshevik Party, which was now rechristened into the Communist Party of Russia.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.37.1
+  kind: p
+  original: What this Communist Party stood for, what its objects and purposes were, we already know.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.37.2
+  kind: p
+  original: It openly avowed its determination to secure exclusive Bolshevik domination under the label of the "dictatorship of the proletariat."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.38.1
+  kind: p
+  original: This was fatal to the Revolution and its great aim of a deep social and economic reconstruction, as the subsequent history of Russia has proven.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.39.1
+  kind: p
+  original: Why?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.N1.1.1
+  kind: note
+  original: From the Russian word bolshe, meaning "more" or majority; menshe signifying "less."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.N2.1.1
+  kind: note
+  original: Because of the widely believed but false charge against Lenin of being in the pay of Germany.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.N3.1.1
+  kind: note
+  original: July 16, new style.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.N4.1.1
+  kind: note
+  original: November 7, new style.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.N5.1.1
+  kind: note
+  original: In the South of Russia (the Ukraine) the bourgeoisie did offer some resistance, but only during the rule of the Hetmen Skoropadsky and Petlura, aided by the Allied armies.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.N5.1.2
+  kind: note
+  original: As soon as foreign aid was withdrawn, the Ukrainian bourgeoisie also became helpless.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C16.N6.1.1
+  kind: note
+  original: Real counter-revolution began much later, when Bolshevik terror and dictatorship were in full sway, which alienated the masses and resulted in insurrections.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

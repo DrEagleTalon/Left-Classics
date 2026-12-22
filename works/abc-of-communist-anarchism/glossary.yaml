@@ -1,0 +1,94 @@
+# Glossary of recurring terms in Now and After: The ABC of Communist Anarchism (ABC).
+# Berkman wrote in English, so these entries are about modernising, not translating.
+# `original` gives the words as the 1929 text uses them.
+# status: open (being discussed) | interim (use `interim` until decided) | decided
+
+- term: Anarchism and Anarchy
+  original: Anarchism, Anarchy, Anarchist, the Anarchists
+  literal: Anarchism is the teaching; Anarchy is the condition of society it aims at
+  options: [anarchism, anarchy]
+  interim: anarchism for the teaching, anarchy for the condition, as Berkman separates them
+  status: open
+  verses: [INT.1.1, C19.54.1, C19.N2.1.1, C19.N2.1.2, C20.27.1, C30.34.6]
+  note: Berkman defines the pair in his own note (C19.N2). Keep the two words apart in the draft; do not let one stand for the other. He capitalises both throughout; lower case is fine for a modern draft.
+
+- term: Communist Anarchism
+  original: Communist Anarchism, free communism, the free communism of Anarchy
+  literal: a society without government in which the means of production are held in common and goods are shared by need
+  options: [communist anarchism, anarchist communism, free communism]
+  interim: communist anarchism
+  status: open
+  verses: [C20.28.1, C22.0.1, C22.3.1, C23.3.1, C30.31.2, C30.34.6]
+  note: The book's own name for its goal, and the subtitle. "Anarchist communism" is the more common order today and names the same thing; decide once for the whole draft. "Free communism" (C30.31.2) is Berkman's plainer synonym and can stay.
+
+- term: wage slave
+  original: wage slave, wage slavery, wage slaves
+  literal: a worker who has nothing to sell but labor and so depends on an employer for life itself
+  options: [wage slave, wage slavery]
+  interim: wage slave
+  status: open
+  verses: [C3.20.3, C3.21.2, C3.27.1, C5.11.2, C8.115.10]
+  note: Used 45 times and central to the argument of C2 and C3. Keep it; it is a term of the movement, not a loose figure of speech.
+
+- term: capitalists and the capitalistic class
+  original: capitalistic class, capitalists, the masters, the boss, the employer, plutocrats
+  literal: those who own the means of production and live on the labor of others
+  options: [capitalist class, capitalists, employers, bosses, owners]
+  interim: capitalist class for "capitalistic class"; keep "boss" where Berkman is talking to a worker about his own employer
+  status: open
+  verses: [C1.26.1, C1.29.1, INT.16.1, C3.43.1, C11.40.6]
+  note: Berkman defines the class in C1.26.1 and then mostly speaks of "the boss" and "the masters" in the reader's own terms. "Capitalistic" is the 1920s adjective; "capitalist" says the same today.
+
+- term: workers
+  original: workingman, workingmen, toilers, the working class, the proletariat, the masses, labor
+  literal: those who live by selling their labor
+  options: [workers, working people, the working class]
+  interim: workers, working people; keep "proletariat" where Berkman uses the term as a term
+  status: open
+  verses: [C1.28.1, C1.28.2, C3.49.1, C12.31.4, C26.41.2]
+  note: '"Workingman" assumes the worker is a man; a draft for today can say "worker". Berkman introduces "proletariat" as the formal name (C1.28.2) and uses it in argument with Marxists (C13.17.3); there it should stay.'
+
+- term: Bolsheviki
+  original: Bolsheviki, Bolsheviks, Bolshevik, Bolshevism
+  literal: the majority faction of the Russian Social Democratic Labor Party, from 1918 the Communist Party
+  options: [Bolsheviks, Bolsheviki]
+  interim: Bolsheviks
+  status: open
+  verses: [P1929.7.1, INT.9.1, C16.0.1, C16.2.4, C16.N1.1.1]
+  note: Berkman uses the Russian plural "Bolsheviki" (78 verses) but "Bolsheviks" in the foreword and twice more. "Bolsheviks" is the usual form now. C16.N1 is his own note on the word.
+
+- term: dictatorship of the proletariat
+  original: dictatorship of the proletariat, the dictatorship
+  literal: the rule of the working class after a revolution; in Berkman's account, the rule of the Bolshevik party in its name
+  options: [dictatorship of the proletariat]
+  interim: dictatorship of the proletariat, in quotation marks where Berkman puts it in them
+  status: open
+  verses: [C9.10.1, C16.6.1, C16.37.2, C18.9.1]
+  note: Berkman quotes the phrase to criticise it and says what it meant in practice (C16.6.1, C16.37.2). Keep his quotation marks; they carry his argument. Marxist readers will want commentary on the term's history, which belongs in commentary, not in the draft.
+
+- term: invasion
+  original: invasion, invader, invasive, non-invasion
+  literal: any act that forces one person's will on another, including the acts of government
+  options: [invasion, coercion, interference]
+  interim: invasion, with a note at its first use
+  status: open
+  verses: [C19.48.1, C20.9.1, C22.3.2, C31.6.2, C31.6.7]
+  note: A term of the American anarchist tradition (Tucker and the individualists), used by Berkman for coercion in general. Today's reader hears only armies. A note at C19.48.1 may serve better than a swap, because the word ties the private and the political together.
+
+- term: social revolution
+  original: the social revolution, revolution, the Revolution
+  literal: a change in the economic and social foundations of society, not only in who governs
+  options: [social revolution]
+  interim: social revolution
+  status: open
+  verses: [P1929.10.4, C25.25.1, C26.45.1, C27.68.4]
+  note: Berkman defines it in four numbered points (C25.25.1 to C25.28.1) and insists it is construction rather than destruction (C26, C27). Keep "the Revolution" with a capital where he means the Russian Revolution of 1917.
+
+- term: to each according to his needs
+  original: to each according to his needs; work according to his ability and receive according to his needs
+  literal: the principle of distribution by need
+  options: [to each according to their needs, according to need]
+  interim: to each according to their needs
+  status: open
+  verses: [C15.27.4, C29.10.1]
+  note: Berkman puts it in quotation marks as a known principle. Keep it recognisable; the gender-neutral "their" is the usual modern form.

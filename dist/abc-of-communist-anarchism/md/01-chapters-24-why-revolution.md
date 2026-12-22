@@ -1,0 +1,102 @@
+# ABC C24 · Chapter 24: Why Revolution?
+
+*Chapter 24: Why Revolution?*
+
+Original: Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)  
+English: None needed: the original is in English
+
+| Verse | English original (1929) | Modern draft | Notes |
+|---|---|---|---|
+| <a id="C24.0.1"></a>**C24.0.1** | Chapter 24: Why Revolution? |  |  |
+| <a id="C24.1.1"></a>**C24.1.1** | Let us return to your question, "How will Anarchy come? |  |  |
+| <a id="C24.1.2"></a>**C24.1.2** | Can we help bring it about?" |  |  |
+| <a id="C24.2.1"></a>**C24.2.1** | This is a most important point, because in every problem there are two vital things: first, to know clearly just what you want; second, how to attain it. |  |  |
+| <a id="C24.3.1"></a>**C24.3.1** | We already know what we want. |  |  |
+| <a id="C24.3.2"></a>**C24.3.2** | We want social conditions wherein all will be free and where each shall have the fullest opportunity to satisfy his needs and aspirations, on the basis of equal liberty for all. |  |  |
+| <a id="C24.3.3"></a>**C24.3.3** | In other words, we are striving for the free coöperative commonwealth of Communist Anarchism. |  |  |
+| <a id="C24.4.1"></a>**C24.4.1** | How will it come about? |  |  |
+| <a id="C24.5.1"></a>**C24.5.1** | We are not prophets, and no one can tell just how a thing will happen. |  |  |
+| <a id="C24.5.2"></a>**C24.5.2** | But the world does not exist since yesterday; and man, as a reasonable being, must benefit by the experience of the past. |  |  |
+| <a id="C24.6.1"></a>**C24.6.1** | Now, what is that experience? |  |  |
+| <a id="C24.6.2"></a>**C24.6.2** | If you glance over history you will see that the whole life of man has been a struggle for existence. |  |  |
+| <a id="C24.6.3"></a>**C24.6.3** | In his primitive state man fought single-handed the wild beasts of the forest, and helplessly he faced hunger, cold, darkness, and storm. |  |  |
+| <a id="C24.6.4"></a>**C24.6.4** | Because of his ignorance all the forces of nature were his enemies: they worked evil and destruction to him, and he, alone, was powerless to combat them. |  |  |
+| <a id="C24.6.5"></a>**C24.6.5** | But little by little man learned to come together with others of his kind; together they sought safety and security. |  |  |
+| <a id="C24.6.6"></a>**C24.6.6** | By joint effort they presently began to turn the energies of nature to their service. |  |  |
+| <a id="C24.6.7"></a>**C24.6.7** | Mutual help and coöperation gradually multiplied man's strength and ability till he has succeeded in conquering nature, in applying her forces to his use, in chaining the lightning, bridging oceans, and mastering even the air. |  |  |
+| <a id="C24.7.1"></a>**C24.7.1** | Similarly the primitive man's ignorance and fear made life a continuous struggle of man against man, of family against family, of tribe against tribe, until men realized that by getting together, by joint effort and mutual aid, they could accomplish more than by strife and enmity. |  |  |
+| <a id="C24.7.2"></a>**C24.7.2** | Modern science shows that even animals had learned that much in the struggle for existence. |  |  |
+| <a id="C24.7.3"></a>**C24.7.3** | Certain kinds survived because they quit fighting each other and lived in herds, and in that way were better able to protect themselves against other beasts. |  | Author notes: C24.N1 |
+| <a id="C24.7.4"></a>**C24.7.4** | In proportion as men substituted joint effort and coöperation in place of mutual struggle, they advanced, grew out of barbarism, and became civilized. |  |  |
+| <a id="C24.7.5"></a>**C24.7.5** | Families which had formerly fought each other to the death combined and formed one common group; groups joined and became tribes, and tribes federated into nations. |  |  |
+| <a id="C24.7.6"></a>**C24.7.6** | The nations still stupidly keep on fighting each other, but gradually they are also learning the same lesson, and now they are beginning to look for a way to stop the international slaughter known as war. |  |  |
+| <a id="C24.8.1"></a>**C24.8.1** | Unfortunately in our social life we are yet in a condition of barbarism, destructive and fratricidal: group still combats group, class fights against class. |  |  |
+| <a id="C24.8.2"></a>**C24.8.2** | But here also men are beginning to see that it is a senseless and ruinous warfare, that the world is big and rich enough to be enjoyed by all, like the sunshine, and that a united mankind would accomplish more than one divided against itself. |  |  |
+| <a id="C24.9.1"></a>**C24.9.1** | What is called progress is just the realization of this, a step in that direction. |  |  |
+| <a id="C24.10.1"></a>**C24.10.1** | The whole advance of man consists in the striving for greater safety and peace, for more security and welfare. |  |  |
+| <a id="C24.10.2"></a>**C24.10.2** | Man's natural impulse is toward mutual help and joint effort, his most instinctive longing is for liberty and joy. |  |  |
+| <a id="C24.10.3"></a>**C24.10.3** | These tendencies seek to express and assert themselves in spite of all obstacles and difficulties. |  |  |
+| <a id="C24.10.4"></a>**C24.10.4** | The lesson of the entire history of man is that neither hostile natural forces nor human opposition can hold back his onward march. |  |  |
+| <a id="C24.10.5"></a>**C24.10.5** | If I were asked to define civilization in a single phrase I should say that it is the triumph of man over the powers of darkness, natural and human. |  |  |
+| <a id="C24.10.6"></a>**C24.10.6** | The inimical forces of nature we have conquered, but we still have to fight the dark powers of men. |  |  |
+| <a id="C24.11.1"></a>**C24.11.1** | History fails to show a single important social improvement made without meeting the opposition of the dominant powers -- the church, government, and capital. |  |  |
+| <a id="C24.11.2"></a>**C24.11.2** | Not a step forward but was achieved by breaking down the resistance of the masters. |  |  |
+| <a id="C24.11.3"></a>**C24.11.3** | Every advance has cost a bitter struggle. |  |  |
+| <a id="C24.11.4"></a>**C24.11.4** | It took many long fights to destroy slavery; it required revolts and uprisings to secure the most fundamental rights for the people; it necessitated rebellions and revolutions to abolish feudalism and serfdom. |  |  |
+| <a id="C24.11.5"></a>**C24.11.5** | It needed civil warfare to do away with the absolute power of kings and establish democracies, to conquer more freedom and well-being for the masses. |  |  |
+| <a id="C24.11.6"></a>**C24.11.6** | There is not a country on earth, not an epoch in history, where any great social evil was eliminated without a bitter struggle with the powers that be. |  |  |
+| <a id="C24.11.7"></a>**C24.11.7** | In recent days it again took revolutions to get rid of Tsardom in Russia, of the Kaiser in Germany, the Sultan in Turkey, the monarchy in China, and so on, in various lands. |  |  |
+| <a id="C24.12.1"></a>**C24.12.1** | There is no record of any government or authority, of any group or class in power having given up its mastery voluntarily. |  |  |
+| <a id="C24.12.2"></a>**C24.12.2** | In every instance it required the use of force, or at least the threat of it. |  |  |
+| <a id="C24.13.1"></a>**C24.13.1** | Is it reasonable to assume that authority and wealth will experience a sudden change of heart, and that they will behave differently in the future than they had in the past? |  |  |
+| <a id="C24.14.1"></a>**C24.14.1** | Your common sense will tell you that it is a vain and foolish hope. |  |  |
+| <a id="C24.14.2"></a>**C24.14.2** | Government and capital will fight to retain power. |  |  |
+| <a id="C24.14.3"></a>**C24.14.3** | They do it even to-day at the least menace to their privileges. |  |  |
+| <a id="C24.14.4"></a>**C24.14.4** | They will fight to the death for their existence. |  |  |
+| <a id="C24.15.1"></a>**C24.15.1** | That is why it is no prophecy to foresee that some day it must come to a decisive struggle between the masters of life and the dispossessed classes. |  |  |
+| <a id="C24.16.1"></a>**C24.16.1** | As a matter of fact, that struggle is going on all the time. |  |  |
+| <a id="C24.17.1"></a>**C24.17.1** | There is a continuous warfare between capital and labor. |  |  |
+| <a id="C24.17.2"></a>**C24.17.2** | That warfare generally proceeds within so-called legal form. |  |  |
+| <a id="C24.17.3"></a>**C24.17.3** | But even these erupt now and then in violence, as during strikes and lockouts, because the armed fist of government is always at the service of the masters, and that fist gets into action the moment capital feels its profits threatened: then it drops the mask of "mutual interests" and "partnership" with labor and resorts to the final argument of every master, to coercion and force. |  |  |
+| <a id="C24.18.1"></a>**C24.18.1** | It is therefore certain that government and capital will not allow themselves to be quietly abolished if they can help it; nor will they miraculously "disappear" of themselves, as some people pretend to believe. |  |  |
+| <a id="C24.18.2"></a>**C24.18.2** | It will require a revolution to get rid of them. |  |  |
+| <a id="C24.19.1"></a>**C24.19.1** | There are those who smile incredulously at the mention of revolution. |  |  |
+| <a id="C24.19.2"></a>**C24.19.2** | "Impossible!" they say confidently. |  |  |
+| <a id="C24.19.3"></a>**C24.19.3** | So did Louis XVI and Marie Antoinette of France think only a few weeks before they lost their throne together with their heads. |  |  |
+| <a id="C24.19.4"></a>**C24.19.4** | So did the nobility at the court of Tsar Nicholas II believe on the very eve of the upheaval that swept them away. |  |  |
+| <a id="C24.19.5"></a>**C24.19.5** | "It doesn't look like revolution," the superficial observer argues. |  |  |
+| <a id="C24.19.6"></a>**C24.19.6** | But revolutions have a way of breaking out when it "doesn't look like it." |  |  |
+| <a id="C24.19.7"></a>**C24.19.7** | The more far-seeing modern capitalists, however, do not seem willing to take any chances. |  |  |
+| <a id="C24.19.8"></a>**C24.19.8** | They know that uprisings and revolutions are possible at any time. |  |  |
+| <a id="C24.19.9"></a>**C24.19.9** | That is why the great corporations and big employers of labor, particularly in America, are beginning to introduce new methods calculated to serve as lightning rods against popular disaffection and revolt. |  |  |
+| <a id="C24.19.10"></a>**C24.19.10** | They initiate bonuses for their employees, profit sharing, and similar methods designed to make the worker more satisfied and financially interested in the prosperity of his industry. |  |  |
+| <a id="C24.19.11"></a>**C24.19.11** | These means may temporarily blind the proletarian to his true interests, but do not believe that the worker will forever remain content with his wage slavery even if his cage be slightly gilded from time to time. |  |  |
+| <a id="C24.19.12"></a>**C24.19.12** | Improving material conditions is no insurance against revolution. |  |  |
+| <a id="C24.19.13"></a>**C24.19.13** | On the contrary, the satisfaction of our wants creates new needs, gives birth to new desires and aspirations. |  |  |
+| <a id="C24.19.14"></a>**C24.19.14** | That is human nature, and that's what makes improvement and progress possible. |  |  |
+| <a id="C24.19.15"></a>**C24.19.15** | Labor's discontent is not to be choked down with an extra piece of bread, even if it be buttered. |  |  |
+| <a id="C24.19.16"></a>**C24.19.16** | That is why there is more conscious and active revolt in the industrial centers of better-situated Europe than in backward Asia and Africa. |  |  |
+| <a id="C24.19.17"></a>**C24.19.17** | The spirit of man forever yearns for greater comfort and freedom, and it is the masses who are the truest bearers of this incentive to further advancement. |  |  |
+| <a id="C24.19.18"></a>**C24.19.18** | The hope of modern plutocracy to forestall revolution by throwing a fatter bone to the toiler now and then is illusory and baseless. |  |  |
+| <a id="C24.19.19"></a>**C24.19.19** | The new policies of capital may seem to appease labor for a while, but its onward march cannot be stopped by such makeshifts. |  |  |
+| <a id="C24.19.20"></a>**C24.19.20** | The abolition of capitalism is inevitable, in spite of all schemes and resistance, and it will be accomplished only by revolution. |  |  |
+| <a id="C24.20.1"></a>**C24.20.1** | A revolution is similar to the struggle of man against nature. |  |  |
+| <a id="C24.20.2"></a>**C24.20.2** | Single-handed he is powerless and cannot succeed; by the aid of his fellow-men he triumphs over all obstacles. |  |  |
+| <a id="C24.21.1"></a>**C24.21.1** | Can the individual worker accomplish anything against the big corporation? |  |  |
+| <a id="C24.21.2"></a>**C24.21.2** | Can a small labor union compel the large employer to grant its demands? |  |  |
+| <a id="C24.21.3"></a>**C24.21.3** | The capitalist class is organized in its fight against labor. |  |  |
+| <a id="C24.21.4"></a>**C24.21.4** | It stands to reason that a revolution can be fought successfully only when the workers are united, when they are organized throughout the land; when the proletariat of all countries will make a joint effort, for capital is international and the masters always combine against labor in every big issue. |  |  |
+| <a id="C24.21.5"></a>**C24.21.5** | That is why, for instance, the plutocracy of the whole world turned against the Russian Revolution. |  |  |
+| <a id="C24.21.6"></a>**C24.21.6** | As long as the people of Russia meant only to abolish the Tsar, international capital did not interfere: it did not care what political form Russia would have, as long as the government would be bourgeois and capitalistic. |  |  |
+| <a id="C24.21.7"></a>**C24.21.7** | But as soon as the Revolution attempted to do away with the system of capitalism, the governments and the bourgeoisie of every land combined to crush it. |  |  |
+| <a id="C24.21.8"></a>**C24.21.8** | They saw in it a menace to the continuance of their own mastery. |  |  |
+| <a id="C24.22.1"></a>**C24.22.1** | Keep that well in mind, my friend. |  |  |
+| <a id="C24.22.2"></a>**C24.22.2** | Because there are revolutions and revolutions. |  |  |
+| <a id="C24.22.3"></a>**C24.22.3** | Some revolutions change only the governmental form by putting in a new set of rulers in place of the old. |  |  |
+| <a id="C24.22.4"></a>**C24.22.4** | These are political revolutions, and as such they often meet with little resistance. |  |  |
+| <a id="C24.22.5"></a>**C24.22.5** | But a revolution that aims to abolish the entire system of wage slavery must also do away with the power of one class to oppress another. |  |  |
+| <a id="C24.22.6"></a>**C24.22.6** | That is, it is not any more a mere change of rulers, of government, not a political revolution, but one that seeks to alter the whole character of society. |  |  |
+| <a id="C24.22.7"></a>**C24.22.7** | That would be a social revolution. |  |  |
+| <a id="C24.22.8"></a>**C24.22.8** | As such it would have to fight not only government and capitalism, but it would also meet with the opposition of popular ignorance and prejudice, of those who believe in government and capitalism. |  |  |
+| <a id="C24.23.1"></a>**C24.23.1** | How is it then to come about? |  |  |
+| <a id="C24.N1.1.1"></a>**C24.N1.1.1** | See Mutual Aid, by Peter Kropotkin. |  |  |

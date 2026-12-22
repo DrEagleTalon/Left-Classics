@@ -11,12 +11,18 @@ Source forms understood in catalog.yaml (`sources.original`, `sources.english`, 
   gutenberg:Socialism--Utopian-and-Scientific_39257   the plain-text book from github.com/GITenberg
   iww:about/official/StJohn/4/index.html   one page of the IWW's static archive (github.com/iww/archive.iww.org);
                                            stored as StJohn_4_index.html, since every page there is index.html
+  tal:alexander-berkman-what-is-communist-anarchism
+                                           the Muse source (plain text) of a text on theanarchistlibrary.org
+  marxists:reference/archive/berkman/1929/what-is-communist-anarchism/chapter-{1..31}.html
+                                           pages fetched straight from www.marxists.org; {a,b,c} lists names
+                                           and {1..31} counts, so one entry can name a whole folder
 
 Anything after a space ("... and following", "(note)") is ignored, so catalog entries can carry a remark.
 Folder and range listings come from a blob-less clone of the mirror kept in .cache/ (not committed).
 Files are stored as fetched, byte for byte; MANIFEST.yaml records URL, size and SHA-256.
 """
 import hashlib
+import re
 import subprocess
 import sys
 import urllib.error
@@ -46,10 +52,25 @@ def tree(name):
     return out.stdout.split("\n")
 
 
+def braces(s):
+    """chapter-{1..3}.html -> chapter-1.html ... chapter-3.html; {a,b}.htm -> a.htm, b.htm."""
+    m = re.search(r"\{([^{}]*)\}", s)
+    if not m:
+        return [s]
+    inner = m.group(1)
+    r = re.fullmatch(r"(\d+)\.\.(\d+)", inner)
+    items = [str(i) for i in range(int(r.group(1)), int(r.group(2)) + 1)] if r else inner.split(",")
+    return [x for it in items for x in braces(s[:m.start()] + it + s[m.end():])]
+
+
 def expand(spec):
     """Return list of (url, local relative path)."""
     spec = spec.split(" ")[0]
     kind, _, rest = spec.partition(":")
+    if kind == "tal":
+        return [(f"https://theanarchistlibrary.org/library/{rest}.muse", f"tal_{rest}.muse")]
+    if kind == "marxists":
+        return [(f"https://www.marxists.org/{f}", f.split("/")[-1]) for f in braces(rest)]
     if kind == "gutenberg":
         n = rest.rsplit("_", 1)[1]
         return [(f"https://raw.githubusercontent.com/GITenberg/{rest}/master/{n}.txt", f"gutenberg_{n}.txt")]

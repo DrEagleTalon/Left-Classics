@@ -1,0 +1,1062 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C21
+title_original: 'Chapter 21: Is Anarchy Possible?'
+title_en: 'Chapter 21: Is Anarchy Possible?'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C21.0.1
+  kind: heading
+  original: 'Chapter 21: Is Anarchy Possible?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.1.1
+  kind: p
+  original: '"It might be possible," you say, "if we could do without government.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.1.2
+  kind: p
+  original: But can we?"
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.2.1
+  kind: p
+  original: Perhaps we can best answer your question by examining your own life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.3.1
+  kind: p
+  original: What rôle does the government play in your existence?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.3.2
+  kind: p
+  original: Does it help you live?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.3.3
+  kind: p
+  original: Does it feed, clothe, and shelter you?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.3.4
+  kind: p
+  original: Do you need it to help you work or play?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.3.5
+  kind: p
+  original: If you are ill, do you call the physician or the policeman?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.3.6
+  kind: p
+  original: Can the government give you greater ability than nature endowed you with?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.3.7
+  kind: p
+  original: Can it save you from sickness, old age, or death?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.4.1
+  kind: p
+  original: Consider your daily life and you will find that in reality the government is no factor in it at all except when it begins to interfere in your affairs, when it compels you to do certain things or prohibits you from doing others.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.4.2
+  kind: p
+  original: It forces you, for instance, to pay taxes and support it, whether you want to or not.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.4.3
+  kind: p
+  original: It makes you don a uniform and join the army.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.4.4
+  kind: p
+  original: It invades your personal life, orders you about, coerces you, prescribes your behavior, and generally treats you as it pleases.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.4.5
+  kind: p
+  original: It tells you even what you must believe and punishes you for thinking and acting otherwise.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.4.6
+  kind: p
+  original: It directs you what to eat and drink, and imprisons or shoots you for disobeying.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.4.7
+  kind: p
+  original: It commands you and dominates every step of your life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.4.8
+  kind: p
+  original: It treats you as a bad boy or as an irresponsible child who needs the strong hand of a guardian, but if you disobey it holds you responsible, nevertheless.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.5.1
+  kind: p
+  original: We shall consider later the details of life under Anarchy and see what conditions and institutions will exist in that form of society, how they will function, and what effect they are likely to have upon man.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.6.1
+  kind: p
+  original: For the present we want to make sure first that such a condition is possible, that Anarchy is practicable.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.7.1
+  kind: p
+  original: What is the existence of the average man to-day?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.7.2
+  kind: p
+  original: Almost all your time is given to earning your livelihood.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.7.3
+  kind: p
+  original: You are so busy making a living that you hardly have time left to live, to enjoy life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.7.4
+  kind: p
+  original: Neither the time nor the money.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.7.5
+  kind: p
+  original: You are lucky if you have some source of support, some job.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.7.6
+  kind: p
+  original: 'Now and then comes slack-time: there is unemployment and thousands are thrown out of work, every year, in every country.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.1
+  kind: p
+  original: That time means no income, no wages.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.2
+  kind: p
+  original: It results in worry and privation, in disease, desperation, and suicide.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.3
+  kind: p
+  original: It spells poverty and crime.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.4
+  kind: p
+  original: To alleviate that poverty we build homes of charity, poorhouses, free hospitals, all of which you support with your taxes.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.5
+  kind: p
+  original: To prevent crime and to punish the criminals it is again you who have to support police, detectives, State forces, judges, lawyers, prisons, keepers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.6
+  kind: p
+  original: Can you imagine anything more senseless and impractical?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.7
+  kind: p
+  original: The legislatures pass laws, the judges interpret them, the various officials execute them, the police track and arrest the criminal, and finally the prison warden gets him into custody.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.8
+  kind: p
+  original: Numerous persons and institutions are busy keeping the jobless man from stealing and punish him if he tries to.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.9
+  kind: p
+  original: Then he is provided with the means of existence, the lack of which had made him break the law in the first place.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.10
+  kind: p
+  original: After a shorter or longer term he is turned loose.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.8.11
+  kind: p
+  original: If he fails to get work he begins the same round of theft, arrest, trial, and imprisonment all over again.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.9.1
+  kind: p
+  original: This is a rough but typical illustration of the stupid character of our system; stupid and inefficient.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.9.2
+  kind: p
+  original: Law and government support that system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.10.1
+  kind: p
+  original: Is it not peculiar that most people imagine we could not do without government, when in fact our real life has no connection with it whatever, no need of it, and is only interfered with where law and government step in?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.11.1
+  kind: p
+  original: '"But security and public order," you object, "could we have that without law and government?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.11.2
+  kind: p
+  original: Who will protect us against the criminal?"
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.12.1
+  kind: p
+  original: The truth is that what is called "law and order" is really the worst disorder, as we have seen in previous chapters.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.12.2
+  kind: p
+  original: What little order and peace we do have is due to the good common sense and joint efforts of the people, mostly in spite of the government.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.12.3
+  kind: p
+  original: Do you need government to tell you not to step in front of a moving automobile?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.12.4
+  kind: p
+  original: Do you need it to order you not to jump off the Brooklyn Bridge or from the Eiffel Tower?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.13.1
+  kind: p
+  original: 'Man is a social being: he cannot exist alone; he lives in communities or societies.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.13.2
+  kind: p
+  original: Mutual need and common interests result in certain arrangements to afford us security and comfort.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.13.3
+  kind: p
+  original: Such co-working is free, voluntary; it needs no compulsion by any government.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.13.4
+  kind: p
+  original: You join a sporting club or a singing society because your inclinations lie that way, and you coöerate with the other members without any one coercing you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.13.5
+  kind: p
+  original: The man of science, the writer, the artist, and the inventor seek their own kind for inspiration and mutual work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.13.6
+  kind: p
+  original: 'Their impulses and needs are their best urge: the interference of any government or authority can only hinder their efforts.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.14.1
+  kind: p
+  original: All through life you will find that the needs and inclinations of people make for association, for mutual protection and help.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.14.2
+  kind: p
+  original: That is the difference between managing things and governing men; between doing something from free choice and being compelled.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.14.3
+  kind: p
+  original: It is the difference between liberty and constraint, between Anarchism and government, because Anarchism means voluntary coöperation instead of forced participation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.14.4
+  kind: p
+  original: It means harmony and order in place of interference and disorder.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.15.1
+  kind: p
+  original: '"But who will protect us against crime and criminals?" you demand.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.16.1
+  kind: p
+  original: Rather ask yourself whether government really protects us against them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.16.2
+  kind: p
+  original: Does not government itself create and uphold conditions which make for crime?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.16.3
+  kind: p
+  original: Does not the invasion and violence upon which all governments rest cultivate the spirit of intolerance and persecution, of hatred and more violence?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.16.4
+  kind: p
+  original: Does not crime increase with the growth of poverty and injustice fostered by government?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.16.5
+  kind: p
+  original: Is not government itself the greatest injustice and crime?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.17.1
+  kind: p
+  original: Crime is the result of economic conditions, of social inequality, of wrongs and evils of which government and monopoly are the parents.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.17.2
+  kind: p
+  original: Government and law can only punish the criminal.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.17.3
+  kind: p
+  original: They neither cure nor prevent crime.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.17.4
+  kind: p
+  original: The only real cure for crime is to abolish its causes, and this the government can never do because it is there to preserve those very causes.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.17.5
+  kind: p
+  original: Crime can be eliminated only by doing away with the conditions that create it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.17.6
+  kind: p
+  original: Government cannot do it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.18.1
+  kind: p
+  original: Anarchism means to do away with those conditions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.18.2
+  kind: p
+  original: Crimes resulting from government, from its oppression and injustice, from inequality and poverty, will disappear under Anarchy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.18.3
+  kind: p
+  original: These constitute by far the greatest percentage of crime.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.19.1
+  kind: p
+  original: Certain other crimes will persist for some time, such as those resulting from jealousy, passion, and from the spirit of coercion and violence which dominates the world to-day.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.19.2
+  kind: p
+  original: But these, the offspring of authority and possession, will also gradually disappear under wholesome conditions with the passing away of the atmosphere that cultivated them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.20.1
+  kind: p
+  original: Anarchy will therefore neither breed crime nor offer any soil for its thriving.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.20.2
+  kind: p
+  original: Occasional anti-social acts will be looked upon as survivals of former diseased conditions and attitudes, and will be treated as an unhealthy state of mind rather than as crime.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.21.1
+  kind: p
+  original: Anarchy would begin by feeding the "criminal" and securing him work instead of first watching him, arresting, trying, and imprisoning him, and finally ending by feeding him and the many others who have to watch and feed him.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.21.2
+  kind: p
+  original: Surely even this example shows how much more sensible and simpler life would be under Anarchism than now.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.22.1
+  kind: p
+  original: The truth is, present life is impractical, complex and confused, and not satisfactory from any point of view.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.22.2
+  kind: p
+  original: That is why there is so much misery and discontent.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.22.3
+  kind: p
+  original: The worker is not satisfied; nor is the master happy in his constant anxiety over "bad times" involving loss of property and power.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.22.4
+  kind: p
+  original: The specter of fear for to-morrow dogs the steps of poor and rich alike.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.23.1
+  kind: p
+  original: Certainly the worker has nothing to lose by a change from government and capitalism to a condition of no government, of Anarchy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.24.1
+  kind: p
+  original: The middle classes are almost as uncertain of their existence as the workers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.24.2
+  kind: p
+  original: They are dependent upon the good will of the manufacturer and wholesaler, of the large combines of industry and capital, and they are always in danger of bankruptcy and ruin.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.25.1
+  kind: p
+  original: Even the big capitalist has little to lose by the changing of the present-day system to one of Anarchy, for under the latter every one would be assured of living and comfort; the fear of competition would be eliminated with the abolition of private ownership.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.25.2
+  kind: p
+  original: Every one would have full and unhindered opportunity to live and enjoy his life to the utmost of his capacity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.26.1
+  kind: p
+  original: Add to this the consciousness of peace and harmony; the feeling that comes with freedom from financial or material worries; the realization that you are in a friendly world with no envy or business rivalry to disturb your mind; in a world of brothers, in an atmosphere of liberty and general welfare.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.27.1
+  kind: p
+  original: It is almost impossible to conceive of the wonderful opportunities which would open up to man in a society of Communist Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.27.2
+  kind: p
+  original: The scientist could fully devote himself to his beloved pursuits, without being harassed about his daily bread.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.27.3
+  kind: p
+  original: The inventor would find every facility at his disposal to benefit humanity by his discoveries and inventions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.27.4
+  kind: p
+  original: The writer, the poet, the artist -- all would rise on the wings of liberty and social harmony to greater heights of attainment.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.1
+  kind: p
+  original: Only then would justice and right come into their own.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.2
+  kind: p
+  original: Do not underestimate the rôle of these sentiments in the life of man or nation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.3
+  kind: p
+  original: We do not live by bread alone.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.4
+  kind: p
+  original: True, existence is not possible without opportunity to satisfy our physical needs.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.5
+  kind: p
+  original: But the gratification of these by no means constitutes all of life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.6
+  kind: p
+  original: Our present system of civilization has, by disinheriting millions, made the belly the center of the universe, so to speak.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.7
+  kind: p
+  original: But in a sensible society, with plenty for all, the matter of mere existence, the security of a livelihood would be considered self-evident and free as the air is for all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.8
+  kind: p
+  original: The feelings of human sympathy, of justice and right would have a chance to develop, to be satisfied, to broaden and grow.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.9
+  kind: p
+  original: Even to-day the sense of justice and fair play is still alive in the heart of man, in spite of centuries of repression and perversion.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.10
+  kind: p
+  original: It has not been exterminated, it cannot be exterminated because it is inborn, innate in man, an instinct as strong as that of self-preservation, and just as vital to our happiness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.11
+  kind: p
+  original: For not all the misery we have in the world today comes from the lack of material welfare.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.12
+  kind: p
+  original: Man can better stand starvation than the consciousness of injustice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.13
+  kind: p
+  original: The consciousness that you are treated unjustly will rouse you to protest and rebellion just as quickly as hunger, perhaps even quicker.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.14
+  kind: p
+  original: Hunger may be the immediate cause of every rebellion or uprising, but beneath it is the slumbering antagonism and hatred of the masses against those at whose hands they are suffering injustice and wrong.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.15
+  kind: p
+  original: The truth is that right and justice play a far more important rôle in our lives than most people are aware of.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.16
+  kind: p
+  original: Those who would deny this know as little of human nature as of history.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.17
+  kind: p
+  original: In every-day life you constantly see people grow indignant at what they consider to be an injustice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.18
+  kind: p
+  original: '"That isn''t right," is the instinctive protest of man when he feels wrong done.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.19
+  kind: p
+  original: Of course, every one's conception of wrong and right depends on his traditions, environment and bringing up.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.28.20
+  kind: p
+  original: But whatever his conception, his natural impulse is to resent what he thinks wrong and unjust.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.29.1
+  kind: p
+  original: Historically the same holds true.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.29.2
+  kind: p
+  original: More rebellions and wars have been fought for ideas of right and wrong than because of material reasons.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.29.3
+  kind: p
+  original: Marxists may object that our views of right and wrong are themselves formed by economic conditions, but that in no way alters the fact that the sense of justice and right has at all times inspired people to heroism and self-sacrifice in behalf of ideals.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.1
+  kind: p
+  original: The Christs and the Buddhas of all ages were not prompted by material considerations but by their devotion to justice and right.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.2
+  kind: p
+  original: The pioneers in every human endeavor have suffered calumny, persecution, even death, not for motives of personal aggrandizement but because of their faith in the justice of their cause.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.3
+  kind: p
+  original: The John Husses, the Luthers, Brunos, Savonarolas, Gallileos and numerous other religious and social idealists fought and died championing the cause of right as they saw it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.4
+  kind: p
+  original: Similarly in paths of science, philosophy, art, poetry, and education men from the time of Socrates to modern days have devoted their lives to the service of truth and justice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.5
+  kind: p
+  original: In the field of political and social advancement, beginning with Moses and Spartacus, the noblest of humanity have consecrated themselves to ideals of liberty and equality.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.6
+  kind: p
+  original: Nor is this compelling power of idealism limited only to exceptional individuals.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.7
+  kind: p
+  original: The masses have always been inspired by it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.8
+  kind: p
+  original: The American War of Independence, for instance, began with popular resentment in the Colonies against the injustice of taxation without representation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.9
+  kind: p
+  original: The Crusades continued for two hundred years in an effort to secure the Holy Land for the Christians.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.10
+  kind: p
+  original: This religious ideal inspired six millions of men, even armies of children, to face untold hardships, pestilence, and death in the name of right and justice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.30.11
+  kind: p
+  original: Even the late World War, capitalistic as it was in cause and result, was fought by millions of men in the fond belief that it was being waged for a just cause, for democracy and the termination of all wars.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.31.1
+  kind: p
+  original: So all through history, past and modern, the sense of right and justice has inspired man, individually and collectively, to deeds of self-sacrifice and devotion, and raised him far above the mean drabness of his every-day existence.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.31.2
+  kind: p
+  original: It is tragic, of course, that this idealism expressed itself in acts of persecution, violence, and slaughter.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.31.3
+  kind: p
+  original: It was the viciousness and self-seeking of king, priest, and master, ignorance and fanaticism which determined those forms.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.31.4
+  kind: p
+  original: But the spirit that filled them was that of right and justice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.31.5
+  kind: p
+  original: All past experience proves that this spirit is ever alive and that it is a powerful and dominant factor in the whole scale of human life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.32.1
+  kind: p
+  original: The conditions of our present-day existence weaken and vitiate this noblest trait of man, pervert its manifestation, and turn it into channels of intolerance, persecution, hatred, and strife.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.32.2
+  kind: p
+  original: But once man is freed from the corrupting influences of material interests, lifted out of ignorance and class antagonism, his innate spirit of right and justice would find new forms of expression, forms that would tend toward greater brotherhood and good will, toward individual peace and social harmony.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.33.1
+  kind: p
+  original: Only under Anarchy could this spirit come into its full development.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.33.2
+  kind: p
+  original: Liberated from the degrading and brutalizing struggle for our daily bread, all sharing in labor and well-being, the best qualities of man's heart and mind would have opportunity for growth and beneficial application.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.33.3
+  kind: p
+  original: Man would indeed become the noble work of nature that he has till now visioned himself only in his dreams.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.34.1
+  kind: p
+  original: It is for these reasons that Anarchy is the ideal not only of some particular element or class, but of all humanity, because it would benefit, in the largest sense, all of us.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.34.2
+  kind: p
+  original: For Anarchism is the formulation of a universal and perennial desire of mankind.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.35.1
+  kind: p
+  original: Every man and woman, therefore, should be vitally interested in helping to bring Anarchy about.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.35.2
+  kind: p
+  original: They would surely do so if they but understood the beauty and justice of such a new life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.35.3
+  kind: p
+  original: Every human being who is not devoid of feeling and common sense is inclined to Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.35.4
+  kind: p
+  original: Every one who suffers from wrong and injustice, from the evil, corruption, and filth of our present-day life, is instinctively sympathetic to Anarchy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.35.5
+  kind: p
+  original: Every one whose heart is not dead to kindness, compassion, and fellow-sympathy must be interested in furthering it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.35.6
+  kind: p
+  original: Every one who has to endure poverty and misery, tyranny and oppression should welcome the coming of Anarchy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.35.7
+  kind: p
+  original: Every liberty and justice-loving man and woman should help realize it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.36.1
+  kind: p
+  original: And foremost and most vitally of all the subjected and submerged of the world must be interested in it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.36.2
+  kind: p
+  original: Those who build palaces and live in hovels; who set the table of life but are not permitted to partake of the repast; who create the wealth of the world and are disinherited; who fill life with joy and sunshine, and themselves remain scorned in the depths of darkness; the Samson of life shorn of his strength by the hand of fear and ignorance; the helpless Giant of Labor, the proletariat of brain and brawn, the industrial and agrarian masses -- these should most gladly embrace Anarchy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.37.1
+  kind: p
+  original: It is to them that Anarchism makes the strongest appeal; it is they who, first and foremost, must work for the new day that is to give them back their inheritance and bring liberty and well-being, joy and sunshine to the whole of mankind.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.38.1
+  kind: p
+  original: '"A splendid thing," you remark; "but will it work?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C21.38.2
+  kind: p
+  original: And how shall we attain it?"
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

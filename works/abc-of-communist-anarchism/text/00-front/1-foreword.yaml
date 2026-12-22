@@ -1,0 +1,285 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: P1929
+title_original: Foreword
+title_en: Foreword
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: P1929.0.1
+  kind: heading
+  original: Foreword
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.1.1
+  kind: p
+  original: I consider anarchism the most rational and practical conception of a social life in freedom and harmony.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.1.2
+  kind: p
+  original: I am convinced that its realization is a certainty in the course of human development.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.2.1
+  kind: p
+  original: 'The time of that realization will depend on two factors: first, on how soon existing conditions will grow spiritually and physically unbearable to considerable portions of mankind, particularly to the laboring classes; and, secondly, on the degree in which Anarchist views will become understood and accepted.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.3.1
+  kind: p
+  original: Our social institutions are founded on certain ideas; as long as the latter are generally believed, the institutions built on them are safe.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.3.2
+  kind: p
+  original: Government remains strong because people think political authority and legal compulsion necessary.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.3.3
+  kind: p
+  original: Capitalism will continue as long as such an economic system is considered adequate and just.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.3.4
+  kind: p
+  original: The weakening of the ideas which support the evil and oppressive present-day conditions means the ultimate breakdown of government and capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.3.5
+  kind: p
+  original: Progress consists in abolishing what man has outlived and substituting in its place a more suitable environment.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.4.1
+  kind: p
+  original: It must be evident even to the casual observer that society is undergoing a radical change in its fundamental conceptions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.4.2
+  kind: p
+  original: The World War and the Russian Revolution are the main causes of it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.4.3
+  kind: p
+  original: The war has unmasked the vicious character of capitalist competition and the murderous incompetency of governments to settle quarrels among nations, or rather among the ruling financial cliques.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.4.4
+  kind: p
+  original: It is because the people are losing faith in the old methods that the Great Powers are now compelled to discuss limitation of armaments and even the outlawing of war.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.4.5
+  kind: p
+  original: It is not so long ago that the very suggestion of such a possibility met with utmost scorn and ridicule.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.5.1
+  kind: p
+  original: Similarly is breaking down the belief in other established institutions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.5.2
+  kind: p
+  original: Capitalism still 'works', but doubt about its expediency and justice is gnawing at the heart of ever-widening social circles.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.5.3
+  kind: p
+  original: The Russian Revolution has broadcasted ideas and feelings that are undermining capitalist society, particularly its economic bases and the sanctity of private ownership of the means of social existence.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.5.4
+  kind: p
+  original: 'For not only in Russia did the October change take place: it has influenced the masses throughout the world.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.5.5
+  kind: p
+  original: The cherished superstition that what exists is permanent has been shaken beyond recovery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.6.1
+  kind: p
+  original: The war, the Russian Revolution, and the post-war developments have combined also to disillusion vast numbers about Socialism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.6.2
+  kind: p
+  original: It is literally true that, like Christianity, Socialism has conquered the world by defeating itself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.6.3
+  kind: p
+  original: The Socialist parties now run or help to run most of the European governments, but the people do not believe any more that they are different from other bourgeois régimes.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.6.4
+  kind: p
+  original: They feel that Socialism has failed and is bankrupt.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.7.1
+  kind: p
+  original: In like manner have the Bolsheviks proven that Marxian dogma and Leninist principles can lead only to dictatorship and reaction.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.8.1
+  kind: p
+  original: To the Anarchists there is nothing surprising in all this.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.8.2
+  kind: p
+  original: They have always claimed that the State is destructive to individual liberty and social harmony, and that only the abolition of coercive authority and material inequality can solve our political, economic and national problems.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.8.3
+  kind: p
+  original: But their arguments, though based on the age-long experience of man, seemed mere theory to the present generation, until the events of the last two decades have demonstrated in actual life the truth of the Anarchist position.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.9.1
+  kind: p
+  original: The breakdown of Socialism and of Bolshevism has cleared the way for Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.10.1
+  kind: p
+  original: There is considerable literature on Anarchism, but most of its larger works were written before the World War.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.10.2
+  kind: p
+  original: The experience of the recent past has been vital and has made certain revisions necessary in the Anarchist attitude and argumentation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.10.3
+  kind: p
+  original: Though the basic propositions remain the same, some modifications of practical application are dictated by the facts of current history.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.10.4
+  kind: p
+  original: The lessons of the Russian Revolution in particular call for a new approach to various important problems, chief among them the character and activities of the social revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.11.1
+  kind: p
+  original: Furthermore, Anarchist books, with few exceptions, are not accessible to the understanding of the average reader.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.11.2
+  kind: p
+  original: It is the common failing of most works dealing with social questions that they are written on the assumption that the reader is already familiar to a considerable extent with the subject, which is generally not the case at all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.11.3
+  kind: p
+  original: As a result there are very few books treating of social problems in a sufficiently simple and intelligible manner.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.12.1
+  kind: p
+  original: For the above reason I consider a restatement of the Anarchist position very much needed at this time -- a restatement in the plainest and clearest terms which can be understood by every one.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.12.2
+  kind: p
+  original: That is, an ABC of Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.13.1
+  kind: p
+  original: With that object in view the following pages have been written.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: P1929.14.1
+  kind: signature
+  original: Paris, 1928.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

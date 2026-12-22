@@ -1,0 +1,665 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C24
+title_original: 'Chapter 24: Why Revolution?'
+title_en: 'Chapter 24: Why Revolution?'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C24.0.1
+  kind: heading
+  original: 'Chapter 24: Why Revolution?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.1.1
+  kind: p
+  original: Let us return to your question, "How will Anarchy come?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.1.2
+  kind: p
+  original: Can we help bring it about?"
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.2.1
+  kind: p
+  original: 'This is a most important point, because in every problem there are two vital things: first, to know clearly just what you want; second, how to attain it.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.3.1
+  kind: p
+  original: We already know what we want.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.3.2
+  kind: p
+  original: We want social conditions wherein all will be free and where each shall have the fullest opportunity to satisfy his needs and aspirations, on the basis of equal liberty for all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.3.3
+  kind: p
+  original: In other words, we are striving for the free coöperative commonwealth of Communist Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.4.1
+  kind: p
+  original: How will it come about?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.5.1
+  kind: p
+  original: We are not prophets, and no one can tell just how a thing will happen.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.5.2
+  kind: p
+  original: But the world does not exist since yesterday; and man, as a reasonable being, must benefit by the experience of the past.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.6.1
+  kind: p
+  original: Now, what is that experience?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.6.2
+  kind: p
+  original: If you glance over history you will see that the whole life of man has been a struggle for existence.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.6.3
+  kind: p
+  original: In his primitive state man fought single-handed the wild beasts of the forest, and helplessly he faced hunger, cold, darkness, and storm.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.6.4
+  kind: p
+  original: 'Because of his ignorance all the forces of nature were his enemies: they worked evil and destruction to him, and he, alone, was powerless to combat them.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.6.5
+  kind: p
+  original: But little by little man learned to come together with others of his kind; together they sought safety and security.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.6.6
+  kind: p
+  original: By joint effort they presently began to turn the energies of nature to their service.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.6.7
+  kind: p
+  original: Mutual help and coöperation gradually multiplied man's strength and ability till he has succeeded in conquering nature, in applying her forces to his use, in chaining the lightning, bridging oceans, and mastering even the air.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.7.1
+  kind: p
+  original: Similarly the primitive man's ignorance and fear made life a continuous struggle of man against man, of family against family, of tribe against tribe, until men realized that by getting together, by joint effort and mutual aid, they could accomplish more than by strife and enmity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.7.2
+  kind: p
+  original: Modern science shows that even animals had learned that much in the struggle for existence.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.7.3
+  kind: p
+  original: Certain kinds survived because they quit fighting each other and lived in herds, and in that way were better able to protect themselves against other beasts.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C24.N1
+- id: C24.7.4
+  kind: p
+  original: In proportion as men substituted joint effort and coöperation in place of mutual struggle, they advanced, grew out of barbarism, and became civilized.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.7.5
+  kind: p
+  original: Families which had formerly fought each other to the death combined and formed one common group; groups joined and became tribes, and tribes federated into nations.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.7.6
+  kind: p
+  original: The nations still stupidly keep on fighting each other, but gradually they are also learning the same lesson, and now they are beginning to look for a way to stop the international slaughter known as war.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.8.1
+  kind: p
+  original: 'Unfortunately in our social life we are yet in a condition of barbarism, destructive and fratricidal: group still combats group, class fights against class.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.8.2
+  kind: p
+  original: But here also men are beginning to see that it is a senseless and ruinous warfare, that the world is big and rich enough to be enjoyed by all, like the sunshine, and that a united mankind would accomplish more than one divided against itself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.9.1
+  kind: p
+  original: What is called progress is just the realization of this, a step in that direction.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.10.1
+  kind: p
+  original: The whole advance of man consists in the striving for greater safety and peace, for more security and welfare.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.10.2
+  kind: p
+  original: Man's natural impulse is toward mutual help and joint effort, his most instinctive longing is for liberty and joy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.10.3
+  kind: p
+  original: These tendencies seek to express and assert themselves in spite of all obstacles and difficulties.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.10.4
+  kind: p
+  original: The lesson of the entire history of man is that neither hostile natural forces nor human opposition can hold back his onward march.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.10.5
+  kind: p
+  original: If I were asked to define civilization in a single phrase I should say that it is the triumph of man over the powers of darkness, natural and human.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.10.6
+  kind: p
+  original: The inimical forces of nature we have conquered, but we still have to fight the dark powers of men.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.11.1
+  kind: p
+  original: History fails to show a single important social improvement made without meeting the opposition of the dominant powers -- the church, government, and capital.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.11.2
+  kind: p
+  original: Not a step forward but was achieved by breaking down the resistance of the masters.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.11.3
+  kind: p
+  original: Every advance has cost a bitter struggle.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.11.4
+  kind: p
+  original: It took many long fights to destroy slavery; it required revolts and uprisings to secure the most fundamental rights for the people; it necessitated rebellions and revolutions to abolish feudalism and serfdom.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.11.5
+  kind: p
+  original: It needed civil warfare to do away with the absolute power of kings and establish democracies, to conquer more freedom and well-being for the masses.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.11.6
+  kind: p
+  original: There is not a country on earth, not an epoch in history, where any great social evil was eliminated without a bitter struggle with the powers that be.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.11.7
+  kind: p
+  original: In recent days it again took revolutions to get rid of Tsardom in Russia, of the Kaiser in Germany, the Sultan in Turkey, the monarchy in China, and so on, in various lands.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.12.1
+  kind: p
+  original: There is no record of any government or authority, of any group or class in power having given up its mastery voluntarily.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.12.2
+  kind: p
+  original: In every instance it required the use of force, or at least the threat of it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.13.1
+  kind: p
+  original: Is it reasonable to assume that authority and wealth will experience a sudden change of heart, and that they will behave differently in the future than they had in the past?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.14.1
+  kind: p
+  original: Your common sense will tell you that it is a vain and foolish hope.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.14.2
+  kind: p
+  original: Government and capital will fight to retain power.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.14.3
+  kind: p
+  original: They do it even to-day at the least menace to their privileges.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.14.4
+  kind: p
+  original: They will fight to the death for their existence.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.15.1
+  kind: p
+  original: That is why it is no prophecy to foresee that some day it must come to a decisive struggle between the masters of life and the dispossessed classes.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.16.1
+  kind: p
+  original: As a matter of fact, that struggle is going on all the time.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.17.1
+  kind: p
+  original: There is a continuous warfare between capital and labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.17.2
+  kind: p
+  original: That warfare generally proceeds within so-called legal form.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.17.3
+  kind: p
+  original: 'But even these erupt now and then in violence, as during strikes and lockouts, because the armed fist of government is always at the service of the masters, and that fist gets into action the moment capital feels its profits threatened: then it drops the mask of "mutual interests" and "partnership" with labor and resorts to the final argument of every master, to coercion and force.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.18.1
+  kind: p
+  original: It is therefore certain that government and capital will not allow themselves to be quietly abolished if they can help it; nor will they miraculously "disappear" of themselves, as some people pretend to believe.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.18.2
+  kind: p
+  original: It will require a revolution to get rid of them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.1
+  kind: p
+  original: There are those who smile incredulously at the mention of revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.2
+  kind: p
+  original: '"Impossible!" they say confidently.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.3
+  kind: p
+  original: So did Louis XVI and Marie Antoinette of France think only a few weeks before they lost their throne together with their heads.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.4
+  kind: p
+  original: So did the nobility at the court of Tsar Nicholas II believe on the very eve of the upheaval that swept them away.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.5
+  kind: p
+  original: '"It doesn''t look like revolution," the superficial observer argues.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.6
+  kind: p
+  original: But revolutions have a way of breaking out when it "doesn't look like it."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.7
+  kind: p
+  original: The more far-seeing modern capitalists, however, do not seem willing to take any chances.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.8
+  kind: p
+  original: They know that uprisings and revolutions are possible at any time.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.9
+  kind: p
+  original: That is why the great corporations and big employers of labor, particularly in America, are beginning to introduce new methods calculated to serve as lightning rods against popular disaffection and revolt.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.10
+  kind: p
+  original: They initiate bonuses for their employees, profit sharing, and similar methods designed to make the worker more satisfied and financially interested in the prosperity of his industry.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.11
+  kind: p
+  original: These means may temporarily blind the proletarian to his true interests, but do not believe that the worker will forever remain content with his wage slavery even if his cage be slightly gilded from time to time.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.12
+  kind: p
+  original: Improving material conditions is no insurance against revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.13
+  kind: p
+  original: On the contrary, the satisfaction of our wants creates new needs, gives birth to new desires and aspirations.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.14
+  kind: p
+  original: That is human nature, and that's what makes improvement and progress possible.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.15
+  kind: p
+  original: Labor's discontent is not to be choked down with an extra piece of bread, even if it be buttered.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.16
+  kind: p
+  original: That is why there is more conscious and active revolt in the industrial centers of better-situated Europe than in backward Asia and Africa.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.17
+  kind: p
+  original: The spirit of man forever yearns for greater comfort and freedom, and it is the masses who are the truest bearers of this incentive to further advancement.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.18
+  kind: p
+  original: The hope of modern plutocracy to forestall revolution by throwing a fatter bone to the toiler now and then is illusory and baseless.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.19
+  kind: p
+  original: The new policies of capital may seem to appease labor for a while, but its onward march cannot be stopped by such makeshifts.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.19.20
+  kind: p
+  original: The abolition of capitalism is inevitable, in spite of all schemes and resistance, and it will be accomplished only by revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.20.1
+  kind: p
+  original: A revolution is similar to the struggle of man against nature.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.20.2
+  kind: p
+  original: Single-handed he is powerless and cannot succeed; by the aid of his fellow-men he triumphs over all obstacles.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.21.1
+  kind: p
+  original: Can the individual worker accomplish anything against the big corporation?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.21.2
+  kind: p
+  original: Can a small labor union compel the large employer to grant its demands?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.21.3
+  kind: p
+  original: The capitalist class is organized in its fight against labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.21.4
+  kind: p
+  original: It stands to reason that a revolution can be fought successfully only when the workers are united, when they are organized throughout the land; when the proletariat of all countries will make a joint effort, for capital is international and the masters always combine against labor in every big issue.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.21.5
+  kind: p
+  original: That is why, for instance, the plutocracy of the whole world turned against the Russian Revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.21.6
+  kind: p
+  original: 'As long as the people of Russia meant only to abolish the Tsar, international capital did not interfere: it did not care what political form Russia would have, as long as the government would be bourgeois and capitalistic.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.21.7
+  kind: p
+  original: But as soon as the Revolution attempted to do away with the system of capitalism, the governments and the bourgeoisie of every land combined to crush it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.21.8
+  kind: p
+  original: They saw in it a menace to the continuance of their own mastery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.22.1
+  kind: p
+  original: Keep that well in mind, my friend.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.22.2
+  kind: p
+  original: Because there are revolutions and revolutions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.22.3
+  kind: p
+  original: Some revolutions change only the governmental form by putting in a new set of rulers in place of the old.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.22.4
+  kind: p
+  original: These are political revolutions, and as such they often meet with little resistance.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.22.5
+  kind: p
+  original: But a revolution that aims to abolish the entire system of wage slavery must also do away with the power of one class to oppress another.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.22.6
+  kind: p
+  original: That is, it is not any more a mere change of rulers, of government, not a political revolution, but one that seeks to alter the whole character of society.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.22.7
+  kind: p
+  original: That would be a social revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.22.8
+  kind: p
+  original: As such it would have to fight not only government and capitalism, but it would also meet with the opposition of popular ignorance and prejudice, of those who believe in government and capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.23.1
+  kind: p
+  original: How is it then to come about?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C24.N1.1.1
+  kind: note
+  original: See Mutual Aid, by Peter Kropotkin.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

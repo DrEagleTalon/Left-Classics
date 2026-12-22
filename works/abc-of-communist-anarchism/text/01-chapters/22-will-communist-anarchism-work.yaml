@@ -1,0 +1,1967 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C22
+title_original: 'Chapter 22: Will Communist Anarchism Work?'
+title_en: 'Chapter 22: Will Communist Anarchism Work?'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C22.0.1
+  kind: heading
+  original: 'Chapter 22: Will Communist Anarchism Work?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.1.1
+  kind: p
+  original: As we have seen in the preceding chapter, no life can be free and secure, harmonious and satisfactory unless it is built on principles of justice and fair play.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.1.2
+  kind: p
+  original: The first requirement of justice is equal liberty and opportunity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.2.1
+  kind: p
+  original: Under government and exploitation there can be neither equal liberty nor equal opportunity -- hence all the evils and troubles of present-day society.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.3.1
+  kind: p
+  original: Communist Anarchism is based on the understanding of this incontrovertible truth.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.3.2
+  kind: p
+  original: It is founded on the principle of non-invasiveness and non-coercion; in other words, on liberty and opportunity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.4.1
+  kind: p
+  original: Life on such a basis fully satisfies the demands of justice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.4.2
+  kind: p
+  original: You are to be entirely free, and everybody else is to enjoy equal liberty, which means that no one has a right to compel or force another, for coercion of any kind is interference with your liberty.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.5.1
+  kind: p
+  original: Similarly equal opportunity is the heritage of all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.5.2
+  kind: p
+  original: Monopoly and the private ownership of the means of existence are therefore eliminated as an abridgement of the equal opportunity of all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.6.1
+  kind: p
+  original: If we keep in mind this simple principle of equal liberty and opportunity, we shall be able to solve the questions involved in building a society of Communist Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.7.1
+  kind: p
+  original: Politically, then, man will recognize no authority which can force or coerce him.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.7.2
+  kind: p
+  original: Government will be abolished.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.8.1
+  kind: p
+  original: Economically he will permit no exclusive possession of the sources of life in order to preserve his opportunity of free access.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.9.1
+  kind: p
+  original: Monopoly of land, private ownership of the machinery of production, distribution, and communication can therefore not be tolerated under Anarchy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.9.2
+  kind: p
+  original: Opportunity to use what every one needs in order to live must be free to all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.10.1
+  kind: p
+  original: 'In a nutshell, then, the meaning of Communist Anarchism is this: the abolition of government, of coercive authority and all its agencies, and joint ownership-which means free and equal participation in the general work and welfare.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.11.1
+  kind: p
+  original: '"You said that Anarchy will secure economic equality," remarks your friend.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.11.2
+  kind: p
+  original: '"Does that mean equal pay for all?"'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.12.1
+  kind: p
+  original: It does.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.12.2
+  kind: p
+  original: Or, what amounts to the same, equal participation in the public welfare.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.12.3
+  kind: p
+  original: Because, as we already know, labor is social.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.12.4
+  kind: p
+  original: No man can create anything all by himself, by his own efforts.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.12.5
+  kind: p
+  original: Now, then, if labor is social, it stands to reason that the results of it, the wealth produced, must also be social, belong to the collectivity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.12.6
+  kind: p
+  original: No person can therefore justly lay claim to the exclusive ownership of the social wealth.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.12.7
+  kind: p
+  original: It is to be enjoyed by all alike.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.13.1
+  kind: p
+  original: '"But why not give each according to the value of his work?" you ask.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.1
+  kind: p
+  original: Because there is no way by which value can be measured.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.2
+  kind: p
+  original: That is the difference between value and price.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.3
+  kind: p
+  original: Value is what a thing is worth, while price is what it can be sold or bought for in the market.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.4
+  kind: p
+  original: What a thing is worth no one really can tell.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.5
+  kind: p
+  original: Political economists generally claim that the value of a commodity is the amount of labor required to produce it, of "socially necessary labor," as Marx says.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.6
+  kind: p
+  original: But evidently it is not a just standard of measurement.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.7
+  kind: p
+  original: Suppose the carpenter worked three hours to make a kitchen chair, while the surgeon took only half an hour to perform an operation that saved your life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.8
+  kind: p
+  original: If the amount of labor used determines value, then the chair is worth more than your life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.9
+  kind: p
+  original: Obvious nonsense, of course.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.10
+  kind: p
+  original: Even if you should count in the years of study and practice the surgeon needed to make him capable of performing the operation, how are you going to decide what "an hour of operating" is worth?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.11
+  kind: p
+  original: The carpenter and mason also had to be trained before they could do their work properly, but you don't figure in those years of apprenticeship when you contract for some work with them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.12
+  kind: p
+  original: Besides, there is also to be considered the particular ability and aptitude that every worker, writer, artist or physician must exercise in his labors.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.13
+  kind: p
+  original: That is a purely individual, personal factor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.14.14
+  kind: p
+  original: How are you going to estimate its value?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.15.1
+  kind: p
+  original: That is why value cannot be determined.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.15.2
+  kind: p
+  original: The same thing may be worth a lot to one person while it is worth nothing or very little to another.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.15.3
+  kind: p
+  original: It may be worth much or little even to the same person, at different times.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.15.4
+  kind: p
+  original: A diamond, a painting, or a book may be worth a great deal to one man and very little to another.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.15.5
+  kind: p
+  original: A loaf of bread will be worth a great deal to you when you are hungry, and much less when you are not.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.15.6
+  kind: p
+  original: Therefore the real value of a thing cannot be ascertained; it is an unknown quantity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.16.1
+  kind: p
+  original: But the price is easily found out.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.16.2
+  kind: p
+  original: If there are five loaves of bread to be had and ten persons want to get a loaf each, the price of bread will rise.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.16.3
+  kind: p
+  original: If there are ten loaves and only five buyers, then it will fall.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.16.4
+  kind: p
+  original: Price depends on supply and demand.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.17.1
+  kind: p
+  original: The exchange of commodities by means of prices leads to profit making, to taking advantage and exploitation; in short, to some form of capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.17.2
+  kind: p
+  original: If you do away with profits, you cannot have any price system, nor any system of wages or payment.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.17.3
+  kind: p
+  original: That means that exchange must be according to value.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.17.4
+  kind: p
+  original: But as value is uncertain or not ascertainable, exchange must consequently be free, without "equal" value, since such does not exist.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.17.5
+  kind: p
+  original: In other words, labor and its products must be exchanged without price, without profit, freely, according to necessity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.17.6
+  kind: p
+  original: This logically leads to ownership in common and to joint use.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.17.7
+  kind: p
+  original: Which is a sensible, just, and equitable system, and is known as Communism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.18.1
+  kind: p
+  original: '"But is it just that all should share alike?" you demand.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.18.2
+  kind: p
+  original: '"The man of brains and the dullard, the efficient and the inefficient, all the same?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.18.3
+  kind: p
+  original: Should there be no distinction, no special recognition for those of ability?"
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.19.1
+  kind: p
+  original: Let me in turn ask you, my friend, shall we punish the man whom nature has not endowed as generously as his stronger or more talented neighbor?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.19.2
+  kind: p
+  original: Shall we add injustice to the handicap nature has put upon him?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.19.3
+  kind: p
+  original: All we can reasonably expect from any man is that he do his best -- can any one do more?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.19.4
+  kind: p
+  original: And if John's best is not as good as his brother Jim's, it is his misfortune, but in no case a fault to be punished.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.20.1
+  kind: p
+  original: There is nothing more dangerous than discrimination.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.20.2
+  kind: p
+  original: 'The moment you begin discriminating against the less capable, you establish conditions that breed dissatisfaction and resentment: you invite envy, discord, and strife.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.20.3
+  kind: p
+  original: You would think it brutal to withhold from the less capable the air or water they need.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.20.4
+  kind: p
+  original: Should not the same principle apply to the other wants of man?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.20.5
+  kind: p
+  original: After all, the matter of food, clothing, and shelter is the smallest item in the world's economy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.21.1
+  kind: p
+  original: The surest way to get one to do his best is not by discriminating against him, but by treating him on an equal footing with others.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.21.2
+  kind: p
+  original: That is the most effective encouragement and stimulus.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.21.3
+  kind: p
+  original: It is just and human.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.22.1
+  kind: p
+  original: '"But what will you do with the lazy man, the man who does not want to work?" inquires your friend.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.23.1
+  kind: p
+  original: That is an interesting question, and you will probably be very much surprised when I say that there is really no such thing as laziness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.23.2
+  kind: p
+  original: What we call a lazy man is generally a square man in a round hole.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.23.3
+  kind: p
+  original: That is, the right man in the wrong place.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.23.4
+  kind: p
+  original: And you will always find that when a fellow is in the wrong place, he will be inefficient or shiftless.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.23.5
+  kind: p
+  original: For so-called laziness and a good deal of inefficiency are merely unfitness, misplacement.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.23.6
+  kind: p
+  original: If you are compelled to do the thing you are unfitted for by your inclinations or temperament, you will be inefficient at it; if you are forced to do work you are not interested in, you will be lazy at it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.24.1
+  kind: p
+  original: Every one who has managed affairs in which large numbers of men were employed can substantiate this.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.24.2
+  kind: p
+  original: Life in prison is a particularly convincing proof of the truth of it -- and, after all, present-day existence for most people is but that of a larger jail.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.24.3
+  kind: p
+  original: Every prison warden will tell you that inmates put to tasks for which they have no ability or interest are always lazy and subject to continuous punishment.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.24.4
+  kind: p
+  original: But as soon as these "refractory convicts" are assigned to work that appeals to their leanings, they become "model men," as the jailers term them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.25.1
+  kind: p
+  original: Russia has also signally demonstrated the verity of it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.25.2
+  kind: p
+  original: It has shown how little we know of human potentialities and of the effect of environment upon them -- how we mistake wrong conditions for bad conduct.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.25.3
+  kind: p
+  original: Russian refugees, leading a miserable and insignificant life in foreign lands, on returning home and finding in the Revolution a proper field for their activities, have accomplished most wonderful work in their right sphere, have developed into brilliant organizers, builders of railroads and creators of industry.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.25.4
+  kind: p
+  original: Among the Russian names best known abroad to-day are those of men considered shiftless and inefficient under conditions where their ability and energies could not find proper application.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.26.1
+  kind: p
+  original: 'That is human nature: efficiency in a certain direction means inclination and capability for it; industry and application signify interest.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.26.2
+  kind: p
+  original: That is why there is so much inefficiency and laziness in the world to-day.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.26.3
+  kind: p
+  original: For who indeed is nowadays in his right place?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.26.4
+  kind: p
+  original: Who works at what he really likes and is interested in?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.1
+  kind: p
+  original: Under present conditions there is little choice given the average man to devote himself to the tasks that appeal to his leanings and preferences.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.2
+  kind: p
+  original: The accident of your birth and social station generally predetermines your trade or profession.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.3
+  kind: p
+  original: The son of the financier does not, as a rule, become a woodchopper, though he may be more fit to handle logs than bank accounts.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.4
+  kind: p
+  original: The middle classes send their children to colleges which turn them into doctors, lawyers, or engineers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.5
+  kind: p
+  original: But if your parents were workers who could not afford to let you study, the chances are that you will take any job which is offered you, or enter some trade that happens to afford you an apprenticeship.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.6
+  kind: p
+  original: Your particular situation will decide your work or profession, not your natural preferences, inclinations, or abilities.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.7
+  kind: p
+  original: Is it any wonder, then, that most people, the overwhelming majority, in fact, are misplaced?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.8
+  kind: p
+  original: Ask the first hundred men you meet whether they would have selected the work they are doing, or whether they would continue in it, if they were free to choose, and ninety-nine of them will admit that they would prefer some other occupation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.27.9
+  kind: p
+  original: Necessity and material advantages, or the hope of them, keep most people in the wrong place.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.28.1
+  kind: p
+  original: It stands to reason that a person can give the best of himself only when his interest is in his work, when he feels a natural attraction to it, when he likes it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.28.2
+  kind: p
+  original: Then he will be industrious and efficient.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.28.3
+  kind: p
+  original: The things the craftsman produced in the days before modern capitalism were objects of joy and beauty, because the artisan loved his work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.28.4
+  kind: p
+  original: Can you expect the modern drudge in the ugly huge factory to make beautiful things?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.28.5
+  kind: p
+  original: He is part of the machine, a cog in the soulless industry, his labor mechanical, forced.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.28.6
+  kind: p
+  original: Add to this his feeling that he is not working for himself but for the benefit of some one else, and that he hates his job or at best has no interest in it except that it secures his weekly wage.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.28.7
+  kind: p
+  original: The result is shirking, inefficiency, laziness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.29.1
+  kind: p
+  original: The need of activity is one of the most fundamental urges of man.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.29.2
+  kind: p
+  original: Watch the child and see how strong is his instinct for action, for movement, for doing something.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.29.3
+  kind: p
+  original: Strong and continuous.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.29.4
+  kind: p
+  original: It is the same with the healthy man.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.29.5
+  kind: p
+  original: His energy and vitality demand expression.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.29.6
+  kind: p
+  original: Permit him to do the work of his choice, the thing he loves, and his application will know neither weariness nor shirking.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.29.7
+  kind: p
+  original: You can observe this in the factory worker when he is lucky enough to own a garden or a patch of ground to raise some flowers or vegetables on.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.29.8
+  kind: p
+  original: Tired from his toil as he is, he enjoys the hardest labor for his own benefit, done from free choice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.30.1
+  kind: p
+  original: Under Anarchism each will have the opportunity of following whatever occupation will appeal to his natural inclinations and aptitude.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.30.2
+  kind: p
+  original: Work will become a pleasure instead of the deadening drudgery it is to-day.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.30.3
+  kind: p
+  original: Laziness will be unknown, and the things created by interest and love will be objects of beauty and joy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.31.1
+  kind: p
+  original: '"But can labor ever become a pleasure?" you demand.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.1
+  kind: p
+  original: Labor is toil to-day, unpleasant, exhausting, and wearisome.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.2
+  kind: p
+  original: 'But usually it is not the work itself that is so hard: it is the conditions under which you are compelled to labor that make it so.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.3
+  kind: p
+  original: Particularly the long hours, unsanitary workshops, bad treatment, insufficient pay, and so on.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.4
+  kind: p
+  original: Yet the most unpleasant work could be made lighter by improving the environment.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.5
+  kind: p
+  original: Take gutter cleaning, for instance.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.6
+  kind: p
+  original: It is dirty work and poorly paid for.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.7
+  kind: p
+  original: But suppose, for example, that you should get 20 dollars a day instead of 5 dollars for such work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.8
+  kind: p
+  original: You will immediately find your job much lighter and pleasanter.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.9
+  kind: p
+  original: The number of applicants for the work would increase at once.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.10
+  kind: p
+  original: Which means that men are not lazy, not afraid of hard and unpleasant labor if it is properly rewarded.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.11
+  kind: p
+  original: But such work is considered menial and is looked down upon.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.12
+  kind: p
+  original: Why is it considered menial?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.13
+  kind: p
+  original: Is it not most useful and absolutely necessary?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.14
+  kind: p
+  original: Would not epidemics sweep our city but for the street and gutter cleaners?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.15
+  kind: p
+  original: Surely, the men who keep our town clean and sanitary are real benefactors, more vital to our health and welfare than the family physician.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.16
+  kind: p
+  original: 'From the viewpoint of social usefulness the street cleaner is the professional colleague of the doctor: the latter treats us when we are ill, but the former helps us keep well.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.17
+  kind: p
+  original: Yet the physician is looked up to and respected, while the street cleaner is slighted.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.18
+  kind: p
+  original: Why?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.19
+  kind: p
+  original: Is it because the street cleaner's work is dirty?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.20
+  kind: p
+  original: But the surgeon often has much "dirtier" jobs to perform.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.21
+  kind: p
+  original: Then why is the street cleaner scorned?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.32.22
+  kind: p
+  original: Because he earns little.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.33.1
+  kind: p
+  original: In our perverse civilization things are valued according to money standards.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.33.2
+  kind: p
+  original: Persons doing the most useful work are lowest in the social scale when their employment is ill paid.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.33.3
+  kind: p
+  original: Should something happen, however, that would cause the street cleaner to get 100 dollars a day, while the physician earns so, the "dirty" street cleaner would immediately rise in estimation and social station, and from the "filthy laborer" he would become the much-sought man of good income.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.34.1
+  kind: p
+  original: You see that it is pay, remuneration, the wage scale, not worth or merit, that to-day-under our system of profit determines the value of work as well as the "worth" of a man.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.35.1
+  kind: p
+  original: A sensible society -- under Anarchist conditions -- would have entirely different standards of judging such matters.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.35.2
+  kind: p
+  original: People will then be appreciated according to their willingness to be socially useful.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.36.1
+  kind: p
+  original: Can you perceive what great changes such a new attitude would produce?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.36.2
+  kind: p
+  original: Every one yearns for the respect and admiration of his fellow men; it is a tonic we cannot live without.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.36.3
+  kind: p
+  original: Even in prison I have seen how the clever pickpocket or safe blower longs for the appreciation of his friends and how hard he tries to earn their good estimate of him.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.36.4
+  kind: p
+  original: The opinions of our circle rule our behavior.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.36.5
+  kind: p
+  original: The social atmosphere to a profound degree determines our values and our attitude.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.36.6
+  kind: p
+  original: Your personal experience will tell you how true this is, and therefore you will not be surprised when I say that in an Anarchist society it will be the most useful and difficult toil that men will seek rather than the lighter job.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.36.7
+  kind: p
+  original: If you consider this, you will have no more fear of laziness or shirking.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.1
+  kind: p
+  original: But the hardest and most onerous task could be made easier and cleaner than is the case today.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.2
+  kind: p
+  original: The capitalist employer does not care to spend money, if he can help it, to make the toil of his employees pleasanter and brighter.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.3
+  kind: p
+  original: He will introduce improvements only when he hopes to gain larger profits thereby, but he will not go to extra expense out of purely humanitarian reasons.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.4
+  kind: p
+  original: Though here I must remind you that the more intelligent employers are beginning to see that it pays to improve their factories, make them more sanitary and hygienic, and generally better the conditions of labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.5
+  kind: p
+  original: 'They realize it is a good investment: it results in the increased contentment and consequent greater efficiency of their workers.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.6
+  kind: p
+  original: The principle is sound.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.7
+  kind: p
+  original: To-day, of course, it is being exploited for the sole purpose of bigger profits.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.8
+  kind: p
+  original: But under Anarchism it would be applied not for the sake of personal gain, but in the interest of the workers' health, for the lightening of labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.9
+  kind: p
+  original: Our progress in mechanics is so great and continually advancing that most of the hard toil could be eliminated by the use of modern machinery and labor saving devices.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.10
+  kind: p
+  original: In many industries, as in coal mining, for instance, new safety and sanitary appliances are not introduced because of the masters' indifference to the welfare of their employees and on account of the expenditure involved.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.37.11
+  kind: p
+  original: But in a non-profit system technical science would work exclusively with the aim of making labor safer, healthier, lighter, and more pleasant.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.38.1
+  kind: p
+  original: '"But however light you''ll make work, eight hours a day of it is no pleasure," objects your friend.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.39.1
+  kind: p
+  original: You are perfectly right.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.39.2
+  kind: p
+  original: But did you ever stop to consider why we have to work eight hours a day?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.39.3
+  kind: p
+  original: Do you know that not so long ago people used to slave twelve and fourteen hours, and that it is still the case in backward countries like China and India?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.40.1
+  kind: p
+  original: It can be statistically proven that three hours' work a day, at most, is sufficient to feed, shelter, and clothe the world and supply it not only with necessities but also with all modern comforts of life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.40.2
+  kind: p
+  original: The point is that not one man in five is to-day doing any productive work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.40.3
+  kind: p
+  original: The entire world is supported by a small minority of toilers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.41.1
+  kind: p
+  original: First of all, consider the amount of work done in present-day society that would become unnecessary under Anarchist conditions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.41.2
+  kind: p
+  original: Take the armies and navies of the world, and think how many millions of men would be released for useful and productive effort once war is abolished, as would of course be the case under Anarchy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.42.1
+  kind: p
+  original: In every country to-day labor supports the millions who contribute nothing to the welfare of the country, who create nothing, and perform no useful work whatever.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.42.2
+  kind: p
+  original: Those millions are only consumers, without being producers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.42.3
+  kind: p
+  original: In the United States, for instance, out of a population of 120 millions there are less than 30 million workers, farmers included.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C22.N1
+- id: C22.42.4
+  kind: p
+  original: A similar situation is the rule in every land.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.43.1
+  kind: p
+  original: Is it any wonder that labor has to toil long hours, since there are only 30 workers to every 120 persons?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.43.2
+  kind: p
+  original: The large business classes with their clerks, assistants, agents, and commercial travelers; the courts with their judges, record keepers, bailiffs, etc.; the legion of attorneys with their staffs; the militia and police forces; the churches and monasteries; the charity institutions and poorhouses; the prisons with their wardens, officers, keepers, and the non-productive convict population; the army of advertisers and their helpers, whose business it is to persuade you to buy what you don't want or need, not to speak of the numerous elements that live luxuriously in entire idleness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.43.3
+  kind: p
+  original: All these mount into the millions in every country.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.44.1
+  kind: p
+  original: Now, if all those millions would apply themselves to useful labor, would the worker have to drudge eight hours a day?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.44.2
+  kind: p
+  original: If 30 men have to put in eight hours to perform a certain task, how much less time would it 'take 120 men to accomplish the same thing?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.44.3
+  kind: p
+  original: I don't want to burden you with statistics, but there are enough data to prove that less than 3 hours of daily physical effort would be sufficient to do the world's work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.45.1
+  kind: p
+  original: Can you doubt that even the hardest toil would become a pleasure instead of the cursed slavery it is at present, if only three hours a day were required, and that under the most sanitary and hygienic conditions, in an atmosphere of brotherhood and respect for labor?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.46.1
+  kind: p
+  original: But it is not difficult to foresee the day when even those short hours would be still further reduced.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.46.2
+  kind: p
+  original: For we are constantly improving our technical methods, and new labor saving machinery is being invented all the time.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.46.3
+  kind: p
+  original: Mechanical progress means less work and greater comforts, as you can see by comparing life in the United States with that in China or India.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.46.4
+  kind: p
+  original: In the latter countries they toil long hours to secure the barest necessities of existence, while in America even the average laborer enjoys a much higher standard of living with fewer hours of work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.46.5
+  kind: p
+  original: The advance of science and invention signifies more leisure for the pursuits we love.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.47.1
+  kind: p
+  original: I have sketched in large, broad outline the possibilities of i e under a sensible system where profit is abolished.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.47.2
+  kind: p
+  original: 'It is not necessary to go into the minute details of such a social condition: sufficient has been said to show that Communist Anarchism means the greatest material welfare with a life of liberty for each and all.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.48.1
+  kind: p
+  original: We can visualize the time when labor will have become a pleasant exercise, a joyous application of physical effort to the needs of the world.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.48.2
+  kind: p
+  original: Man will then look back at our present day and wonder that work could ever have been slavery, and question the sanity of a generation that suffered less than one fifth of its population to earn the bread for the rest by the sweat of their brow while those others idled and wasted their time, their health, and the people's wealth.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.48.3
+  kind: p
+  original: They will wonder that the freest satisfaction of man's needs could have ever been considered as anything but self-evident, or that people naturally seeking the same objects insisted on making life hard and miserable by mutual strife.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.48.4
+  kind: p
+  original: They will refuse to believe that the whole existence of man was a continuous struggle for food in a world rich with luxuries, a struggle that left the great majority neither time nor strength for the higher quest of the heart and mind.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.49.1
+  kind: p
+  original: '"But will not life under Anarchy, in economic and social equality mean general leveling?" you ask.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.50.1
+  kind: p
+  original: No, my friend, quite the contrary.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.50.2
+  kind: p
+  original: Because equality does not mean an equal amount but equal opportunity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.50.3
+  kind: p
+  original: It does not mean, for instance, that if Smith needs five meals a day, Johnson also must have as many.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.50.4
+  kind: p
+  original: If Johnson wants only three meals while Smith requires five, the quantity each consumes may be unequal, but both men are perfectly equal in the opportunity each has to consume as much as he needs, as much as his particular nature demands.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.51.1
+  kind: p
+  original: Do not make the mistake of identifying equality in liberty with the forced equality of the convict camp.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.51.2
+  kind: p
+  original: True Anarchist equality implies freedom, not quantity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.51.3
+  kind: p
+  original: It does not mean that every one must eat, drink, or wear the same things, do the same work, or live in the same manner.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.51.4
+  kind: p
+  original: Far from it; the very reverse, in fact.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.52.1
+  kind: p
+  original: Individual needs and tastes differ, as appetites differ.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.52.2
+  kind: p
+  original: It is equal opportunity to satisfy them that constitutes true equality.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.53.1
+  kind: p
+  original: Far from leveling, such equality opens the door for the greatest possible variety of activity and development.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.53.2
+  kind: p
+  original: For human character is diverse, and only the repression of this diversity results in leveling, in uniformity and sameness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.53.3
+  kind: p
+  original: Free opportunity of expressing and acting out your individuality means development of natural dissimilarities and variations.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.54.1
+  kind: p
+  original: It is said that no two blades of grass are alike.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.54.2
+  kind: p
+  original: Much less so are human beings.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.54.3
+  kind: p
+  original: In the whole wide world no two persons are exactly similar even in physical appearance; still more dissimilar are they in their physiological, mental, and psychical make-up.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.54.4
+  kind: p
+  original: Yet in spite of this diversity and of a thousand and one differentiations of character we compel people to be alike to-day.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.54.5
+  kind: p
+  original: Our life and habits, our behavior and manners, even our thoughts and feelings are pressed into a uniform mold and fashioned into sameness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.54.6
+  kind: p
+  original: The spirit of authority, law, written and unwritten, tradition and custom force us into a common groove and make of man a will-less automaton without independence or individuality.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.54.7
+  kind: p
+  original: This moral and intellectual bondage is more compelling than any physical coercion, more devastating to our manhood and development.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.54.8
+  kind: p
+  original: All of us are its victims, and only the exceptionally strong succeed in breaking its chains, and that only partly.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.1
+  kind: p
+  original: The authority of the past and of the present dictates not only our behavior but dominates our very minds and souls, and is continuously at work to stifle every symptom of non-conformity, of independent attitude and unorthodox opinion.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.2
+  kind: p
+  original: The whole weight of social condemnation comes down upon the head of the man or woman who dares defy conventional codes.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.3
+  kind: p
+  original: Ruthless vengeance is wreaked upon the protestant who refuses to follow the beaten track, or upon the heretic who disbelieves in the accepted formulas.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.4
+  kind: p
+  original: In science and art, in literature, poetry, and painting this spirit compels adaptation and adjustment, resulting in imitation of the established and approved, in uniformity and sameness, in stereotyped expression.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.5
+  kind: p
+  original: But more terribly still is punished non-conformity in actual life, in our every-day relationships and behavior.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.6
+  kind: p
+  original: 'The painter and writer may occasionally be forgiven for defiance of custom and precedent because, after all, their rebellion is limited to paper or canvas: it affects only a comparatively small circle.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.7
+  kind: p
+  original: They may be disregarded or labeled cranks who can do little harm, but not so with the man of action who carries his challenge of accepted standards into social life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.8
+  kind: p
+  original: Not harmless he.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.9
+  kind: p
+  original: He is dangerous by the power of example, by his very presence.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.10
+  kind: p
+  original: His infraction of social canons can be neither ignored nor forgiven.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.55.11
+  kind: p
+  original: He will be denounced as an enemy of society.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.56.1
+  kind: p
+  original: It is for this reason that revolutionary feeling or thought expressed in exotic poetry or masked in high-brow philosophic dissertations may be condoned, may pass the official and unofficial censor, because it is neither accessible to nor understood by the public at large.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.56.2
+  kind: p
+  original: But give voice to the same dissenting attitude in a popular manner, and immediately you will face the frothing denunciation of all the forces that stand for the preservation of the established.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.57.1
+  kind: p
+  original: More vicious and deadening is compulsory compliance than the most virulent poison.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.57.2
+  kind: p
+  original: Throughout the ages it has been the greatest impediment to man's advance, hedging him in with a thousand prohibitions and taboos, weighting his mind and heart down with outlived canons and codes, thwarting his will with imperatives of thought and feeling, with "thou shalt" and "thou shalt not" of behavior and action.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.57.3
+  kind: p
+  original: Life, the art of living, has become a dull formula, flat and inert.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.58.1
+  kind: p
+  original: Yet so strong is the innate diversity of man's nature that centuries of this stultification have not succeeded in entirely eradicating his originality and uniqueness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.58.2
+  kind: p
+  original: True, the great majority have fallen into ruts so deepened by countless feet that they cannot get back to the broad spaces.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.58.3
+  kind: p
+  original: But some do break away from the beaten track and find the open road where new vistas of beauty and inspiration beckon to heart and spirit.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.58.4
+  kind: p
+  original: These the world condemns, but little by little it follows their example and lead, and finally it comes up abreast of them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.58.5
+  kind: p
+  original: In the meantime those pathfinders have gone much further or died, and then we build monuments to them and glorify the men we have vilified and crucified as we go on crucifying their brothers in spirit, the pioneers of our own day.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.59.1
+  kind: p
+  original: 'Beneath this spirit of intolerance and persecution is the habit of authority: coercion to conform to dominant standards, compulsion -- moral and legal -- to be and act as others, according to precedent and rule.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.1
+  kind: p
+  original: But the general view that conformity is a natural trait is entirely false.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.2
+  kind: p
+  original: On the contrary, given the least chance, unimpeded by the mental habits instilled from the very cradle, man evidences uniqueness and originality.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.3
+  kind: p
+  original: Observe children, for instance, and you will see most varied differentiation in manner and attitude, in mental and psychic expression.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.4
+  kind: p
+  original: You will discover an instinctive tendency to individuality and independence, to non-conformity, manifested in open and secret defiance of the will imposed from the outside, in rebellion against the authority of parent and teacher.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.5
+  kind: p
+  original: The whole training and "education" of the child is a continuous process of stifling and crushing this tendency, the eradication of his distinctive characteristics, of his unlikeness to others, of his personality and originality.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.6
+  kind: p
+  original: Yet even in spite of year-long repression, suppression, and molding, some originality persists in the child when it reaches maturity, which shows how deep are the springs of individuality.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.7
+  kind: p
+  original: Take any two persons, for example, who have witnessed some tragedy, a big fire, let us say, at the same time and place.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.8
+  kind: p
+  original: Each will tell the story in a different manner, each will be original in his way of relating it and in the impression he will produce, because of his naturally different psychology.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.60.9
+  kind: p
+  original: But talk to the same two persons on some fundamental social matter, about life and government, for instance, and immediately you hear expressed an exactly similar attitude, the accepted view, the dominant mentality.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.61.1
+  kind: p
+  original: Why?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.61.2
+  kind: p
+  original: Because where man is left free to think and feel for himself, unhindered by precept and rule, and not restrained by the fear of being "different" and unorthodox, with the unpleasant consequences it involves, he will be independent and free.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.61.3
+  kind: p
+  original: But the moment the conversation touches matters within the sphere of our social imperatives, one is in the clutches of the taboos and becomes a copy and a parrot.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.62.1
+  kind: p
+  original: Life in freedom, in Anarchy, will do more than liberate man merely from his present political and economic bondage.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.62.2
+  kind: p
+  original: That will be only the first step, the preliminary to a truly human existence.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.62.3
+  kind: p
+  original: Far greater and more significant will be the results of such liberty, its effects upon man's mind, upon his personality.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.62.4
+  kind: p
+  original: The abolition of the coercive external will, and with it of the fear of authority, will loosen the bonds of moral compulsion no less than of economic and physical.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.62.5
+  kind: p
+  original: Man's spirit will breathe freely, and that mental emancipation will be the birth of a new culture, of a new humanity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.62.6
+  kind: p
+  original: Imperatives and taboos will disappear, and man will begin to be himself, to develop and express his individual tendencies and uniqueness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.62.7
+  kind: p
+  original: Instead of "thou shalt not," the public conscience will say "thou mayest, taking full responsibility."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.62.8
+  kind: p
+  original: That will be a training in human dignity and self-reliance, beginning at home and in school, which will produce a new race with a new attitude to life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.63.1
+  kind: p
+  original: The man of the coming day will see and feel existence on an entirely different plane.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.63.2
+  kind: p
+  original: Living to him will be an art and a joy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.63.3
+  kind: p
+  original: He will cease to consider it as a race where every one must try to become as good a runner as the fastest.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.63.4
+  kind: p
+  original: He will regard leisure as more important than work, and work will fall into its proper, subordinate place as the means to leisure, to the enjoyment of life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.64.1
+  kind: p
+  original: Life will mean the striving for finer cultural values, the penetration of nature's mysteries, the attainment of higher truth.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.64.2
+  kind: p
+  original: Free to exercise the limitless possibilities of his mind, to pursue his love of knowledge, to apply his inventive genius, to create, and to soar on the wings of imagination, man will reach his full stature and become man indeed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.64.3
+  kind: p
+  original: He will grow and develop according to his nature.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.64.4
+  kind: p
+  original: He will scorn uniformity, and human diversity will give him increased interest in, and a more satisfying sense of, the richness of being.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.64.5
+  kind: p
+  original: Life to him will not consist in functioning but in living, and he will attain the greatest kind of freedom man is capable of, freedom in joy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.65.1
+  kind: p
+  original: '"That day lies far in the future," you say; "how shall we bring it about?"'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.66.1
+  kind: p
+  original: Far in the future, maybe; yet perhaps not so far -- one cannot tell.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.66.2
+  kind: p
+  original: At any rate we should always hold our ultimate object in view if we are to remain on the right road.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.66.3
+  kind: p
+  original: The change I have described will not come over night; nothing ever does.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.66.4
+  kind: p
+  original: It will be a gradual development, as everything in nature and social life is.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.66.5
+  kind: p
+  original: But a logical, necessary, and, I dare say, an inevitable development.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.66.6
+  kind: p
+  original: Inevitable, because the whole trend of man's growth has been in that direction; even if in zigzags, often losing its way, yet always returning to the right path.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.67.1
+  kind: p
+  original: How, then, might it be brought about?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C22.N1.1.1
+  kind: note
+  original: N. Y. World Almanac, 1927.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

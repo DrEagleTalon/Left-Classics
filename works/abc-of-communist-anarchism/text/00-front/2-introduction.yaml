@@ -1,0 +1,306 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: INT
+title_original: Introduction
+title_en: Introduction
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: INT.0.1
+  kind: heading
+  original: Introduction
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.1.1
+  kind: p
+  original: I want to tell you about Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.2.1
+  kind: p
+  original: I want to tell you what Anarchism is, because I think it is well you should know it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.2.2
+  kind: p
+  original: Also because so little is known about it, and what is known is generally hearsay and mostly false.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.3.1
+  kind: p
+  original: I want to tell you about it, because I believe that Anarchism is the finest and biggest thing man has ever thought of; the only thing that can give you liberty and well-being, and bring peace and joy to the world.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.4.1
+  kind: p
+  original: I want to tell you about it in such plain and simple language that there will be no misunderstanding it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.4.2
+  kind: p
+  original: Big words and high sounding phrases serve only to confuse.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.4.3
+  kind: p
+  original: Straight thinking means plain speaking.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.5.1
+  kind: p
+  original: But before I tell you what Anarchism is, I want to tell you what it is not.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.6.1
+  kind: p
+  original: That is necessary because so much falsehood has been spread about Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.6.2
+  kind: p
+  original: Even intelligent persons often have entirely wrong notions about it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.6.3
+  kind: p
+  original: Some people talk about Anarchism without knowing a thing about it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.6.4
+  kind: p
+  original: And some lie about Anarchism, because they don't want you to know the truth about it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.7.1
+  kind: p
+  original: Anarchism has many enemies; they won't tell you the truth about it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.7.2
+  kind: p
+  original: Why Anarchism has enemies and who they are, you will see later, in the course of this story.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.7.3
+  kind: p
+  original: Just now I can tell you that neither your political boss nor your employer, neither the capitalist nor the policeman will speak to you honestly about Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.7.4
+  kind: p
+  original: Most of them know nothing about it, and all of them hate it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.7.5
+  kind: p
+  original: Their newspapers and publications -- the capitalistic press -- are also against it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.8.1
+  kind: p
+  original: Even most Socialists and Bolsheviks misrepresent Anarchism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.8.2
+  kind: p
+  original: True, the majority of them don't know any better.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.8.3
+  kind: p
+  original: But those who do know better also often lie about Anarchism and speak of it as 'disorder and chaos'.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.8.4
+  kind: p
+  original: 'You can see for yourself how dishonest they are in this: the greatest teachers of Socialism -- Karl Marx and Friedrich Engels -- had taught that Anarchism would come from Socialism.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.8.5
+  kind: p
+  original: They said that we must first have Socialism, but that after Socialism there will be Anarchism, and that it would be a freer and more beautiful condition of society to live in than Socialism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.8.6
+  kind: p
+  original: Yet the Socialists, who swear by Marx and Engels, insist on calling Anarchism 'chaos and disorder', which shows you how ignorant or dishonest they are.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.9.1
+  kind: p
+  original: The Bolsheviki do the same, although their greatest teacher, Lenin, had said that Anarchism would follow Bolshevism, and that then it will be better and freer to live.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.10.1
+  kind: p
+  original: Therefore I must tell you, first of all, what Anarchism is not.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.11.1
+  kind: p
+  original: It is not bombs, disorder, or chaos.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.12.1
+  kind: p
+  original: It is not robbery and murder.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.13.1
+  kind: p
+  original: It is not a war of each against all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.14.1
+  kind: p
+  original: It is not a return to barbarism or to the wild state of man.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.15.1
+  kind: p
+  original: Anarchism is the very opposite of all that.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.16.1
+  kind: p
+  original: Anarchism means that you should be free; that no one should enslave you, boss you, rob you, or impose upon you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.17.1
+  kind: p
+  original: It means that you should be free to do the things you want to do; and that you should not be compelled to do what you don't want to do.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.18.1
+  kind: p
+  original: It means that you should have a chance to choose the kind of a life you want to live, and live it without anybody interfering.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.19.1
+  kind: p
+  original: It means that the next fellow should have the same freedom as you, that every one should have the same rights and liberties.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.20.1
+  kind: p
+  original: It means that all men are brothers, and that they should live like brothers, in peace and harmony.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.21.1
+  kind: p
+  original: That is to say, that there should be no war, no violence used by one set of men against another, no monopoly and no poverty, no oppression, no taking advantage of your fellow-man.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.22.1
+  kind: p
+  original: In short, Anarchism means a condition or society where all men and women are free, and where all enjoy equally the benefits of an ordered and sensible life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.23.1
+  kind: p
+  original: '''Can that be?'' you ask; ''and how?'''
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.24.1
+  kind: p
+  original: '''Not before we all become angels,'' your friend remarks.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.25.1
+  kind: p
+  original: Well, let us talk it over.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: INT.25.2
+  kind: p
+  original: Maybe I can show you that we can be decent and live as decent folks even without growing wings.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

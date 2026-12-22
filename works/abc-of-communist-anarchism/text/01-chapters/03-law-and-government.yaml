@@ -1,0 +1,1230 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C3
+title_original: 'Chapter 3: Law and Government'
+title_en: 'Chapter 3: Law and Government'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C3.0.1
+  kind: heading
+  original: 'Chapter 3: Law and Government'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.1.1
+  kind: p
+  original: 'Yes, you are right: the law forbids theft.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.2.1
+  kind: p
+  original: If I should steal something from you, you can call a policeman and have me arrested.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.2.2
+  kind: p
+  original: The law will punish the thief, and the government will return to you the stolen property, if possible, because the law forbids stealing.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.2.3
+  kind: p
+  original: It says that no one has a right to take anything from you without your consent.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.3.1
+  kind: p
+  original: But your employer takes from you what you produce.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.3.2
+  kind: p
+  original: The whole wealth produced by labor is taken by the capitalists and kept by them as their property.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.4.1
+  kind: p
+  original: The law says that your employer does not steal anything from you, because it is done with your consent.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.4.2
+  kind: p
+  original: You have agreed to work for your boss for certain pay, he to have all that you produce.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.4.3
+  kind: p
+  original: Because you consented to it, the law says that he does not steal anything from you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.5.1
+  kind: p
+  original: But did you really consent?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.6.1
+  kind: p
+  original: When the highwayman holds his gun to your head, you turn your valuables over to him.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.6.2
+  kind: p
+  original: You 'consent' all right, but you do so because you cannot help yourself, because you are compelled by his gun.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.7.1
+  kind: p
+  original: Are you not compelled to work for an employer?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.7.2
+  kind: p
+  original: Your need compels you, just as the highwayman's gun.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.7.3
+  kind: p
+  original: You must live, and so must your wife and children.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.7.4
+  kind: p
+  original: You can't work for yourself; under the capitalist industrial system you must work for an employer.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.7.5
+  kind: p
+  original: The factories, machinery, and tools belong to the employing class, so you must hire yourself out to that class in order to work and live.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.7.6
+  kind: p
+  original: 'Whatever you work at, whoever your employer may be, it always comes to the same: you must work for him.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.7.7
+  kind: p
+  original: You can't help yourself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.7.8
+  kind: p
+  original: You are compelled.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.8.1
+  kind: p
+  original: In this way the whole working class is compelled to work for the capitalist class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.8.2
+  kind: p
+  original: In this manner the workers are compelled to give up all the wealth they produce.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.8.3
+  kind: p
+  original: The employers keep that wealth as their profit, while the worker gets only a wage, just enough to live on, so he can go on producing more wealth for his employer.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.8.4
+  kind: p
+  original: Is that not cheating, robbery?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.9.1
+  kind: p
+  original: The law says it is a 'free agreement'.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.9.2
+  kind: p
+  original: Just as well might the highwayman say that you 'agreed' to give up your valuables.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.9.3
+  kind: p
+  original: The only difference is that the highwayman's way is called stealing and robbery, and is forbidden by law.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.9.4
+  kind: p
+  original: While the capitalist way is called business, industry, profit making, and is protected by law.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.10.1
+  kind: p
+  original: But whether it is done in the highwayman's way or in the capitalist way, you know that you are robbed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.11.1
+  kind: p
+  original: The whole capitalist system rests on such robbery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.12.1
+  kind: p
+  original: The whole system of law and government upholds and justifies this robbery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.13.1
+  kind: p
+  original: That's the order of things called capitalism, and law and government are there to protect this order of things.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.14.1
+  kind: p
+  original: Do you wonder that the capitalist and employer, and all those who profit by this order of things, are strong for 'law and order'?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.15.1
+  kind: p
+  original: But where do you come in?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.15.2
+  kind: p
+  original: What benefit have you from that kind of 'law and order'?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.15.3
+  kind: p
+  original: Don't you see that this 'law and order' only robs you, fools you, and just enslaves you?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.16.1
+  kind: p
+  original: '''Enslave me?'' you wonder.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.16.2
+  kind: p
+  original: '''Why, I am a free citizen!'''
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.17.1
+  kind: p
+  original: Are you free, really?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.17.2
+  kind: p
+  original: Free to do what?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.17.3
+  kind: p
+  original: To live as you please?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.17.4
+  kind: p
+  original: To do what you please?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.18.1
+  kind: p
+  original: Let's see.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.18.2
+  kind: p
+  original: How do you live?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.18.3
+  kind: p
+  original: What does your freedom amount to?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.19.1
+  kind: p
+  original: You depend on your employer for your wages or your salary, don't you?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.19.2
+  kind: p
+  original: And your wages determine your way of living, don't they?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.19.3
+  kind: p
+  original: The conditions of your life, even what you eat and drink, where you go and with whom you associate, -- all of it depends on your wages.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.20.1
+  kind: p
+  original: No, you are not a free man.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.20.2
+  kind: p
+  original: You are dependent on your employer and on your wages.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.20.3
+  kind: p
+  original: You are really a wage slave.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.21.1
+  kind: p
+  original: The whole working class, under the capitalist system, is dependent on the capitalist class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.21.2
+  kind: p
+  original: The workers are wage slaves.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.22.1
+  kind: p
+  original: So, what becomes of your freedom?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.22.2
+  kind: p
+  original: What can you do with it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.22.3
+  kind: p
+  original: Can you do more with it than your wages permit?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.23.1
+  kind: p
+  original: Can't you see that your wage -- your salary or income -- is all the freedom that you have?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.23.2
+  kind: p
+  original: Your freedom, your liberty, don't go a step further than the wages you get.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.24.1
+  kind: p
+  original: The freedom that is given you on paper, that is written down in law books and constitutions, does not do you a bit of good.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.24.2
+  kind: p
+  original: Such freedom only means that you have the right to do a certain thing.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.24.3
+  kind: p
+  original: But it doesn't mean that you can do it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.24.4
+  kind: p
+  original: To be able to do it, you must have the chance, the opportunity.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.24.5
+  kind: p
+  original: You have a right to eat three fine meals a day, but if you haven't the means, the opportunity to get those meals, then what good is that right to you?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.25.1
+  kind: p
+  original: So freedom really means opportunity to satisfy your needs and wants.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.25.2
+  kind: p
+  original: If your freedom does not give you that opportunity, than it does you no good.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.25.3
+  kind: p
+  original: Real freedom means opportunity and well-being.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.25.4
+  kind: p
+  original: If it does not mean that, it means nothing.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.26.1
+  kind: p
+  original: 'You see, then, that the whole situation comes to this:'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.27.1
+  kind: p
+  original: Capitalism robs you and makes a wage slave of you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.28.1
+  kind: p
+  original: The law upholds and protects that robbery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.29.1
+  kind: p
+  original: The government fools you into believing that you are independent and free.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.30.1
+  kind: p
+  original: In this way you are fooled and duped every day of your life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.31.1
+  kind: p
+  original: But how does it happen that you didn't think of it before?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.31.2
+  kind: p
+  original: How is it that most other people don't see it, either?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.32.1
+  kind: p
+  original: It is because you and every one else are lied to about this all the time, from your earliest childhood.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.33.1
+  kind: p
+  original: You are told to be honest, while you are being robbed all your life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.34.1
+  kind: p
+  original: You are commanded to respect the law, while the law protects the capitalist who is robbing you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.35.1
+  kind: p
+  original: You are taught that killing is wrong, while the government hangs and electrocutes people and slaughters them in war.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.36.1
+  kind: p
+  original: You are told to obey the law and government, though law and government stand for robbery and murder.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.37.1
+  kind: p
+  original: Thus all through life you are lied to, fooled, and deceived, so that it will be easier to make profits out of you, to exploit you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.38.1
+  kind: p
+  original: Because it is not only the employer and the capitalist who make profits out of you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.38.2
+  kind: p
+  original: The government, the church, and the school -- they all live on your labor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.38.3
+  kind: p
+  original: You support them all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.38.4
+  kind: p
+  original: That is why all of them teach you to be content with your lot and behave yourself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.39.1
+  kind: p
+  original: '''Is it really true that I support them all?'' you ask in amazement.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.40.1
+  kind: p
+  original: Let us see.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.40.2
+  kind: p
+  original: They eat and drink and are clothed, not to speak of the luxuries they enjoy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.40.3
+  kind: p
+  original: Do they make the things they use and consume, do they do the planting and sowing and building and so on?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.41.1
+  kind: p
+  original: '''But they pay for those things,'' your friend objects.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.42.1
+  kind: p
+  original: Yes, they pay.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.42.2
+  kind: p
+  original: Suppose a fellow stole fifty dollars from you and then went and bought with it a suit of clothes for himself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.42.3
+  kind: p
+  original: Is that suit by right his?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.42.4
+  kind: p
+  original: Didn't he pay for it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.42.5
+  kind: p
+  original: Well, just so the people who don't produce anything or do no useful work pay for things.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.42.6
+  kind: p
+  original: Their money is the profits they or their parents before them squeezed out of you, out of the workers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.43.1
+  kind: p
+  original: '''Then it is not my boss who supports me, but I him?'''
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.44.1
+  kind: p
+  original: Of course.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.44.2
+  kind: p
+  original: He gives you a job; that is, permission to work in the factory or mill which was not built by him but by other workers like yourself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.44.3
+  kind: p
+  original: And for that permission you help to support him for the rest of your life or as long as you work for him.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.44.4
+  kind: p
+  original: You support him so generously that he can afford a mansion in the city and a home in the country, even several of them, and servants to attend to his wants and those of his family, and for the entertainment of his friends, and for horse races and for boat races, and for a hundred other things.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.44.5
+  kind: p
+  original: But it is not only to him that you are so generous.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.44.6
+  kind: p
+  original: Out of your labor, by direct and indirect taxation, are supported the entire government, local, state, and national, the schools and the churches, and all the other institutions whose business it is to protect profits and keep you fooled.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.44.7
+  kind: p
+  original: You and your fellow workers, labor as a whole, support them all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.44.8
+  kind: p
+  original: Do you wonder that they all tell you that everything is all right and that you should be good and keep quiet?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.45.1
+  kind: p
+  original: It is good for them that you should keep quiet, because they could not keep on duping and robbing you once you open your eyes and see what's happening to you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.46.1
+  kind: p
+  original: That's why they are all strong for this capitalist system, for 'law and order'.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.47.1
+  kind: p
+  original: But is that system good for you?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.47.2
+  kind: p
+  original: Do you think it right and just?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.47.3
+  kind: p
+  original: If not, then why do you put up with it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.47.4
+  kind: p
+  original: Why do you support it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.47.5
+  kind: p
+  original: '''What can I do?'' you say; ''I''m only one.'''
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.48.1
+  kind: p
+  original: Are you really only one?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.48.2
+  kind: p
+  original: Are you not rather one out of many thousands, out of millions, all of them exploited and enslaved the same as you are?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.48.3
+  kind: p
+  original: Only they don't know it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.48.4
+  kind: p
+  original: If they knew it, they wouldn't stand for it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.48.5
+  kind: p
+  original: That's sure.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.48.6
+  kind: p
+  original: So the thing is to make them know it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.49.1
+  kind: p
+  original: Every workingman in your city, every toiler in your country, in every country, in the whole world, is exploited and enslaved the same as you are.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.50.1
+  kind: p
+  original: And not only the workingmen.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.50.2
+  kind: p
+  original: The farmers are duped and robbed in the same manner.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.51.1
+  kind: p
+  original: Just like the workingmen, the farmer is dependent on the capitalist class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.51.2
+  kind: p
+  original: He toils hard all his life, but most of his labor goes to the trusts and monopolies of the land which by right is no more theirs than the moon is.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.52.1
+  kind: p
+  original: The farmer produces the food of the world.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.52.2
+  kind: p
+  original: He feeds all of us.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.52.3
+  kind: p
+  original: But before he can get his goods to us, he is made to pay tribute to the class that lives by the work of others, the profit-making, capitalist class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.52.4
+  kind: p
+  original: The farmer is mulcted out of the greater part of his product just as the worker is.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.52.5
+  kind: p
+  original: He is mulcted by the land owner and by the mortgage holder; by the steel trust and the railroad.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.52.6
+  kind: p
+  original: The banker, the commission merchant, the retailer, and a score of other middlemen squeeze their profits out of the farmer before he is allowed to get his food to you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.53.1
+  kind: p
+  original: Law and government permit and help this robbery by ruling that the land, which no man created, belongs to the landlord; the railroads, which the workers built, belong to the railroad magnates; the warehouses, grain elevators, and storehouses, erected by the workers, belong to the capitalists; all those monopolists and capitalists have a right to get profits from the farmer for using the railroads and other facilities before he can get his food to you.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.54.1
+  kind: p
+  original: You can see then, how the farmer is robbed by big capital and business, and how the law helps in that robbery, just as with the workingman.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.55.1
+  kind: p
+  original: But it is not only the worker and the farmer who are exploited and forced to give up the greater part of their product to the capitalists, to those who have monopolized the land, the railroads, the factories, the machinery, and all natural resources.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.55.2
+  kind: p
+  original: The entire country, the whole world is made to pay tribute to the kings of finance and industry.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.56.1
+  kind: p
+  original: The small business man depends on the wholesaler; the wholesaler on the manufacturer; the manufacturer on the trust magnates of his industry; and all of them on the money lords and banks for their credit.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.56.2
+  kind: p
+  original: The big bankers and financiers can put any man out of business by just withdrawing their credit from him.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.56.3
+  kind: p
+  original: They do so whenever they want to squeeze any one out of business.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.56.4
+  kind: p
+  original: The business man is entirely at their mercy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.56.5
+  kind: p
+  original: If he does not play the game as they want it, to suit their interests, then they simply drive him out of the game.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.57.1
+  kind: p
+  original: Thus the whole of mankind is dependent upon and enslaved by just a handful of men who have monopolized almost the entire wealth of the world, but who have themselves never created anything.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.58.1
+  kind: p
+  original: '''But those men work hard,'' you say.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.1
+  kind: p
+  original: Well, some of them don't work at all.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.2
+  kind: p
+  original: Some of them are just idlers, whose business is managed by others.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.3
+  kind: p
+  original: Some of them do work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.4
+  kind: p
+  original: But what kind of work do they do?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.5
+  kind: p
+  original: Do they produce anything, as the worker and the farmer do?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.6
+  kind: p
+  original: No, they produce nothing, though they may work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.7
+  kind: p
+  original: They work to mulct people, to get profits out of them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.8
+  kind: p
+  original: Does their work benefit you?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.9
+  kind: p
+  original: The highwayman also works hard and takes great risks to boot.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.59.10
+  kind: p
+  original: His 'work', like the capitalist's, gives employment to lawyers, jailers, and a host of other retainers, all of whom your toil supports.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.60.1
+  kind: p
+  original: It seems indeed ridiculous that the whole world should slave for the benefit of a handful of monopolists, and that all should have to depend upon them for their right and opportunity to live.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.60.2
+  kind: p
+  original: But the fact is just that.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.60.3
+  kind: p
+  original: And it is the more ridiculous when you consider that the workers and farmers, who alone create all wealth, should be the most dependent and the poorest of all the other classes in society.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.61.1
+  kind: p
+  original: It is really monstrous, and it is very sad.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.61.2
+  kind: p
+  original: Surely your common sense must tell you that such a situation is nothing short of madness.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.61.3
+  kind: p
+  original: If the great masses of people, the millions throughout the world, could see how they are fooled, exploited and enslaved, as you see it now, would they stand for such goings on?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.61.4
+  kind: p
+  original: Surely they would not!
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.62.1
+  kind: p
+  original: The capitalists know they wouldn't.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.62.2
+  kind: p
+  original: That is why they need the government to legalize their methods of robbery, to protect the capitalist system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.63.1
+  kind: p
+  original: And that is why the government needs laws, police and soldiers, courts and prisons to protect capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.64.1
+  kind: p
+  original: But who are the police and the soldiers who protect the capitalists against you, against the people?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.65.1
+  kind: p
+  original: If they were capitalists themselves, then it would stand to reason why they want to protect the wealth they have stolen, and why they try to keep up, even by force, the system that gives them the privilege of robbing the people.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.66.1
+  kind: p
+  original: But the police and the soldiers, the defenders of 'law and order', are not of the capitalist class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.66.2
+  kind: p
+  original: They are men from the ranks of the people, poor men who for pay protect the very system that keeps them poor.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.66.3
+  kind: p
+  original: It is unbelievable, is it not?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.66.4
+  kind: p
+  original: Yet it is true.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.66.5
+  kind: p
+  original: 'It just comes down to this: some of the slaves protect their masters in keeping them and the rest of the people in slavery.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.66.6
+  kind: p
+  original: In the same way Great Britain, for instance, keeps the Hindoos in India in subjection by a police force of the natives, of the Hindoos themselves.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.66.7
+  kind: p
+  original: Or as Belgium does with the black men in the Congo.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.66.8
+  kind: p
+  original: Or as any government does with a subjugated people.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.67.1
+  kind: p
+  original: It is the same system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.68.1
+  kind: p
+  original: 'Here is what it amounts to: Capitalism robs and exploits the whole of the people; the laws legalize and uphold this capitalist robbery; the government uses one part of the people to aid and protect the capitalists in robbing the whole of the people.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.68.2
+  kind: p
+  original: The entire thing is kept up by educating the people to believe that capitalism is right, that the law is just, and that the government must be obeyed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C3.68.3
+  kind: p
+  original: Do you see through this game now?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

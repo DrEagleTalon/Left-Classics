@@ -1,0 +1,635 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C2
+title_original: 'Chapter 2: The Wage System'
+title_en: 'Chapter 2: The Wage System'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C2.0.1
+  kind: heading
+  original: 'Chapter 2: The Wage System'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.1.1
+  kind: p
+  original: 'Did you ever stop to ask yourself this question: why were you born from your parents and not from some others?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.2.1
+  kind: p
+  original: You understand, of course, what I am driving at.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.2.2
+  kind: p
+  original: I mean that your consent was not asked.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.2.3
+  kind: p
+  original: You were simply born; you did not have a chance to select the place of your birth or to choose your parents.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.2.4
+  kind: p
+  original: It was just chance.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.3.1
+  kind: p
+  original: So it happened that you were not born rich.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.3.2
+  kind: p
+  original: Maybe your people are of the middle class; more likely, though, they belong to the workers, and so you are one of those millions, the masses, who have to work for a living.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.4.1
+  kind: p
+  original: The man who has money can put it into some business or industry.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.4.2
+  kind: p
+  original: He invests it and lives on the profits.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.4.3
+  kind: p
+  original: But you have no money.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.4.4
+  kind: p
+  original: You have only your ability to work, your labor power.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.5.1
+  kind: p
+  original: There was a time when every workingman worked for himself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.5.2
+  kind: p
+  original: There were no factories then and no big industries.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.5.3
+  kind: p
+  original: The laborer had his own tools and his own little workshop, and he even bought himself the raw materials he needed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.5.4
+  kind: p
+  original: He worked for himself, and he was called an artisan or craftsman.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.6.1
+  kind: p
+  original: Then came the factory and the large workshop.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.6.2
+  kind: p
+  original: Little by little they crowded out the independent workman, the artisan, because he could not make things as cheaply as the factory -- he could not compete with the big manufacturer.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.6.3
+  kind: p
+  original: So the artisan had to give up his little workshop and go to the factory to work.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.7.1
+  kind: p
+  original: In the factories and large plants things are produced on a big scale.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.7.2
+  kind: p
+  original: Such big-scale production is called industrialism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.7.3
+  kind: p
+  original: It has made the employers and manufacturers very rich, so that the lords of industry and commerce have accumulated much money, much capital.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.7.4
+  kind: p
+  original: Therefore that system is called capitalism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.7.5
+  kind: p
+  original: We all live to-day in the capitalist system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.8.1
+  kind: p
+  original: In the capitalist system the workingman cannot work for himself, as in the old days.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.8.2
+  kind: p
+  original: He cannot compete with the big manufacturers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.8.3
+  kind: p
+  original: So, if you are a workman, you must find an employer.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.8.4
+  kind: p
+  original: You work for him; that is, you give him your labor for so and so many hours a day or week, and he pays you for it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.8.5
+  kind: p
+  original: You sell him your labor power and he pays you wages.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.9.1
+  kind: p
+  original: In the capitalist system the whole working class sells its labor power to the employing class.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.9.2
+  kind: p
+  original: The workers build factories, make machinery and tools, and produce goods.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.9.3
+  kind: p
+  original: The employers keep the factories, the machinery, tools and goods for themselves as their profit.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.9.4
+  kind: p
+  original: The workers get only wages.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.10.1
+  kind: p
+  original: This arrangement is called the wage system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.11.1
+  kind: p
+  original: Learned men have figured out that the worker receives as his wage only about one-tenth of what he produces.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.11.2
+  kind: p
+  original: The other nine-tenths are divided among the landlord, the manufacturer, the railroad company, the wholesaler, the jobber, and other middlemen.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.12.1
+  kind: p
+  original: 'It means this:'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.13.1
+  kind: p
+  original: Though the workers, as a class, have built the factories, a slice of their daily labor is taken from them for the privilege of using those factories.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.13.2
+  kind: p
+  original: That's the landlord's profit.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.14.1
+  kind: p
+  original: Though the workers have made the tools and the machinery, another slice of their daily labor is taken from them for the privilege of using those tools and machinery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.14.2
+  kind: p
+  original: That's the manufacturer's profit.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.15.1
+  kind: p
+  original: Though the workers built the railroads and are running them, another slice of their daily labor is taken from them for the transportation of the goods they make.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.15.2
+  kind: p
+  original: That's the railroad's profit.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.16.1
+  kind: p
+  original: And so on, including the banker who lends the manufacturer other people's money, the wholesaler, the jobber, and other middlemen, all of whom get their slice of the worker's toil.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.17.1
+  kind: p
+  original: What is left then -- one-tenth of the real worth of the worker's labor -- is his share, his wage.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.18.1
+  kind: p
+  original: Can you guess now why the wise Proudhon said that the possessions of the rich are stolen property?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.18.2
+  kind: p
+  original: Stolen from the producer, the worker.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.19.1
+  kind: p
+  original: It seems strange, doesn't it, that such a thing should be permitted?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.20.1
+  kind: p
+  original: Yes, indeed, it is very strange; and the strangest thing of all is that the whole world looks on and doesn't do a thing about it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.20.2
+  kind: p
+  original: Worse yet, the workers themselves don't do anything about it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.20.3
+  kind: p
+  original: Why, most of them think that everything is all right, and that the capitalist system is good.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.21.1
+  kind: p
+  original: It is because the workers don't see what is happening to them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.21.2
+  kind: p
+  original: They don't understand that they are being robbed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.21.3
+  kind: p
+  original: The rest of the world also understands very little about it, and when some honest man tries to tell them, they shout 'anarchist!' at him, and they shut him up or put him in prison.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.22.1
+  kind: p
+  original: Of course, the capitalists are very much satisfied with the capitalist system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.22.2
+  kind: p
+  original: Why shouldn't they be?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.22.3
+  kind: p
+  original: They get rich by it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.22.4
+  kind: p
+  original: So you can't expect them to say it's no good.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.23.1
+  kind: p
+  original: The middle classes are the helpers of the capitalists and they also live off the labor of the working class, so why should they object?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.23.2
+  kind: p
+  original: Of course, here and there you will find some man or woman of the middle class stand up and speak the truth about the whole matter.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.23.3
+  kind: p
+  original: But such persons are quickly silenced and cried down as "enemies of the people", as crazy disturbers and anarchists.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.24.1
+  kind: p
+  original: But you would think that the workers should be the first to object to the capitalist system, for it is they who are robbed and who suffer most from it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.25.1
+  kind: p
+  original: Yes, so it should be.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.25.2
+  kind: p
+  original: But it isn't so, which is very sad.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.26.1
+  kind: p
+  original: The workers know that the shoe pinches somewhere.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.26.2
+  kind: p
+  original: They know that they toil hard all their lives and that they get just enough to exist on, and sometimes not even enough.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.26.3
+  kind: p
+  original: They see that their employers can ride about in fine automobiles and live in the greatest luxury, with their wives decked out in expensive clothes and diamonds, while the worker's wife can hardly afford a new calico dress.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.26.4
+  kind: p
+  original: So the workers seek to improve their condition by trying to get better wages.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.26.5
+  kind: p
+  original: It is the same as if I woke up at night in my house and found that a burglar had collected all my things and is about to get away with them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.26.6
+  kind: p
+  original: 'Suppose that instead of stopping him, I should say to him: ''Please, Mr. Burglar, leave me at least one suit of clothes so I can have something to put on'', and then thank him if he gives me back a tenth part of the things he has stolen from me.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.27.1
+  kind: p
+  original: But I am getting ahead of my story.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.27.2
+  kind: p
+  original: We shall return to the worker and see how he tries to improve his condition and how little he succeeds.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.27.3
+  kind: p
+  original: Just now I want to tell you why the worker does not take the burglar by the neck and kick him out; that is, why he begs the capitalist for a little more bread or wages, and why he does not throw him off his back, altogether.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.28.1
+  kind: p
+  original: It is because the worker, like the rest of the world, has been made to believe that everything is all right and must remain as it is; and that if a few things are not quite as they should be, then it is because 'people are bad', and everything will right itself in the end, anyhow.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.29.1
+  kind: p
+  original: Just see if that is not true of yourself.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.29.2
+  kind: p
+  original: At home, when you were a child, and when you asked so many questions, you were told that 'it is right so,' that 'it must be so,' that 'God made it so,' and that everything was all right.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.30.1
+  kind: p
+  original: And you believed your father and mother, as they had believed their fathers and mothers, and that is why you now think just as your grandfather did.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.31.1
+  kind: p
+  original: Later, in school, you were told the same things.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.31.2
+  kind: p
+  original: You were taught that God had made the world and that all is well; that there must be rich and poor, and that you should respect the rich and be content with your lot.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.31.3
+  kind: p
+  original: You were told that your country stands for justice, and that you must obey the law.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.31.4
+  kind: p
+  original: The teacher, the priest, and the preacher all impressed it upon you that your life is ordained by God and that 'His will be done.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.31.5
+  kind: p
+  original: And when you saw a poor man dragged off to prison, they told you that he was bad because he had stolen something, and that it was a great crime.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.32.1
+  kind: p
+  original: But neither at home, nor in school, nor anywhere else were you ever told that it is a crime for the rich man to steal the product of the worker's labor, or that the capitalists are rich because they have possessed themselves of the wealth which labor created.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.33.1
+  kind: p
+  original: No, you were never told that, nor did any one else ever hear it in school or church.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.33.2
+  kind: p
+  original: How can you then expect the workers to know it?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.34.1
+  kind: p
+  original: On the contrary, your mind -- when you were a child and later on, too -- has been stuffed so full of false ideas that when you hear the plain truth you wonder if it is really possible.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.35.1
+  kind: p
+  original: Perhaps you can see now why the workers do not understand that the wealth they have created has been stolen from them and is being stolen every day.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.36.1
+  kind: p
+  original: '''But the law,'' you ask, ''the government -- does it permit such robbery?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C2.36.2
+  kind: p
+  original: Is not theft forbidden by law?'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

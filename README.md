@@ -43,7 +43,7 @@ Every work planned for the library, in queue order, and how far along it is. **R
 | 21 | [The Mass Strike, the Political Party and the Trade Unions (1906)](works/mass-strike) | Rosa Luxemburg | `MS` | German | B | ✅ ready for rewrite | 811 verses · 0 seeded · 0 drafted · 0 alignment checks |
 | 22 | Reform or Revolution (1899) | Rosa Luxemburg | `ROR` | German | B | ⏳ planned |  |
 | 23 | Imperialism, the Highest Stage of Capitalism (1917) | Vladimir Lenin | `IMP` | Russian | B | ⏳ planned |  |
-| 24 | Now and After: The ABC of Communist Anarchism (1929) | Alexander Berkman | `ABC` | English | A | ⏳ planned |  |
+| 24 | [Now and After: The ABC of Communist Anarchism (1929)](works/abc-of-communist-anarchism) | Alexander Berkman | `ABC` | English | A | ✅ ready for rewrite | 4883 verses · 0 seeded · 0 drafted · 28 alignment checks |
 <!-- catalog:end -->
 
 Copyright tiers (A, B, C) are explained in [docs/roadmap.md](docs/roadmap.md).

@@ -1,0 +1,16 @@
+# Work metadata. Read by scripts/validate.py and scripts/build.py.
+id: abc-of-communist-anarchism
+prefix: ABC                       # citation prefix: ABC C20.28.1
+title: "Now and After: The ABC of Communist Anarchism"
+title_original: "Now and After: The ABC of Communist Anarchism"
+authors: [Alexander Berkman]
+year: 1929
+original_language: en
+base_text: "Berkman's text as published by Vanguard Press, New York, 1929, in The Anarchist Library transcription (from the Anarchy Archives), with the Marxists Internet Archive transcription as collation copy"
+order: 240
+columns:
+  original: English original (1929)
+  en: ""                          # no historical translation: the original is English
+  modern: Modern draft
+status: ready
+rights: Public domain in the US. See SOURCES.md.

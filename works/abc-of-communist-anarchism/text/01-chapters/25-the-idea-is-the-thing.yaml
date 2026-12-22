@@ -1,0 +1,880 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C25
+title_original: 'Chapter 25: The Idea is the Thing'
+title_en: 'Chapter 25: The Idea is the Thing'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C25.0.1
+  kind: heading
+  original: 'Chapter 25: The Idea is the Thing'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.1.1
+  kind: p
+  original: Did you ever ask yourself how it happens that government and capitalism continue to exist in spite of all the evil and trouble they are causing in the world?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.2.1
+  kind: p
+  original: If you did, then your answer must have been that it is because the people support those institutions, and that they support them because they believe in them.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.3.1
+  kind: p
+  original: 'That is the crux of the whole matter: present-day society rests on the belief of the people that it is good and useful.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.3.2
+  kind: p
+  original: It is founded on the idea of authority and private ownership.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.3.3
+  kind: p
+  original: It is ideas that maintain conditions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.3.4
+  kind: p
+  original: Government and capitalism are the forms in which the popular ideas express themselves.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.3.5
+  kind: p
+  original: Ideas are the foundation; the institutions are the house built upon it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.4.1
+  kind: p
+  original: A new social structure must have a new foundation, new ideas at its base.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.4.2
+  kind: p
+  original: However you may change the form of an institution, its character and meaning will remain the same as the foundation on which it is built.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.4.3
+  kind: p
+  original: Look closely at life and you will perceive the truth of this.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.4.4
+  kind: p
+  original: 'There are all kinds and forms of government in the world, but their real nature is the same everywhere, as their effects are the same: it always means authority and obedience.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.5.1
+  kind: p
+  original: Now, what makes governments exist?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.5.2
+  kind: p
+  original: The armies and navies?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.5.3
+  kind: p
+  original: Yes, but only apparently so.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.5.4
+  kind: p
+  original: What supports the armies and navies?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.5.5
+  kind: p
+  original: It is the belief of the people, of the masses, that government is necessary; it is the generally accepted idea of the need of government.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.5.6
+  kind: p
+  original: That is its real and solid foundation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.5.7
+  kind: p
+  original: Take that idea or belief away, and no government could last another day.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.6.1
+  kind: p
+  original: The same applies to private ownership.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.6.2
+  kind: p
+  original: The idea that it is right and necessary is the pillar that supports it and gives it security.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.7.1
+  kind: p
+  original: Not a single institution exists to-day but is founded on the popular belief that it is good and beneficial.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.1
+  kind: p
+  original: Let us take an illustration; the United States, for instance.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.2
+  kind: p
+  original: Ask yourself why revolutionary propaganda has been of so little effect in that country in spite of fifty years of Socialist and Anarchist effort.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.3
+  kind: p
+  original: Is the American worker not exploited more intensely than labor in other countries?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.4
+  kind: p
+  original: Is political corruption as rampant in any other land?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.5
+  kind: p
+  original: Is the capitalist class in America not the most arbitrary and despotic in the world?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.6
+  kind: p
+  original: True, the worker in the United States is better situated materially than in Europe, but is he not at the same time treated with the utmost brutality and terrorism the moment he shows the least dissatisfaction?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.7
+  kind: p
+  original: Yet the American worker remains loyal to the government and is the first to defend it against criticism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.8
+  kind: p
+  original: He is still the most devoted champion of the "grand and noble institutions of the greatest country on earth."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.9
+  kind: p
+  original: Why?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.10
+  kind: p
+  original: Because he believes that they are his institutions, that he, as sovereign and free citizen, is running them and that he could change them if he so wished.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.11
+  kind: p
+  original: It is his faith in the existing order that constitutes its greatest security against revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.12
+  kind: p
+  original: His faith is stupid and unjustified, and some day it will break down and with it American capitalism and despotism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.8.13
+  kind: p
+  original: But as long as that faith persists, American plutocracy is safe against revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.9.1
+  kind: p
+  original: As men's minds broaden and develop, as they advance to new ideas and lose faith in their former beliefs, institutions begin to change and are ultimately done away with.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.9.2
+  kind: p
+  original: The people grow to understand that their former views were false, that they were not truth but prejudice and superstition.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.10.1
+  kind: p
+  original: In this way many ideas, once held to be true, have come to be regarded as wrong and evil.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.10.2
+  kind: p
+  original: Thus the ideas of the divine right of kings, of slavery and serfdom.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.10.3
+  kind: p
+  original: There was a time when the whole world believed those institutions to be right, just, and unchangeable.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.10.4
+  kind: p
+  original: In the measure that those superstitions and false beliefs were fought by advanced thinkers, they became discredited and lost their hold upon the people, and finally the institutions that incorporated those ideas were abolished.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.10.5
+  kind: p
+  original: Highbrows will tell you that they had "outlived their usefulness" and that therefore they "died."
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.10.6
+  kind: p
+  original: But how did they "outlive" their "usefulness"?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.10.7
+  kind: p
+  original: To whom were they useful, and how did they "die"?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.11.1
+  kind: p
+  original: We know already that they were useful only to the master class, and that they were done away with by popular uprisings and revolutions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.12.1
+  kind: p
+  original: Why did not old and effete institutions "disappear" and die off in a peaceful manner?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.13.1
+  kind: p
+  original: 'For two reasons: first, because some people think faster than others.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.13.2
+  kind: p
+  original: So that it happens that a minority in a given place advance in their views quicker than the rest.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.13.3
+  kind: p
+  original: The more that minority will become imbued with the new ideas, the more convinced of their truth, and the stronger they will feel themselves, the sooner they will try to realize their ideas; and that is usually before the majority have come to see the new light.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.13.4
+  kind: p
+  original: So that the minority have to struggle against the majority who still cling to the old views and conditions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.14.1
+  kind: p
+  original: Second, the resistance of those who hold power.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.14.2
+  kind: p
+  original: It makes no difference whether it is the church, the king, or kaiser, a democratic government or a dictatorship, a republic or an autocracy-those in authority will fight desperately to retain it as long as they can hope for the least chance of success.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.14.3
+  kind: p
+  original: And the more aid they get from the slower-thinking majority the better the fight they can put up.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.14.4
+  kind: p
+  original: Hence the fury of revolt and revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.15.1
+  kind: p
+  original: The desperation of the masses, their hatred of those responsible for their misery, and the determination of the lords of life to hold on to their privileges and rule combine to produce the violence of popular uprisings and rebellions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.16.1
+  kind: p
+  original: But blind rebellion without definite object and purpose is not revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.16.2
+  kind: p
+  original: Revolution is rebellion become conscious of its aims.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.16.3
+  kind: p
+  original: Revolution is social when it strives for a fundamental change.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.16.4
+  kind: p
+  original: As the foundation of life is economics, the social revolution means the reorganization of the industrial, economic life of the country and consequently also of the entire structure of society.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.17.1
+  kind: p
+  original: But we have seen that the social structure rests on the basis of ideas, which implies that changing the structure presupposes changed ideas.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.17.2
+  kind: p
+  original: In other words, social ideas must change first before a new social structure can be built.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.18.1
+  kind: p
+  original: The social revolution, therefore, is not an accident, not a sudden happening.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.18.2
+  kind: p
+  original: There is nothing sudden about it, for ideas don't change suddenly.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.18.3
+  kind: p
+  original: They grow slowly, gradually, like the plant or flower.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.18.4
+  kind: p
+  original: Hence the social revolution is a result, a development, which means that it is revolutionary.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.18.5
+  kind: p
+  original: It develops to the point when considerable numbers of people have embraced the new ideas and are determined to put them into practice.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.18.6
+  kind: p
+  original: When they attempt to do so and meet with opposition, then the slow, quiet, and peaceful social evolution becomes quick, militant, and violent.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.18.7
+  kind: p
+  original: Evolution becomes revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.19.1
+  kind: p
+  original: Bear in mind, then, that evolution and revolution are not two separate and different things.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.19.2
+  kind: p
+  original: Still less are they opposites, as some people wrongly believe.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.19.3
+  kind: p
+  original: Revolution is merely the boiling point of evolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.20.1
+  kind: p
+  original: Because revolution is evolution at its boiling point you cannot "make" a real revolution any more than you can hasten the boiling of a tea kettle.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.20.2
+  kind: p
+  original: 'It is the fire underneath that makes it boil: how quickly it will come to the boiling point will depend on how strong the fire is.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.21.1
+  kind: p
+  original: The economic and political conditions of a country are the fire under the evolutionary pot.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.21.2
+  kind: p
+  original: The worse the oppression, the greater the dissatisfaction of the people, the stronger the flame.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.21.3
+  kind: p
+  original: This explains why the fires of social revolution swept Russia, the most tyrannous and backward country, instead of America where industrial development has almost reached its highest point -- and that in spite of all the learned demonstrations of Karl Marx to the contrary.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.22.1
+  kind: p
+  original: 'We see, then, that revolutions, though they cannot be made, can be hastened by certain factors; namely, by pressure from above: by more intense political and economical oppression; and by pressure from below: by greater enlightenment and agitation.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.22.2
+  kind: p
+  original: These spread the ideas; they further evolution and thereby also the coming of revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.23.1
+  kind: p
+  original: But pressure from above, though hastening revolution, may also cause its failure, because such revolution is apt to break out before the evolutionary process has been sufficiently advanced.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.23.2
+  kind: p
+  original: Coming prematurely, as it were, it will fizzle out in mere rebellion; that is, without clear, conscious aim and purpose.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.23.3
+  kind: p
+  original: At best, rebellion can secure only some temporary alleviation; the real causes of the strife, however, remain intact and continue to operate to the same effect, to cause further dissatisfaction and rebellion.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.24.1
+  kind: p
+  original: 'Summing up what I have said about revolution, we must come to the conclusion that:'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.25.1
+  kind: p
+  original: 1. a social revolution is one that entirely changes the foundation of society, its political, economic, and social character;
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.26.1
+  kind: p
+  original: 2. such a change must first take place in the ideas and opinions of the people, in the minds of men;
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.27.1
+  kind: p
+  original: 3. oppression and misery may hasten revolution, but may thereby also turn it into failure, because lack of evolutionary preparation will make real accomplishment impossible;
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.28.1
+  kind: p
+  original: 4. only that revolution can be fundamental, social, and successful which will be the expression of a basic change of ideas and opinions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.29.1
+  kind: p
+  original: From this it obviously follows that the social revolution must be prepared.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.29.2
+  kind: p
+  original: Prepared in the sense of furthering the evolutionary process, of enlightening the people about the evils of present-day society and convincing them of the desirability and possibility, of the justice and practicability of a social life based on liberty; prepared, moreover, by making the masses realize very clearly just what they need and how to bring it about.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.30.1
+  kind: p
+  original: Such preparation is not only an absolutely necessary preliminary step.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.30.2
+  kind: p
+  original: Therein lies also the safety of the revolution, the only guarantee of its accomplishing its objects.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.31.1
+  kind: p
+  original: It has been the fate of most revolutions -- as a result of lack of preparation -- to be sidetracked from their main purpose, to be misused and led into blind alleys.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.31.2
+  kind: p
+  original: Russia is the best recent illustration of it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.31.3
+  kind: p
+  original: The February Revolution, which sought to do away with the autocracy, was entirely successful.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.31.4
+  kind: p
+  original: The people knew exactly what they wanted; namely the abolition of Tsardom.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.31.5
+  kind: p
+  original: All the machinations of politicians, all the oratory and schemes of the Lvovs and Miliukovs -- the "liberal" leaders of those days could not save the Romanov régime in the face of the intelligent and conscious will of the people.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.31.6
+  kind: p
+  original: It was this clear understanding of its aims which made the February Revolution a complete success, with, mind you, almost no bloodshed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.32.1
+  kind: p
+  original: Furthermore, neither appeals nor threats by the Provisional Government could avail against the determination of the people to end the war.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.32.2
+  kind: p
+  original: The armies left the fronts and thus terminated the matter by their own direct action.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.32.3
+  kind: p
+  original: The will of a people conscious of their objects always conquers.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.33.1
+  kind: p
+  original: It was the will of the people again, their resolute aim to get hold of the soil, which secured for the peasant the land he needed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.33.2
+  kind: p
+  original: Similarly the city workers, as repeatedly mentioned before, possessed themselves of the factories and the machinery of production.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.34.1
+  kind: p
+  original: So far the Russian Revolution was a complete success.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.34.2
+  kind: p
+  original: But at the point where the masses lacked the consciousness of definite purpose, defeat began.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.34.3
+  kind: p
+  original: That is always the moment when politicians and political parties step in to exploit the revolution for their own uses or to experiment their theories upon it.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.34.4
+  kind: p
+  original: This happened in Russia, as in many previous revolutions.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.34.5
+  kind: p
+  original: The people fought the good fight -- the political parties fought over the spoils to the detriment of the revolution and to the ruin of the people.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.35.1
+  kind: p
+  original: This is, then, what took place in Russia.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.35.2
+  kind: p
+  original: The peasant, having secured the land, did not have the tools and machinery he needed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.35.3
+  kind: p
+  original: The worker, having taken possession of the machinery and factories, did not know how to handle them to accomplish his aims.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.35.4
+  kind: p
+  original: In other words, he did not have the experience necessary to organize production and he could not manage the distribution of the things he was producing.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.36.1
+  kind: p
+  original: His own efforts -- the worker's, the peasant's, the soldier's -- had done away with Tsardom, paralyzed the Government, stopped the war, and abolished private ownership of land and machinery.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.36.2
+  kind: p
+  original: For that he was prepared by years of revolutionary education and agitation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.36.3
+  kind: p
+  original: But for no more than that.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.36.4
+  kind: p
+  original: And because he was prepared for no more, where his knowledge ceased and definite purpose was lacking, there stepped in the political party and took affairs out of the hands of the masses who had made the revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.36.5
+  kind: p
+  original: Politics replaced economic reconstruction and thereby sounded the death knell of the social revolution; for people live by bread, by economics, not by politics.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.37.1
+  kind: p
+  original: Food and supplies are not created by decree of party or government.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.37.2
+  kind: p
+  original: Legislative edicts don't till the soil; laws can't turn the wheels of industry.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.37.3
+  kind: p
+  original: Dissatisfaction, strife, and famine came upon the heels of government coercion and dictatorship.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.37.4
+  kind: p
+  original: Again, as always, politics and authority proved the swamp in which the revolutionary fires became extinguished.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.38.1
+  kind: p
+  original: 'Let us learn this most vital lesson: thorough understanding by the masses of the true aims of revolution means success.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.38.2
+  kind: p
+  original: Carrying out their conscious will by their own efforts guarantees the right development of the new life.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.38.3
+  kind: p
+  original: On the other hand, lack of this understanding and of preparation means certain defeat, either at the hands of reaction or by the experimental theories of would-be political party friends.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.39.1
+  kind: p
+  original: Let us prepare, then.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C25.40.1
+  kind: p
+  original: What and how?
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

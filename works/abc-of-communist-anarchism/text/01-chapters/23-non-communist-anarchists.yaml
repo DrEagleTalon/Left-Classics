@@ -1,0 +1,287 @@
+# Master file. Edit the `modern` and `notes` fields; see CONTRIBUTING.md.
+# Verse ids are frozen. Never renumber; see VERSIFICATION.md.
+section: C23
+title_original: 'Chapter 23: Non-Communist Anarchists'
+title_en: 'Chapter 23: Non-Communist Anarchists'
+author: Alexander Berkman
+date: '1929'
+original_language: en
+anchor_language: en
+source_original: 'Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)'
+source_en: 'None needed: the original is in English'
+verses:
+- id: C23.0.1
+  kind: heading
+  original: 'Chapter 23: Non-Communist Anarchists'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.1.1
+  kind: p
+  original: Before we proceed let me make a short explanation.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.1.2
+  kind: p
+  original: I owe it to those Anarchists who are not Communists.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.2.1
+  kind: p
+  original: 'Because you should know that not all Anarchists are Communists: not all of them believe that Communism -- social ownership and sharing according to need -- would be the best and justest economic arrangement.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.3.1
+  kind: p
+  original: I have first explained to you Communist Anarchism because it is, in my estimation, the most desirable and practical form of society.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.3.2
+  kind: p
+  original: The Communist Anarchists hold that only under Communist conditions could Anarchy prosper, and equal liberty, justice, and well-being be assured to every one without discrimination.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.4.1
+  kind: p
+  original: But there are Anarchists who do not believe in Communism.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.4.2
+  kind: p
+  original: They can be generally classed as Individualists and Mutualists.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+  footnotes:
+  - C23.N1
+- id: C23.5.1
+  kind: p
+  original: 'All Anarchists agree on this fundamental position: that government means injustice and oppression, that it is invasive, enslaving, and the greatest hindrance to man''s development and growth.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.5.2
+  kind: p
+  original: They all believe that freedom can exist only in a society where there is no compulsion of any kind.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.5.3
+  kind: p
+  original: All Anarchists are therefore at one on the basic principle of abolishing government.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.6.1
+  kind: p
+  original: 'They disagree mostly on the following points:'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.7.1
+  kind: p
+  original: 'First: the manner in which Anarchy will come about.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.7.2
+  kind: p
+  original: The Communist Anarchists say that only a social revolution can abolish government and establish Anarchy, while Individualist Anarchists and Mutualists do not believe in revolution.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.7.3
+  kind: p
+  original: They think that present society will gradually develop out of government into a non-governmental condition.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.8.1
+  kind: p
+  original: 'Second: Individualist Anarchists and Mutualists believe in individual ownership, as against the Communist Anarchists who see in the institution of private property one of the main sources of injustice and inequality, of poverty and misery.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.8.2
+  kind: p
+  original: The Individualists and Mutualists maintain that liberty means "the right of every one to the product of his toil"; which is true, of course.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.8.3
+  kind: p
+  original: Liberty does mean that.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.8.4
+  kind: p
+  original: But the question is not whether one has a right to his product, but whether there is such a thing as an individual product.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.8.5
+  kind: p
+  original: 'I have pointed out in preceding chapters that there is no such thing in modern industry: all labor and the products of labor are social.'
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.8.6
+  kind: p
+  original: The argument, therefore, about the right of the individual to his product has no practical merit.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.9.1
+  kind: p
+  original: I have also shown that exchange of products or commodities cannot be individual or private, unless the profit system is employed.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.9.2
+  kind: p
+  original: Since the value of a commodity cannot be adequately determined, no barter is equitable.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.9.3
+  kind: p
+  original: This fact leads, in my opinion, to social ownership and use; that is, to Communism, as the most practicable and just economic system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.10.1
+  kind: p
+  original: But, as stated, Individualist Anarchists and Mutualists disagree with the Communist Anarchists on this point.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.10.2
+  kind: p
+  original: They assert that the source of economic inequality is monopoly, and they argue that monopoly will disappear with the abolition of government, because it is special privilege -- given and protected by government -- which makes monopoly possible.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.10.3
+  kind: p
+  original: Free competition, they claim, would do away with monopoly and its evils.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.11.1
+  kind: p
+  original: Individualist Anarchists, followers of Stirner and Tucker, as well as Tolstoyan Anarchists who believe in nonresistance, have no very clear plan of the economic life under Anarchy.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.11.2
+  kind: p
+  original: The Mutualists, on the other hand, propose a definite new economic system.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.11.3
+  kind: p
+  original: They believe with their teacher, the French philosopher Proudhon, that mutual banking and credit without interest would be the best economic form of a non-government society.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.11.4
+  kind: p
+  original: According to their theory, free credit, affording every one opportunity to borrow money without interest, would tend to equalize incomes and reduce profits to a minimum, and would thus eliminate riches as well as poverty.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.11.5
+  kind: p
+  original: Free credit and competition in the open market, they say, would result in economic equality, while the abolition of government would secure equal freedom.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.11.6
+  kind: p
+  original: The social life of the Mutualist community, as well as of the Individualist society, would be based on the sanctity of voluntary agreement, of free contract.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.12.1
+  kind: p
+  original: I have given here but the briefest outline of the attitude of Individualist Anarchists and Mutualists.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.12.2
+  kind: p
+  original: It is not the purpose of this work to treat in detail those Anarchist ideas which the author thinks erroneous and impractical.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.12.3
+  kind: p
+  original: Being a Communist Anarchist I am interested in submitting to the reader the views that I consider best and soundest.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.12.4
+  kind: p
+  original: I thought it fair, however, not to leave you in ignorance about the existence of other, non-Communist Anarchist theories.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.12.5
+  kind: p
+  original: For a closer acquaintance with them I refer you to the appended list of books on Anarchism in general.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''
+- id: C23.N1.1.1
+  kind: note
+  original: The Mutualists, though not calling themselves Anarchists (probably because the name is so misunderstood), are nevertheless thoroughgoing Anarchists, since they disbelieve in government and political authority of any kind.
+  en: ''
+  modern: ''
+  modern_status: empty
+  notes: ''

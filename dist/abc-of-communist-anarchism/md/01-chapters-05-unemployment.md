@@ -1,0 +1,106 @@
+# ABC C5 · Chapter 5: Unemployment
+
+*Chapter 5: Unemployment*
+
+Original: Alexander Berkman, Now and After: The ABC of Communist Anarchism (New York: Vanguard Press, 1929), public domain in the US; The Anarchist Library transcription (from the Anarchy Archives)  
+English: None needed: the original is in English
+
+| Verse | English original (1929) | Modern draft | Notes |
+|---|---|---|---|
+| <a id="C5.0.1"></a>**C5.0.1** | Chapter 5: Unemployment |  |  |
+| <a id="C5.1.1"></a>**C5.1.1** | I am glad your friend asked the question, for every workingman realises how important this matter of unemployment is to him. |  |  |
+| <a id="C5.1.2"></a>**C5.1.2** | You know what your life is when you are out of work; and when you do have a job, how the fear of losing it hangs over you. |  |  |
+| <a id="C5.1.3"></a>**C5.1.3** | You are also aware what a danger the standing army of unemployed is to you when you are out on strike for better conditions. |  |  |
+| <a id="C5.1.4"></a>**C5.1.4** | You know that strikebreakers are enlisted from the unemployed whom capitalism always keeps on hand, to help break your strike. |  |  |
+| <a id="C5.2.1"></a>**C5.2.1** | 'How does capitalism keep the unemployed on hand?' you ask. |  |  |
+| <a id="C5.3.1"></a>**C5.3.1** | Simply by compelling you to work long hours and as hard as possible, so as to produce the greatest amount. |  |  |
+| <a id="C5.3.2"></a>**C5.3.2** | All the modern schemes of 'efficiency', the Taylor and other systems of 'economy' and 'rationalization' serve only to squeeze greater profits out of the worker. |  |  |
+| <a id="C5.3.3"></a>**C5.3.3** | It is economy in the interest of the employer only. |  |  |
+| <a id="C5.3.4"></a>**C5.3.4** | But as concerns you, the worker, this 'economy' spells the greatest expenditure of your effort and energy, a fatal waste of your vitality. |  |  |
+| <a id="C5.4.1"></a>**C5.4.1** | It pays the employer to use up and exploit your strength and ability at the highest tension. |  |  |
+| <a id="C5.4.2"></a>**C5.4.2** | True, it ruins your health and breaks down your nervous system, makes you a prey to illness and disease (there are even special proletarian diseases), cripples you and brings you to an early grave -- but what does your boss care? |  |  |
+| <a id="C5.4.3"></a>**C5.4.3** | Are there not thousands of unemployed waiting for your job and ready to take it the moment you are disabled or dead? |  |  |
+| <a id="C5.5.1"></a>**C5.5.1** | That is why it is to the profit of the capitalist to keep an army of unemployed ready at hand. |  |  |
+| <a id="C5.5.2"></a>**C5.5.2** | It is part and parcel of the wage system, a necessary and inevitable characteristic of it. |  |  |
+| <a id="C5.6.1"></a>**C5.6.1** | It is in the interest of the people that there should be no unemployed, that all should have an opportunity to work and earn their living; that all should help, each according to his ability and strength, to increase the wealth of the country, so that each should be able to have a greater share of it. |  |  |
+| <a id="C5.7.1"></a>**C5.7.1** | But capitalism is not interested in the welfare of the people. |  |  |
+| <a id="C5.7.2"></a>**C5.7.2** | Capitalism, as I have shown before, is interested only in profits. |  |  |
+| <a id="C5.7.3"></a>**C5.7.3** | By employing less people and working them long hours larger profits can be made than by giving work to more people at shorter hours. |  |  |
+| <a id="C5.7.4"></a>**C5.7.4** | That is why it is to the interest of your employer, for instance, to have 100 people work 10 hours daily rather than to employ 200 at 5 hours. |  |  |
+| <a id="C5.7.5"></a>**C5.7.5** | He would need more room for 200 than for 100 persons -- a larger factory, more tools and machinery, and so on. |  |  |
+| <a id="C5.7.6"></a>**C5.7.6** | That is, he would require a greater investment of capital. |  |  |
+| <a id="C5.7.7"></a>**C5.7.7** | The employment of a larger force at less hours would bring less profits, and that is why your boss will not run his factory or shop on such a plan. |  |  |
+| <a id="C5.7.8"></a>**C5.7.8** | Which means that a system of profit-making is not compatible with considerations of humanity and the well-being of the workers. |  |  |
+| <a id="C5.7.9"></a>**C5.7.9** | On the contrary, the harder and more 'efficiently' you work and the longer hours you stay at it, the better for your employer and the greater his profits. |  |  |
+| <a id="C5.8.1"></a>**C5.8.1** | You can therefore see that capitalism is not interested in employing all those who want and are able to work. |  |  |
+| <a id="C5.8.2"></a>**C5.8.2** | On the contrary: a minimum of 'hands' and a maximum of effort is the principle and the profit of the capitalist system. |  |  |
+| <a id="C5.8.3"></a>**C5.8.3** | This is the whole secret of all 'rationalization' schemes. |  |  |
+| <a id="C5.8.4"></a>**C5.8.4** | And that is why you will find thousands of people in every capitalist country willing and anxious to work, yet unable to get employment. |  |  |
+| <a id="C5.8.5"></a>**C5.8.5** | This army of unemployed is a constant threat to your standard of living. |  |  |
+| <a id="C5.8.6"></a>**C5.8.6** | They are ready to take your place at lower pay, because necessity compels them to it. |  |  |
+| <a id="C5.8.7"></a>**C5.8.7** | That is, of course, very advantageous to the boss: it is a whip in his hands constantly held over you, so you will slave hard for him and 'behave' yourself. |  |  |
+| <a id="C5.9.1"></a>**C5.9.1** | You can see for yourself how dangerous and degrading such a situation is for the worker, not to speak of the other evils of the system. |  |  |
+| <a id="C5.10.1"></a>**C5.10.1** | 'Then why not do away with unemployment?' you demand. |  |  |
+| <a id="C5.11.1"></a>**C5.11.1** | Yes, it would be fine to do away with it. |  |  |
+| <a id="C5.11.2"></a>**C5.11.2** | But it could be accomplished only by doing away with the capitalist system and its wage slavery. |  |  |
+| <a id="C5.11.3"></a>**C5.11.3** | As long as you have capitalism -- or any other system of labor exploitation and profit-making -- you will have unemployment. |  |  |
+| <a id="C5.11.4"></a>**C5.11.4** | Capitalism can't exist without it: it is inherent in the wage system. |  |  |
+| <a id="C5.11.5"></a>**C5.11.5** | It is the fundamental condition of successful capitalist production. |  |  |
+| <a id="C5.12.1"></a>**C5.12.1** | 'Why?' |  |  |
+| <a id="C5.13.1"></a>**C5.13.1** | Because the capitalist industrial system does not produce for the needs of the people; it produces for profit. |  |  |
+| <a id="C5.13.2"></a>**C5.13.2** | Manufacturers do not produce commodities because the people want them and as much of them as is required. |  |  |
+| <a id="C5.13.3"></a>**C5.13.3** | They produce what they expect to sell, and sell at a profit. |  |  |
+| <a id="C5.14.1"></a>**C5.14.1** | If we had a sensible system, we would produce the things which the people want and the quantity they need. |  |  |
+| <a id="C5.14.2"></a>**C5.14.2** | Suppose the inhabitants of a certain locality needed 1,000 pairs of shoes; and suppose we'd have 50 shoemakers for the job. |  |  |
+| <a id="C5.14.3"></a>**C5.14.3** | Then in 20 hours work those shoemakers would produce the shoes our community needs. |  |  |
+| <a id="C5.15.1"></a>**C5.15.1** | But the shoemaker of to-day does not know and does not care how many pairs of shoes are needed. |  |  |
+| <a id="C5.15.2"></a>**C5.15.2** | Thousands of people may need new shoes in your city, but they cannot afford to buy them. |  |  |
+| <a id="C5.15.3"></a>**C5.15.3** | So what good is it to the manufacturer to know who needs shoes? |  |  |
+| <a id="C5.15.4"></a>**C5.15.4** | What he wants to know is who can buy the shoes he makes: how many pairs he can sell at a profit. |  |  |
+| <a id="C5.16.1"></a>**C5.16.1** | What happens? |  |  |
+| <a id="C5.16.2"></a>**C5.16.2** | Well, he will manufacture about as many pairs of shoes as he thinks he will be able to sell. |  |  |
+| <a id="C5.16.3"></a>**C5.16.3** | He will try his best to produce them as cheaply and sell them as dearly as he can, so as to make a good profit. |  |  |
+| <a id="C5.16.4"></a>**C5.16.4** | He will therefore employ as few workers as possible to manufacture the quantity of shoes he wants, and he will have them work as 'efficiently' and hard as he can compel them to. |  |  |
+| <a id="C5.17.1"></a>**C5.17.1** | You see that production for profit means longer hours and fewer persons employed than would be the case if production were for use. |  |  |
+| <a id="C5.18.1"></a>**C5.18.1** | Capitalism is the system of production for profit, and that is why capitalism always must have unemployed. |  |  |
+| <a id="C5.19.1"></a>**C5.19.1** | But look further into this system of production for profit and you will see how its basic evil works a hundred other evils. |  |  |
+| <a id="C5.20.1"></a>**C5.20.1** | Let us follow the shoe manufacturer of your city. |  |  |
+| <a id="C5.20.2"></a>**C5.20.2** | He has no way of knowing, as I have already pointed out, who will or will not be able to buy his shoes. |  |  |
+| <a id="C5.20.3"></a>**C5.20.3** | He makes a rough guess, he 'estimates', and he decides to manufacture, let us say, 50,000 pairs. |  |  |
+| <a id="C5.20.4"></a>**C5.20.4** | Then he puts his product on the market. |  |  |
+| <a id="C5.20.5"></a>**C5.20.5** | That is, the wholesaler, the jobber, and the storekeeper put them up for sale. |  |  |
+| <a id="C5.21.1"></a>**C5.21.1** | Suppose only 30,000 pairs were sold; 20,000 pairs remain on hand. |  |  |
+| <a id="C5.21.2"></a>**C5.21.2** | Our manufacturer, unable to sell the balance in his own city, will try to dispose of it, in some other part of the country. |  |  |
+| <a id="C5.21.3"></a>**C5.21.3** | But the shoe manufacturers there have also had the same experience. |  |  |
+| <a id="C5.21.4"></a>**C5.21.4** | They also can't sell all they have produced. |  |  |
+| <a id="C5.21.5"></a>**C5.21.5** | The supply of shoes is greater than the demand for them, they tell you. |  |  |
+| <a id="C5.21.6"></a>**C5.21.6** | They have to cut down production. |  |  |
+| <a id="C5.21.7"></a>**C5.21.7** | That means the discharge of some of their employees, thus increasing the army of the unemployed. |  |  |
+| <a id="C5.22.1"></a>**C5.22.1** | 'Over-production' this is called. |  |  |
+| <a id="C5.22.2"></a>**C5.22.2** | But in truth it is not over-production at all. |  |  |
+| <a id="C5.22.3"></a>**C5.22.3** | It is under-consumption, because there are many people who need new shoes, but they can't afford to buy them. |  |  |
+| <a id="C5.23.1"></a>**C5.23.1** | The result? |  |  |
+| <a id="C5.23.2"></a>**C5.23.2** | The warehouses are stocked with the shoes the people want but cannot buy, shops and factories close because of the 'oversupply'. |  |  |
+| <a id="C5.23.3"></a>**C5.23.3** | The same things happen in other industries. |  |  |
+| <a id="C5.23.4"></a>**C5.23.4** | You are told that there is a 'crisis' and your wages must be reduced. |  |  |
+| <a id="C5.24.1"></a>**C5.24.1** | Your wages are cut; you are put on part time or you lose your work altogether. |  |  |
+| <a id="C5.24.2"></a>**C5.24.2** | Thousands of men and women are thrown out of employment in that manner. |  |  |
+| <a id="C5.24.3"></a>**C5.24.3** | Their wages stop and they cannot buy the food and other things they need. |  |  |
+| <a id="C5.24.4"></a>**C5.24.4** | Are those things not to be had? |  |  |
+| <a id="C5.24.5"></a>**C5.24.5** | No, on the contrary; the warehouses and stores are filled with them, there is too much of them there's 'over-production'. |  |  |
+| <a id="C5.25.1"></a>**C5.25.1** | So the capitalist system of production for profit results in this crazy situation: |  |  |
+| <a id="C5.26.1"></a>**C5.26.1** | 1. people have to starve -- not because there is not enough food but because there is too much of it; they have to do without the things they need, because there is too much of those things on hand; |  |  |
+| <a id="C5.27.1"></a>**C5.27.1** | 2. because there is too much, manufacture is cut down, throwing thousands out of work; |  |  |
+| <a id="C5.28.1"></a>**C5.28.1** | 3. being out of work and therefore not earning, those thousands lose their buying capacity. |  |  |
+| <a id="C5.28.2"></a>**C5.28.2** | The grocer, the butcher, the tailor all suffer, as a result. |  |  |
+| <a id="C5.28.3"></a>**C5.28.3** | That means increased unemployment all around, the crisis gets worse. |  |  |
+| <a id="C5.29.1"></a>**C5.29.1** | Under capitalism this happens in every industry. |  |  |
+| <a id="C5.30.1"></a>**C5.30.1** | Such crises are inevitable in a system of production for profit. |  |  |
+| <a id="C5.30.2"></a>**C5.30.2** | They come from time to time; they return periodically, always getting worse. |  |  |
+| <a id="C5.30.3"></a>**C5.30.3** | They deprive thousands and hundreds of thousands of employment causing poverty, distress, and untold misery. |  |  |
+| <a id="C5.30.4"></a>**C5.30.4** | They result in bankruptcy and bank failures, which swallow up whatever little the worker have saved in time of 'prosperity'. |  |  |
+| <a id="C5.30.5"></a>**C5.30.5** | They cause want and need, drive people to despair and crime, to suicide and insanity. |  |  |
+| <a id="C5.31.1"></a>**C5.31.1** | Such are the results of production for profit; such the fruits of system of capitalism. |  |  |
+| <a id="C5.32.1"></a>**C5.32.1** | Yet that is not all. |  |  |
+| <a id="C5.32.2"></a>**C5.32.2** | There is another result of this system, are even worse than all the others combined. |  |  |
+| <a id="C5.33.1"></a>**C5.33.1** | That is War. |  |  |
